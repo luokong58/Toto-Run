@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "routeId": "PuningChaosShiHighSchool_LOOP_01",
+  "closed": true,
+  "units": "meters",
+  "trackHalfWidth": 4.5,
+  "cornerRadius": 10.0,
+  "verifiedLengthMeters": 679.7,
+  "verifiedMinBuildingClearanceMeters": 9.99,
+  "verifiedMinWallMarginMeters": 11.18,
+  "points": [
+    [
+      -64.62,
+      -71.28
+    ],
+    [
+      -119.71,
+      -47.43
+    ],
+    [
+      -116.1,
+      -27.35
+    ],
+    [
+      -94.85,
+      26.61
+    ],
+    [
+      -71.39,
+      86.16
+    ],
+    [
+      -57.29,
+      89.2
+    ],
+    [
+      4.11,
+      65.02
+    ],
+    [
+      63.66,
+      41.56
+    ],
+    [
+      113.9,
+      21.77
+    ],
+    [
+      114.36,
+      6.54
+    ],
+    [
+      89.04,
+      -52.27
+    ],
+    [
+      64.12,
+      -115.54
+    ],
+    [
+      48.16,
+      -117.85
+    ],
+    [
+      -15.11,
+      -92.93
+    ]
+  ],
+  "zones": [
+    {
+      "zone": "SWGate",
+      "startIndex": 0,
+      "label": "潮实主校门广场"
+    },
+    {
+      "zone": "MainRoad",
+      "startIndex": 3,
+      "label": "教学综合楼西大道"
+    },
+    {
+      "zone": "Library",
+      "startIndex": 4,
+      "label": "体育馆与礼堂食堂区"
+    },
+    {
+      "zone": "Garden",
+      "startIndex": 6,
+      "label": "学生宿舍林荫道"
+    },
+    {
+      "zone": "Teaching",
+      "startIndex": 8,
+      "label": "教师公寓与生活区"
+    },
+    {
+      "zone": "North",
+      "startIndex": 10,
+      "label": "标准塑胶体育场东道"
+    },
+    {
+      "zone": "Connector",
+      "startIndex": 12,
+      "label": "英歌山南侧环线"
+    }
+  ],
+  "gamificationNotes": [
+    "普宁潮实高级中学为2024年新落成校园，公开卫星影像暂未更新至竣工后状态；本版依据官方落成规模（73亩、2教学楼、3学生宿舍、12层教师宿舍、2层体育馆兼礼堂食堂、标准体育场）建立可玩校园与灰盒参考，并诚实标注待总平图复核。"
+  ]
+}

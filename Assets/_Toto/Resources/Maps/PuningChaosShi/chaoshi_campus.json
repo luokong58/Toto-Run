@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "campusId": "PuningChaosShiHighSchool",
+  "name": "普宁市潮实高级中学",
+  "units": "meters",
+  "axes": "+X east, +Z north",
+  "origin": "WGS84 local tangent at (23.385573N, 116.168323E), OSM 英歌山大道 way 573721013/573721014",
+  "scaleMethod": "真实锚定于普宁市大坝镇英歌山大道（约73亩≈48,760m²）；因公开卫星底图早于2024年7月竣工，校内7栋建筑布局系依据公开落成规模诚实估算（均标TBD，未伪装实测）",
+  "sources": [
+    {
+      "id": "SRC_YCWB_20240731",
+      "title": "羊城晚报 2024-07-31《普宁市潮实高级中学（筹）工程落成》",
+      "url": "https://ep.ycwb.com/epaper/ywdf/h5/html5/2024-07/31/content_639_659917.htm",
+      "retrieved": "2026-12-27",
+      "license": "公开新闻事实参考（占地73亩、总建面超10万㎡、建筑组成）"
+    },
+    {
+      "id": "SRC_OSM_573721013",
+      "title": "OpenStreetMap 英歌山大道矢量",
+      "url": "https://overpass-api.de/api/interpreter",
+      "retrieved": "2026-12-27",
+      "license": "ODbL 1.0 © OpenStreetMap contributors"
+    },
+    {
+      "id": "SRC_ESRI_Z16",
+      "title": "Esri World Imagery z16 英歌山园区背景航拍",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "retrieved": "2026-12-27",
+      "license": "区域地形与英歌山大道位置核验参考（底图早于2024年施工）"
+    }
+  ],
+  "boundary": {
+    "id": "PNCS_BOUNDARY",
+    "points": [
+      [
+        -145.85,
+        -56.48
+      ],
+      [
+        68.15,
+        -140.77
+      ],
+      [
+        145.85,
+        56.48
+      ],
+      [
+        -68.15,
+        140.77
+      ]
+    ]
+  },
+  "gates": [
+    {
+      "id": "PNCS_GATE_MAIN",
+      "name": "普宁市潮实高级中学主校门（英歌山大道1号）",
+      "position": [
+        -70.12,
+        -85.23
+      ],
+      "facingDeg": 21.5,
+      "width": 24.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_YCWB_20240731 + SRC_OSM_573721013",
+      "notes": "位于普宁市大坝镇英歌山大道1号（2024年7月落成，占地约73亩，学位2100+）。"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "PNCS_BUILDING_TBD_01",
+      "name": "教学综合楼1号（规划估算 TBD-01）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 22.0,
+      "verified": false,
+      "confidence": "low",
+      "source": "SRC_YCWB_20240731",
+      "notes": "依据2024年7月落成报道“两栋教学综合楼”建模，精确坐标与朝向待竣工总平图核实。",
+      "footprint": [
+        [
+          -90.87,
+          -23.32
+        ],
+        [
+          -12.71,
+          -54.1
+        ],
+        [
+          -6.12,
+          -37.36
+        ],
+        [
+          -84.27,
+          -6.57
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_02",
+      "name": "教学综合楼2号（规划估算 TBD-02）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 22.0,
+      "verified": false,
+      "confidence": "low",
+      "source": "SRC_YCWB_20240731",
+      "notes": "依据2024年7月落成报道“两栋教学综合楼”建模，精确坐标与朝向待竣工总平图核实。",
+      "footprint": [
+        [
+          -76.94,
+          12.04
+        ],
+        [
+          1.21,
+          -18.75
+        ],
+        [
+          7.81,
+          -2.0
+        ],
+        [
+          -70.35,
+          28.78
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_03",
+      "name": "体育馆兼礼堂及食堂（规划估算 TBD-03）",
+      "type": "sports",
+      "campusPart": "north",
+      "height": 13.5,
+      "verified": false,
+      "confidence": "low",
+      "source": "SRC_YCWB_20240731",
+      "notes": "依据公开落成报道“1栋2层体育馆兼礼堂及食堂”建模，精确位置待核实。",
+      "footprint": [
+        [
+          -63.38,
+          46.46
+        ],
+        [
+          -11.28,
+          25.94
+        ],
+        [
+          0.45,
+          55.71
+        ],
+        [
+          -51.65,
+          76.24
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_04",
+      "name": "学生宿舍楼1号（规划估算 TBD-04）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 24.0,
+      "verified": false,
+      "confidence": "low",
+      "source": "SRC_YCWB_20240731",
+      "notes": "依据公开落成报道“3栋学生宿舍楼”建模，精确位置待核实。",
+      "footprint": [
+        [
+          -59.22,
+          103.4
+        ],
+        [
+          -8.98,
+          83.61
+        ],
+        [
+          -3.48,
+          97.57
+        ],
+        [
+          -53.73,
+          117.36
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_05",
+      "name": "学生宿舍楼2号（规划估算 TBD-05）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 24.0,
+      "verified": false,
+      "confidence": "low",
+      "source": "SRC_YCWB_20240731",
+      "notes": "依据公开落成报道“3栋学生宿舍楼”建模，精确位置待核实。",
+      "footprint": [
+        [
+          2.18,
+          79.21
+        ],
+        [
+          52.43,
+          59.42
+        ],
+        [
+          57.92,
+          73.38
+        ],
+        [
+          7.68,
+          93.17
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_06",
+      "name": "学生宿舍楼3号（规划估算 TBD-06）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 24.0,
+      "verified": false,
+      "confidence": "low",
+      "source": "SRC_YCWB_20240731",
+      "notes": "依据公开落成报道“3栋学生宿舍楼”建模，精确位置待核实。",
+      "footprint": [
+        [
+          63.59,
+          55.02
+        ],
+        [
+          113.83,
+          35.23
+        ],
+        [
+          119.33,
+          49.19
+        ],
+        [
+          69.09,
+          68.98
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_07",
+      "name": "12层教师宿舍楼（规划估算 TBD-07）",
+      "type": "admin",
+      "campusPart": "north",
+      "height": 36.0,
+      "verified": false,
+      "confidence": "low",
+      "source": "SRC_YCWB_20240731",
+      "notes": "依据公开落成报道“1栋12层教师宿舍楼”建模，精确位置待核实。",
+      "footprint": [
+        [
+          63.66,
+          6.09
+        ],
+        [
+          91.57,
+          -4.9
+        ],
+        [
+          98.17,
+          11.84
+        ],
+        [
+          70.26,
+          22.84
+        ]
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "PNCS_ROAD_RING",
+      "name": "潮实高中环校主干道（规划估算）",
+      "type": "main",
+      "width": 10.0,
+      "verified": false,
+      "source": "SRC_YCWB_20240731",
+      "points": [
+        [
+          -64.62,
+          -71.28
+        ],
+        [
+          -119.71,
+          -47.43
+        ],
+        [
+          -116.1,
+          -27.35
+        ],
+        [
+          -94.85,
+          26.61
+        ],
+        [
+          -71.39,
+          86.16
+        ],
+        [
+          -57.29,
+          89.2
+        ],
+        [
+          4.11,
+          65.02
+        ],
+        [
+          63.66,
+          41.56
+        ],
+        [
+          113.9,
+          21.77
+        ],
+        [
+          114.36,
+          6.54
+        ],
+        [
+          89.04,
+          -52.27
+        ],
+        [
+          64.12,
+          -115.54
+        ],
+        [
+          48.16,
+          -117.85
+        ],
+        [
+          -15.11,
+          -92.93
+        ],
+        [
+          -64.62,
+          -71.28
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_ROAD_AXIS",
+      "name": "教学区中轴连道（规划估算）",
+      "type": "secondary",
+      "width": 8.5,
+      "verified": false,
+      "source": "SRC_YCWB_20240731",
+      "points": [
+        [
+          -21.82,
+          -88.14
+        ],
+        [
+          33.89,
+          53.29
+        ]
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "PNCS_AREA_TRACK",
+      "name": "标准塑胶跑道体育场（规划参考）",
+      "type": "sportsfield",
+      "source": "SRC_YCWB_20240731",
+      "verified": false,
+      "polygon": [
+        [
+          81.48,
+          -27.79
+        ],
+        [
+          83.23,
+          -21.31
+        ],
+        [
+          83.49,
+          -14.59
+        ],
+        [
+          82.25,
+          -7.99
+        ],
+        [
+          79.57,
+          -1.83
+        ],
+        [
+          75.59,
+          3.58
+        ],
+        [
+          70.5,
+          7.97
+        ],
+        [
+          64.57,
+          11.11
+        ],
+        [
+          58.08,
+          12.86
+        ],
+        [
+          51.37,
+          13.12
+        ],
+        [
+          44.77,
+          11.88
+        ],
+        [
+          38.6,
+          9.2
+        ],
+        [
+          33.19,
+          5.22
+        ],
+        [
+          28.81,
+          0.13
+        ],
+        [
+          25.66,
+          -5.8
+        ],
+        [
+          5.14,
+          -57.91
+        ],
+        [
+          3.39,
+          -64.39
+        ],
+        [
+          3.13,
+          -71.11
+        ],
+        [
+          4.37,
+          -77.71
+        ],
+        [
+          7.05,
+          -83.87
+        ],
+        [
+          11.03,
+          -89.28
+        ],
+        [
+          16.12,
+          -93.67
+        ],
+        [
+          22.05,
+          -96.81
+        ],
+        [
+          28.54,
+          -98.56
+        ],
+        [
+          35.25,
+          -98.82
+        ],
+        [
+          41.85,
+          -97.58
+        ],
+        [
+          48.02,
+          -94.9
+        ],
+        [
+          53.43,
+          -90.92
+        ],
+        [
+          57.81,
+          -85.83
+        ],
+        [
+          60.96,
+          -79.9
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_AREA_SOCCER",
+      "name": "体育场中心草坪（规划参考）",
+      "type": "sportsfield",
+      "source": "SRC_YCWB_20240731",
+      "verified": false,
+      "polygon": [
+        [
+          16.86,
+          -63.61
+        ],
+        [
+          48.5,
+          -76.07
+        ],
+        [
+          69.75,
+          -22.1
+        ],
+        [
+          38.12,
+          -9.64
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_AREA_COURT_1",
+      "name": "室外篮球场（规划参考）",
+      "type": "sportsfield",
+      "source": "SRC_YCWB_20240731",
+      "verified": false,
+      "polygon": [
+        [
+          12.52,
+          20.86
+        ],
+        [
+          38.57,
+          10.6
+        ],
+        [
+          48.83,
+          36.65
+        ],
+        [
+          22.78,
+          46.92
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_AREA_PLAZA_GATE",
+      "name": "英歌山主校门迎宾广场",
+      "type": "plaza",
+      "source": "SRC_YCWB_20240731",
+      "verified": false,
+      "polygon": [
+        [
+          -96.59,
+          -65.13
+        ],
+        [
+          -37.04,
+          -88.59
+        ],
+        [
+          -28.25,
+          -66.26
+        ],
+        [
+          -87.8,
+          -42.8
+        ]
+      ]
+    },
+    {
+      "id": "PNCS_AREA_GARDEN_MID",
+      "name": "教学楼中庭花园",
+      "type": "garden",
+      "source": "SRC_YCWB_20240731",
+      "verified": false,
+      "polygon": [
+        [
+          -78.52,
+          -5.61
+        ],
+        [
+          -9.67,
+          -32.73
+        ],
+        [
+          -4.54,
+          -19.71
+        ],
+        [
+          -73.39,
+          7.41
+        ]
+      ]
+    }
+  ],
+  "offCampus": [
+    {
+      "id": "PNCS_OFF_YINGGESHAN",
+      "name": "英歌山大道（校外主干道）",
+      "type": "offcampus_road",
+      "width": 24.0,
+      "source": "SRC_OSM_573721013",
+      "points": [
+        [
+          -212.92,
+          -49.4
+        ],
+        [
+          -45.45,
+          -115.37
+        ],
+        [
+          122.03,
+          -181.34
+        ]
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "PNCS_LM_FLAGPOLE",
+      "name": "潮实高中迎宾升旗广场（规划参考）",
+      "category": "广场",
+      "description": "普宁市潮实高级中学于2024年7月在大坝镇英歌山工业园落成，占地约73亩、总建面超10万平方米，提供2100+优质高中学位（具体各楼朝向待官方总平图复核）。",
+      "position": [
+        -59.49,
+        -58.25
+      ],
+      "facingDeg": 21.5,
+      "verified": false,
+      "source": "SRC_YCWB_20240731"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Toto/Scenes/00_Bootstrap.unity
+    guid: 72bba690fad89f641a5c7cbcc4e3bc97
+  - enabled: 1
+    path: Assets/_Toto/Scenes/01_MainMenu.unity
+    guid: 5ce0ddab04c6b7c459e2b90096115f46
+  - enabled: 1
+    path: Assets/_Toto/Scenes/11_HaizhuCampus_Gameplay.unity
+    guid: abb56587415da2446a6d212a1349c0c8
+  - enabled: 1
+    path: Assets/_Toto/Scenes/13_HaizhuCampus_Walk.unity
+    guid: c2e9abc84647c474ea4f5bcf335b1590
+  - enabled: 1
+    path: Assets/_Toto/Scenes/21_JiedongNo1_Gameplay.unity
+    guid: 6bd0d6541e84ca54f800ddc190567e33
+  - enabled: 1
+    path: Assets/_Toto/Scenes/23_JiedongNo1_Walk.unity
+    guid: 600cf15ff9d876a4fba344cf1ac69583
+  - enabled: 1
+    path: Assets/_Toto/Scenes/31_GDPolice_Jiahe_Gameplay.unity
+    guid: 394042a887184a942a6a4c479f9b535b
+  - enabled: 1
+    path: Assets/_Toto/Scenes/32_GDPolice_Jiahe_Walk.unity
+    guid: 405740e54dec9fe43a2253dd4fa0392f
+  - enabled: 1
+    path: Assets/_Toto/Scenes/35_GDPolice_Binjiang_Gameplay.unity
+    guid: 6ce2df7fdc5f62143b562cde5204fb30
+  - enabled: 1
+    path: Assets/_Toto/Scenes/36_GDPolice_Binjiang_Walk.unity
+    guid: 3ee2c058b5125f548941cfa995368264
+  - enabled: 1
+    path: Assets/_Toto/Scenes/41_JieyangZhenli_Gameplay.unity
+    guid: 02e4534eccb7f8840a0c2caa7db7e699
+  - enabled: 1
+    path: Assets/_Toto/Scenes/42_JieyangZhenli_Walk.unity
+    guid: 3dc7ed8b0c6e6cb4fafe01a4af42f1fd
+  - enabled: 1
+    path: Assets/_Toto/Scenes/51_PuningChaosShi_Gameplay.unity
+    guid: 818cea90c929db847bee8af07c440b42
+  - enabled: 1
+    path: Assets/_Toto/Scenes/52_PuningChaosShi_Walk.unity
+    guid: e229fb8ec70fb324e84101df4c40bac9
+  - enabled: 1
+    path: Assets/_Toto/Scenes/61_ZhongkaiBaiyun_Gameplay.unity
+    guid: 094cca2a971a0a14686f3d65fe0f9d3e
+  - enabled: 1
+    path: Assets/_Toto/Scenes/62_ZhongkaiBaiyun_Walk.unity
+    guid: 48de13190debd794896d20592fb6f6a2
+  - enabled: 1
+    path: Assets/_Toto/Scenes/80_BadmintonActivity.unity
+    guid: fe1782c563d5e3040a4cf99126554cb1
+  - enabled: 1
+    path: Assets/_Toto/Scenes/81_HongQuanBossArena.unity
+    guid: 8be380dee594c24419a302b8f9da2693
+  - enabled: 1
+    path: Assets/_Toto/Scenes/82_PilotFlightActivity.unity
+    guid: 583be156ff6a63647976e6461ed48643
+  - enabled: 1
+    path: Assets/_Toto/Scenes/83_PolicePatrolActivity.unity
+    guid: aad40c92de34d13489b0bafcd041df3c
+  - enabled: 1
+    path: Assets/_Toto/Scenes/90_TestTrack.unity
+    guid: 7a2548212f899574a9797803013e9a76
+  - enabled: 0
+    path: Assets/_Toto/Scenes/10_HaizhuCampus_Blockout.unity
+    guid: 3ab66b54c72e88e4494554e527081a92
+  - enabled: 0
+    path: Assets/_Toto/Scenes/12_HaizhuCampus_Landmarks.unity
+    guid: 76a409dc1d2857140bb5ea0baf9d5e24
+  - enabled: 0
+    path: Assets/_Toto/Scenes/20_JiedongNo1_Blockout.unity
+    guid: c0c5de80987bf6043af0d0b1c4721a46
+  - enabled: 0
+    path: Assets/_Toto/Scenes/22_JiedongNo1_Landmarks.unity
+    guid: 33785b21d835b744e8471d7a99feaf13
+  - enabled: 0
+    path: Assets/_Toto/Scenes/30_GDPolice_Jiahe_Blockout.unity
+    guid: 996c48269cec18447a8e6103e9bff22f
+  - enabled: 0
+    path: Assets/_Toto/Scenes/33_GDPolice_Jiahe_Landmarks.unity
+    guid: 1857276c904b7fe4a8f91316d22520a0
+  - enabled: 0
+    path: Assets/_Toto/Scenes/34_GDPolice_Binjiang_Blockout.unity
+    guid: 5fe61fa2e86284148ad82dc10373c356
+  - enabled: 0
+    path: Assets/_Toto/Scenes/37_GDPolice_Binjiang_Landmarks.unity
+    guid: f44f22aa7589d344584adb014ab34b1f
+  - enabled: 0
+    path: Assets/_Toto/Scenes/40_JieyangZhenli_Blockout.unity
+    guid: 046abe7ad02e2fe47a707f40bf7c5347
+  - enabled: 0
+    path: Assets/_Toto/Scenes/43_JieyangZhenli_Landmarks.unity
+    guid: 7e3fd09d2210c924baee6f1f3c6fa34c
+  - enabled: 0
+    path: Assets/_Toto/Scenes/50_PuningChaosShi_Blockout.unity
+    guid: de3619ca6aa3e224c9077f6c024592cf
+  - enabled: 0
+    path: Assets/_Toto/Scenes/53_PuningChaosShi_Landmarks.unity
+    guid: f9c2c00c8c40f0942ba0d20550a6cc83
+  - enabled: 0
+    path: Assets/_Toto/Scenes/60_ZhongkaiBaiyun_Blockout.unity
+    guid: 4ab05b4e77eea3c4d85057e4b595e813
+  - enabled: 0
+    path: Assets/_Toto/Scenes/63_ZhongkaiBaiyun_Landmarks.unity
+    guid: a264e115e3683824f8a24497522d095c
+  - enabled: 0
+    path: Assets/_Toto/Scenes/20_Toto_Showcase.unity
+    guid: cbc1bded8659ba248bbb472675720df0
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

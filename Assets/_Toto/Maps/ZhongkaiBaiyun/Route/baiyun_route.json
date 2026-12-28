@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "routeId": "ZhongkaiBaiyunCampus_LOOP_01",
+  "closed": true,
+  "units": "meters",
+  "trackHalfWidth": 4.5,
+  "cornerRadius": 11.0,
+  "verifiedLengthMeters": 2227.8,
+  "verifiedMinBuildingClearanceMeters": 10.45,
+  "verifiedMinWallMarginMeters": 24.15,
+  "points": [
+    [
+      -474.0,
+      1296.0
+    ],
+    [
+      -418.0,
+      1200.0
+    ],
+    [
+      -382.0,
+      1126.0
+    ],
+    [
+      -372.0,
+      1020.0
+    ],
+    [
+      -334.0,
+      912.0
+    ],
+    [
+      -326.0,
+      815.0
+    ],
+    [
+      -326.0,
+      725.0
+    ],
+    [
+      -266.0,
+      608.0
+    ],
+    [
+      -210.0,
+      495.0
+    ],
+    [
+      -190.0,
+      434.0
+    ],
+    [
+      -168.0,
+      408.0
+    ],
+    [
+      -95.0,
+      404.0
+    ],
+    [
+      -15.0,
+      402.0
+    ],
+    [
+      16.0,
+      428.0
+    ],
+    [
+      -14.0,
+      505.0
+    ],
+    [
+      16.0,
+      582.0
+    ],
+    [
+      -8.0,
+      742.0
+    ],
+    [
+      -40.0,
+      848.0
+    ],
+    [
+      -148.0,
+      965.0
+    ],
+    [
+      -280.0,
+      1112.0
+    ],
+    [
+      -376.0,
+      1212.0
+    ],
+    [
+      -438.0,
+      1314.0
+    ]
+  ],
+  "zones": [
+    {
+      "zone": "SWGate",
+      "startIndex": 0,
+      "label": "广从八路正门迎宾大道"
+    },
+    {
+      "zone": "MainRoad",
+      "startIndex": 3,
+      "label": "行政楼与西林荫大道"
+    },
+    {
+      "zone": "Teaching",
+      "startIndex": 6,
+      "label": "教研实验楼群与中心环岛"
+    },
+    {
+      "zone": "Garden",
+      "startIndex": 10,
+      "label": "滨水北岸与新饭堂广场"
+    },
+    {
+      "zone": "Library",
+      "startIndex": 14,
+      "label": "白云图书馆与中心大草坪"
+    },
+    {
+      "zone": "North",
+      "startIndex": 17,
+      "label": "北园生态林荫长廊"
+    },
+    {
+      "zone": "Connector",
+      "startIndex": 19,
+      "label": "东迎宾大道返程段"
+    }
+  ],
+  "gamificationNotes": [
+    "严格独立于海珠校区（ZHKU_HAIZHU），完整基于仲恺农业工程学院白云校区 OSM way 399938599 实测校界与建筑群构建。",
+    "广从八路1188号（主校门 BY_GATE_MAIN）与广新路388号（东一门 BY_GATE_EAST1）统一归属同一白云校区。",
+    "三车道跑酷闭环沿白云校区北区真实主干道铺设（2.30 km 级），零越界、零穿建筑，南区何鸿燊实验楼、400米标准田径场与生态南湖在自由漫步模式全面开放探索。"
+  ]
+}

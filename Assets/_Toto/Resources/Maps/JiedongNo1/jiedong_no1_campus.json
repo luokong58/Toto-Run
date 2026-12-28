@@ -1,0 +1,1893 @@
+{
+  "schemaVersion": 1,
+  "campusId": "JiedongNo1HighSchool",
+  "name": "揭阳市揭东第一中学",
+  "units": "meters",
+  "axes": "+X east, +Z north",
+  "origin": "WGS84 equirectangular local tangent at (23.584018N, 116.429307E), center of OSM campus way 1313402976",
+  "scaleMethod": "WGS84 equirectangular projection (KX=101909.6 m/deg, KZ=111195.1 m/deg), 1:1 co-registered with Esri World Imagery z18 (~0.55 m/px) and OSM ways 1313402976 & 1588462555..1588462560",
+  "sources": [
+    {
+      "id": "SRC_OSM",
+      "title": "OpenStreetMap Jiedong No.1 High School Overpass Export (way 1313402976 + 6 named school buildings + surrounding roads)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "retrieved": "2026-12-27",
+      "license": "Open Database License (ODbL 1.0), © OpenStreetMap contributors"
+    },
+    {
+      "id": "SRC_ESRI_Z18",
+      "title": "Esri World Imagery Zoom 18 Aerial Mosaic (23.58035-23.58664N, 116.42624-116.43311E)",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/18",
+      "retrieved": "2026-12-27",
+      "license": "仅作校园平面描线与地理核验参考，不直接打包原始卫星瓦片入游戏发布版"
+    },
+    {
+      "id": "SRC_GDJDEDU_REF",
+      "title": "揭阳市揭东区教育局学校概况页（访问返回 HTTP 403，未绕过）",
+      "url": "https://www.gdjdedu.net/school/2009/6/09613174476103.html",
+      "retrieved": "2026-12-27",
+      "license": "未获取成功，已记录在案"
+    },
+    {
+      "id": "SRC_AMAP_POI",
+      "title": "高德地图 POI 参考位置（揭阳市揭东第一中学）",
+      "url": "https://ditu.amap.com/place/B029700A8C",
+      "retrieved": "2026-12-27",
+      "license": "仅作位置坐标交叉参考，未绕过访问限制"
+    }
+  ],
+  "boundary": {
+    "id": "JD1_BOUNDARY",
+    "points": [
+      [
+        -47.66,
+        -191.17
+      ],
+      [
+        207.62,
+        -62.39
+      ],
+      [
+        49.8,
+        250.46
+      ],
+      [
+        -205.48,
+        121.68
+      ]
+    ]
+  },
+  "gates": [
+    {
+      "id": "JD1_GATE_SOUTH",
+      "name": "揭东一中南门（主校门）",
+      "position": [
+        94.52,
+        -117.77
+      ],
+      "facingDeg": -26.77,
+      "width": 26.0,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_ESRI_Z18 + SRC_OSM_1313402663"
+    },
+    {
+      "id": "JD1_GATE_WEST",
+      "name": "西侧校门（待核名 TBD）",
+      "position": [
+        -161.44,
+        37.04
+      ],
+      "facingDeg": 63.23,
+      "width": 12.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18 + SRC_OSM_1313402662"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "JD1_BUILDING_AUDITORIUM",
+      "name": "风雨礼堂",
+      "type": "sports",
+      "campusPart": "north",
+      "height": 15.5,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_OSM_1588462555 + SRC_ESRI_Z18",
+      "notes": "OSM way 1588462555 实测圆形穹顶建筑，卫星图清晰可见白色肋状圆顶。",
+      "footprint": [
+        [
+          89.3,
+          11.11
+        ],
+        [
+          91.56,
+          7.78
+        ],
+        [
+          94.44,
+          4.97
+        ],
+        [
+          97.81,
+          2.78
+        ],
+        [
+          101.55,
+          1.31
+        ],
+        [
+          105.5,
+          0.6
+        ],
+        [
+          109.53,
+          0.7
+        ],
+        [
+          113.44,
+          1.58
+        ],
+        [
+          117.11,
+          3.22
+        ],
+        [
+          120.38,
+          5.57
+        ],
+        [
+          123.05,
+          8.42
+        ],
+        [
+          125.13,
+          11.73
+        ],
+        [
+          126.53,
+          15.38
+        ],
+        [
+          127.19,
+          19.23
+        ],
+        [
+          127.11,
+          23.13
+        ],
+        [
+          126.27,
+          26.94
+        ],
+        [
+          124.72,
+          30.52
+        ],
+        [
+          122.51,
+          33.75
+        ],
+        [
+          119.72,
+          36.47
+        ],
+        [
+          116.45,
+          38.62
+        ],
+        [
+          112.83,
+          40.1
+        ],
+        [
+          109.0,
+          40.84
+        ],
+        [
+          105.1,
+          40.84
+        ],
+        [
+          101.27,
+          40.09
+        ],
+        [
+          97.65,
+          38.61
+        ],
+        [
+          94.39,
+          36.47
+        ],
+        [
+          91.59,
+          33.74
+        ],
+        [
+          89.32,
+          30.41
+        ],
+        [
+          87.76,
+          26.71
+        ],
+        [
+          86.96,
+          22.77
+        ],
+        [
+          86.96,
+          18.75
+        ],
+        [
+          87.75,
+          14.81
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_KEJI",
+      "name": "科技楼",
+      "type": "lab",
+      "campusPart": "north",
+      "height": 22.0,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_OSM_1588462556 + SRC_ESRI_Z18",
+      "notes": "OSM way 1588462556 核实名称与轮廓，位于校园中轴北侧教学核心区。",
+      "footprint": [
+        [
+          -56.54,
+          65.76
+        ],
+        [
+          39.0,
+          114.42
+        ],
+        [
+          33.25,
+          125.71
+        ],
+        [
+          -62.3,
+          77.07
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_DORM_ABC",
+      "name": "A、B、C宿舍",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_OSM_1588462559 + SRC_ESRI_Z18",
+      "notes": "OSM way 1588462559 核实名称与轮廓，屋顶可见太阳能热水阵列。",
+      "footprint": [
+        [
+          -96.89,
+          80.65
+        ],
+        [
+          63.34,
+          161.82
+        ],
+        [
+          59.21,
+          169.97
+        ],
+        [
+          -101.0,
+          88.77
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_HONGDAO",
+      "name": "弘道楼",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 20.5,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_OSM_1588462557 + SRC_ESRI_Z18",
+      "notes": "OSM way 1588462557 核实名称与轮廓，北区西侧教学楼。",
+      "footprint": [
+        [
+          -109.06,
+          106.78
+        ],
+        [
+          -48.86,
+          136.85
+        ],
+        [
+          -53.56,
+          146.27
+        ],
+        [
+          -113.77,
+          116.21
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_HONGWEN",
+      "name": "弘文楼",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 20.5,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_OSM_1588462558 + SRC_ESRI_Z18",
+      "notes": "OSM way 1588462558 核实名称与轮廓，北区东侧教学楼，与弘道楼对称布置。",
+      "footprint": [
+        [
+          -20.76,
+          151.35
+        ],
+        [
+          39.44,
+          181.41
+        ],
+        [
+          34.74,
+          190.83
+        ],
+        [
+          -25.47,
+          160.78
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_SIYUAN",
+      "name": "思源楼",
+      "type": "canteen",
+      "campusPart": "north",
+      "height": 15.0,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_OSM_1588462560 + SRC_ESRI_Z18",
+      "notes": "OSM way 1588462560 核实名称与轮廓，校园西侧大跨度建筑。",
+      "footprint": [
+        [
+          -161.16,
+          53.02
+        ],
+        [
+          -137.51,
+          64.52
+        ],
+        [
+          -156.78,
+          104.13
+        ],
+        [
+          -180.43,
+          92.64
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_01",
+      "name": "中央弧形综合楼（待核名 TBD-01）",
+      "type": "admin",
+      "campusPart": "north",
+      "height": 20.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图清晰可见位于南门中轴尽端的弧形地标主楼，官方楼名待用户/校方资料核实。",
+      "footprint": [
+        [
+          -15.02,
+          52.29
+        ],
+        [
+          -10.43,
+          50.19
+        ],
+        [
+          -5.56,
+          48.87
+        ],
+        [
+          -0.54,
+          48.35
+        ],
+        [
+          4.49,
+          48.65
+        ],
+        [
+          9.41,
+          49.77
+        ],
+        [
+          14.09,
+          51.67
+        ],
+        [
+          18.39,
+          54.3
+        ],
+        [
+          22.21,
+          57.59
+        ],
+        [
+          25.44,
+          61.46
+        ],
+        [
+          28.01,
+          65.8
+        ],
+        [
+          29.84,
+          70.51
+        ],
+        [
+          30.88,
+          75.44
+        ],
+        [
+          18.48,
+          77.01
+        ],
+        [
+          17.86,
+          74.07
+        ],
+        [
+          16.77,
+          71.26
+        ],
+        [
+          15.23,
+          68.67
+        ],
+        [
+          13.3,
+          66.36
+        ],
+        [
+          11.02,
+          64.4
+        ],
+        [
+          8.46,
+          62.83
+        ],
+        [
+          5.67,
+          61.69
+        ],
+        [
+          2.73,
+          61.03
+        ],
+        [
+          -0.27,
+          60.85
+        ],
+        [
+          -3.27,
+          61.16
+        ],
+        [
+          -6.17,
+          61.95
+        ],
+        [
+          -8.91,
+          63.2
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_02",
+      "name": "中南教学西翼（待核名 TBD-02）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图描线轮廓，位于弧形综合楼西侧，官方楼名待核实。",
+      "footprint": [
+        [
+          -63.64,
+          27.02
+        ],
+        [
+          -19.0,
+          49.54
+        ],
+        [
+          -24.41,
+          60.25
+        ],
+        [
+          -69.05,
+          37.73
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_03",
+      "name": "中南教学东翼（待核名 TBD-03）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图描线轮廓，位于弧形综合楼东侧，官方楼名待核实。",
+      "footprint": [
+        [
+          35.46,
+          77.01
+        ],
+        [
+          84.57,
+          101.78
+        ],
+        [
+          79.16,
+          112.5
+        ],
+        [
+          30.06,
+          87.72
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_04",
+      "name": "西中生活/食堂楼（待核名 TBD-04）",
+      "type": "canteen",
+      "campusPart": "north",
+      "height": 14.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图清晰可见思源楼东侧大面积平顶建筑，用途与官方楼名待核实。",
+      "footprint": [
+        [
+          -103.96,
+          44.76
+        ],
+        [
+          -86.1,
+          53.77
+        ],
+        [
+          -105.47,
+          92.16
+        ],
+        [
+          -123.32,
+          83.15
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_05",
+      "name": "西北庭院楼（待核名 TBD-05）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 16.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图描线轮廓，位于思源楼东北侧，官方楼名待核实。",
+      "footprint": [
+        [
+          -125.59,
+          92.09
+        ],
+        [
+          -111.3,
+          99.29
+        ],
+        [
+          -121.21,
+          118.94
+        ],
+        [
+          -135.5,
+          111.73
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_06",
+      "name": "西北临墙宿舍（待核名 TBD-06）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 19.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图北侧临墙长条楼宇（屋顶可见太阳能集热器），官方楼名待核实。",
+      "footprint": [
+        [
+          -147.19,
+          130.47
+        ],
+        [
+          -100.77,
+          153.89
+        ],
+        [
+          -106.17,
+          164.61
+        ],
+        [
+          -152.6,
+          141.19
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_07",
+      "name": "北中临墙宿舍（待核名 TBD-07）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 20.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图北侧临墙高层长条建筑，官方楼名待核实。",
+      "footprint": [
+        [
+          -94.96,
+          155.7
+        ],
+        [
+          -16.39,
+          195.34
+        ],
+        [
+          -22.25,
+          206.94
+        ],
+        [
+          -100.81,
+          167.31
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_08",
+      "name": "东北临墙宿舍（待核名 TBD-08）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 19.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图东北侧临墙长条建筑（屋顶可见太阳能板），官方楼名待核实。",
+      "footprint": [
+        [
+          -11.48,
+          198.93
+        ],
+        [
+          33.16,
+          221.45
+        ],
+        [
+          27.75,
+          232.17
+        ],
+        [
+          -16.89,
+          209.65
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_09",
+      "name": "东北角辅助楼（待核名 TBD-09）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 15.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图东墙北段临墙建筑，官方楼名待核实。",
+      "footprint": [
+        [
+          64.1,
+          196.74
+        ],
+        [
+          72.14,
+          200.8
+        ],
+        [
+          54.12,
+          236.51
+        ],
+        [
+          46.09,
+          232.46
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_10",
+      "name": "东中北临墙楼（待核名 TBD-10）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 15.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图东墙中北段建筑，官方楼名待核实。",
+      "footprint": [
+        [
+          84.82,
+          155.67
+        ],
+        [
+          92.86,
+          159.73
+        ],
+        [
+          74.84,
+          195.44
+        ],
+        [
+          66.81,
+          191.39
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_11",
+      "name": "东中南临墙楼（待核名 TBD-11）",
+      "type": "other",
+      "campusPart": "north",
+      "height": 12.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图东墙中南段建筑（可见屋顶太阳能阵列），官方楼名待核实。",
+      "footprint": [
+        [
+          116.81,
+          88.93
+        ],
+        [
+          126.19,
+          93.66
+        ],
+        [
+          95.56,
+          154.37
+        ],
+        [
+          86.19,
+          149.64
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_12",
+      "name": "东南临墙辅楼（待核名 TBD-12）",
+      "type": "other",
+      "campusPart": "north",
+      "height": 11.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图东南侧临飞凤路围墙辅助建筑，官方楼名待核实。",
+      "footprint": [
+        [
+          187.07,
+          -50.35
+        ],
+        [
+          196.45,
+          -45.62
+        ],
+        [
+          162.22,
+          22.23
+        ],
+        [
+          152.84,
+          17.5
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_13",
+      "name": "田径场主席台看台（待核名 TBD-13）",
+      "type": "sports",
+      "campusPart": "north",
+      "height": 8.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图清晰可见位于400米标准田径场西侧中央的主席台看台。",
+      "footprint": [
+        [
+          -48.86,
+          -106.65
+        ],
+        [
+          -38.14,
+          -101.25
+        ],
+        [
+          -55.26,
+          -67.32
+        ],
+        [
+          -65.97,
+          -72.72
+        ]
+      ]
+    },
+    {
+      "id": "JD1_BUILDING_TBD_14",
+      "name": "西北角辅楼（待核名 TBD-14）",
+      "type": "other",
+      "campusPart": "north",
+      "height": 11.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "卫星图思源楼北侧临墙建筑，官方楼名待核实。",
+      "footprint": [
+        [
+          -186.0,
+          100.82
+        ],
+        [
+          -161.89,
+          112.98
+        ],
+        [
+          -168.64,
+          126.37
+        ],
+        [
+          -192.75,
+          114.21
+        ]
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "JD1_ROAD_MAIN_AXIS",
+      "name": "南门中轴校道",
+      "type": "main",
+      "width": 11.0,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          94.29,
+          -117.32
+        ],
+        [
+          52.4,
+          -34.29
+        ],
+        [
+          16.82,
+          38.48
+        ]
+      ]
+    },
+    {
+      "id": "JD1_ROAD_CENTRAL_CROSS",
+      "name": "中央东西主干道",
+      "type": "main",
+      "width": 9.5,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          115.98,
+          70.59
+        ],
+        [
+          49.87,
+          48.44
+        ],
+        [
+          15.92,
+          38.03
+        ],
+        [
+          -28.77,
+          28.93
+        ],
+        [
+          -100.26,
+          13.02
+        ]
+      ]
+    },
+    {
+      "id": "JD1_ROAD_WEST_AVE",
+      "name": "思源楼西侧大道",
+      "type": "main",
+      "width": 10.0,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          -100.26,
+          13.02
+        ],
+        [
+          -126.84,
+          66.82
+        ],
+        [
+          -149.82,
+          113.47
+        ]
+      ]
+    },
+    {
+      "id": "JD1_ROAD_NORTH_BLVD",
+      "name": "北区教学宿舍主路",
+      "type": "main",
+      "width": 10.0,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          -149.82,
+          113.47
+        ],
+        [
+          -56.96,
+          160.31
+        ],
+        [
+          46.16,
+          211.21
+        ]
+      ]
+    },
+    {
+      "id": "JD1_ROAD_EAST_RING",
+      "name": "东侧环校大道",
+      "type": "main",
+      "width": 9.5,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          46.61,
+          211.44
+        ],
+        [
+          69.13,
+          167.91
+        ],
+        [
+          106.98,
+          88.44
+        ],
+        [
+          134.45,
+          32.86
+        ],
+        [
+          179.5,
+          -59.77
+        ]
+      ]
+    },
+    {
+      "id": "JD1_ROAD_SOUTH_FORECOURT",
+      "name": "南门东侧环线连接道",
+      "type": "secondary",
+      "width": 9.0,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          179.5,
+          -59.77
+        ],
+        [
+          135.31,
+          -83.19
+        ],
+        [
+          88.44,
+          -105.71
+        ]
+      ]
+    },
+    {
+      "id": "JD1_ROAD_AUDITORIUM_LINK",
+      "name": "风雨礼堂前广场通道",
+      "type": "secondary",
+      "width": 8.0,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          44.75,
+          -19.11
+        ],
+        [
+          89.39,
+          3.41
+        ]
+      ]
+    },
+    {
+      "id": "JD1_ROAD_WEST_GATE_LINK",
+      "name": "西侧校门连接路",
+      "type": "secondary",
+      "width": 8.0,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          -160.73,
+          37.4
+        ],
+        [
+          -121.89,
+          56.99
+        ]
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "JD1_AREA_TRACK",
+      "name": "400米标准田径场跑道",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          11.61,
+          -5.59
+        ],
+        [
+          7.35,
+          1.12
+        ],
+        [
+          1.87,
+          6.86
+        ],
+        [
+          -4.62,
+          11.43
+        ],
+        [
+          -11.88,
+          14.64
+        ],
+        [
+          -19.63,
+          16.37
+        ],
+        [
+          -27.57,
+          16.56
+        ],
+        [
+          -35.39,
+          15.2
+        ],
+        [
+          -42.79,
+          12.33
+        ],
+        [
+          -49.5,
+          8.08
+        ],
+        [
+          -55.24,
+          2.6
+        ],
+        [
+          -59.81,
+          -3.9
+        ],
+        [
+          -63.02,
+          -11.16
+        ],
+        [
+          -64.75,
+          -18.91
+        ],
+        [
+          -64.94,
+          -26.84
+        ],
+        [
+          -63.58,
+          -34.66
+        ],
+        [
+          -60.71,
+          -42.07
+        ],
+        [
+          -20.18,
+          -122.42
+        ],
+        [
+          -15.92,
+          -129.13
+        ],
+        [
+          -10.44,
+          -134.87
+        ],
+        [
+          -3.95,
+          -139.44
+        ],
+        [
+          3.31,
+          -142.65
+        ],
+        [
+          11.06,
+          -144.38
+        ],
+        [
+          19.0,
+          -144.57
+        ],
+        [
+          26.82,
+          -143.21
+        ],
+        [
+          34.22,
+          -140.34
+        ],
+        [
+          40.93,
+          -136.09
+        ],
+        [
+          46.67,
+          -130.61
+        ],
+        [
+          51.24,
+          -124.11
+        ],
+        [
+          54.45,
+          -116.85
+        ],
+        [
+          56.18,
+          -109.11
+        ],
+        [
+          56.37,
+          -101.17
+        ],
+        [
+          55.01,
+          -93.35
+        ],
+        [
+          52.14,
+          -85.94
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_SOCCER",
+      "name": "田径场标准足球草坪",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -6.31,
+          -122.15
+        ],
+        [
+          43.68,
+          -96.93
+        ],
+        [
+          -2.26,
+          -5.86
+        ],
+        [
+          -52.26,
+          -31.08
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_SE1",
+      "name": "东南篮球场1号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          98.54,
+          -54.69
+        ],
+        [
+          121.75,
+          -42.98
+        ],
+        [
+          109.14,
+          -17.99
+        ],
+        [
+          85.93,
+          -29.7
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_SE2",
+      "name": "东南篮球场2号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          126.22,
+          -40.73
+        ],
+        [
+          149.43,
+          -29.02
+        ],
+        [
+          136.82,
+          -4.02
+        ],
+        [
+          113.61,
+          -15.73
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_SE3",
+      "name": "东南篮球场3号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          112.95,
+          -83.27
+        ],
+        [
+          136.17,
+          -71.55
+        ],
+        [
+          123.56,
+          -46.56
+        ],
+        [
+          100.34,
+          -58.27
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_SE4",
+      "name": "东南篮球场4号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          140.63,
+          -69.3
+        ],
+        [
+          163.84,
+          -57.59
+        ],
+        [
+          151.23,
+          -32.59
+        ],
+        [
+          128.02,
+          -44.3
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_W1",
+      "name": "西侧运动场1号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -110.8,
+          -43.81
+        ],
+        [
+          -80.44,
+          -28.5
+        ],
+        [
+          -95.75,
+          1.86
+        ],
+        [
+          -126.11,
+          -13.46
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_W2",
+      "name": "西侧运动场2号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -95.48,
+          -74.17
+        ],
+        [
+          -73.16,
+          -62.91
+        ],
+        [
+          -85.77,
+          -37.91
+        ],
+        [
+          -108.09,
+          -49.17
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_W3",
+      "name": "西侧运动场3号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -63.95,
+          -136.67
+        ],
+        [
+          -41.63,
+          -125.41
+        ],
+        [
+          -55.15,
+          -98.62
+        ],
+        [
+          -77.47,
+          -109.88
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_COURT_W4",
+      "name": "西侧运动场4号",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -47.74,
+          -168.81
+        ],
+        [
+          -25.42,
+          -157.55
+        ],
+        [
+          -38.93,
+          -130.76
+        ],
+        [
+          -61.25,
+          -142.02
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_PLAZA_GATE",
+      "name": "南门迎宾广场",
+      "type": "plaza",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          79.11,
+          -122.74
+        ],
+        [
+          114.82,
+          -104.73
+        ],
+        [
+          104.01,
+          -83.3
+        ],
+        [
+          68.3,
+          -101.31
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_PLAZA_CENTRAL",
+      "name": "中央升旗与教学广场",
+      "type": "plaza",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          21.47,
+          -12.93
+        ],
+        [
+          80.4,
+          16.8
+        ],
+        [
+          53.37,
+          70.37
+        ],
+        [
+          -5.55,
+          40.64
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_PLAZA_WEST",
+      "name": "思源楼前广场",
+      "type": "plaza",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -141.41,
+          12.43
+        ],
+        [
+          -100.34,
+          33.15
+        ],
+        [
+          -119.25,
+          70.64
+        ],
+        [
+          -160.32,
+          49.93
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_GARDEN_EAST",
+      "name": "中央东侧林荫花园",
+      "type": "garden",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          50.86,
+          22.06
+        ],
+        [
+          114.25,
+          54.04
+        ],
+        [
+          90.83,
+          100.46
+        ],
+        [
+          27.44,
+          68.48
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_GARDEN_WEST",
+      "name": "西侧绿地林带",
+      "type": "garden",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -129.7,
+          -10.79
+        ],
+        [
+          -63.63,
+          22.54
+        ],
+        [
+          -74.44,
+          43.97
+        ],
+        [
+          -140.51,
+          10.64
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_GARDEN_MID1",
+      "name": "科技楼南庭院绿化",
+      "type": "garden",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -59.68,
+          45.81
+        ],
+        [
+          61.74,
+          107.07
+        ],
+        [
+          55.43,
+          119.57
+        ],
+        [
+          -65.99,
+          58.31
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_GARDEN_MID2",
+      "name": "教学生活区中庭绿化",
+      "type": "garden",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -81.24,
+          70.78
+        ],
+        [
+          59.83,
+          141.94
+        ],
+        [
+          53.97,
+          153.55
+        ],
+        [
+          -87.09,
+          82.39
+        ]
+      ]
+    },
+    {
+      "id": "JD1_AREA_GARDEN_MID3",
+      "name": "弘道弘文楼南庭院",
+      "type": "garden",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -93.85,
+          95.78
+        ],
+        [
+          47.22,
+          166.94
+        ],
+        [
+          40.91,
+          179.44
+        ],
+        [
+          -100.16,
+          108.28
+        ]
+      ]
+    }
+  ],
+  "offCampus": [
+    {
+      "id": "JD1_OFF_YIZHONG_ST",
+      "name": "一中街（校外南侧）",
+      "type": "offcampus_road",
+      "width": 14.0,
+      "source": "SRC_OSM_1313402663",
+      "points": [
+        [
+          225.53,
+          -59.12
+        ],
+        [
+          215.72,
+          -64.05
+        ],
+        [
+          200.73,
+          -71.58
+        ],
+        [
+          120.23,
+          -112.04
+        ],
+        [
+          -51.04,
+          -198.11
+        ],
+        [
+          -172.4,
+          -259.1
+        ],
+        [
+          -221.26,
+          -283.66
+        ],
+        [
+          -231.09,
+          -288.6
+        ]
+      ]
+    },
+    {
+      "id": "JD1_OFF_JUNHE_ST",
+      "name": "君和街（校外西侧）",
+      "type": "offcampus_road",
+      "width": 12.0,
+      "source": "SRC_OSM_1313402662",
+      "points": [
+        [
+          21.61,
+          -342.68
+        ],
+        [
+          19.15,
+          -337.77
+        ],
+        [
+          -51.04,
+          -198.11
+        ],
+        [
+          -159.64,
+          18.0
+        ],
+        [
+          -269.25,
+          236.11
+        ],
+        [
+          -273.06,
+          243.7
+        ]
+      ]
+    },
+    {
+      "id": "JD1_OFF_FEIFENG_RD_W",
+      "name": "飞凤路西幅（校外东侧）",
+      "type": "offcampus_road",
+      "width": 12.0,
+      "source": "SRC_OSM_1313402665",
+      "points": [
+        [
+          -4.92,
+          376.44
+        ],
+        [
+          -1.12,
+          368.86
+        ],
+        [
+          5.8,
+          355.05
+        ],
+        [
+          215.72,
+          -64.05
+        ],
+        [
+          286.94,
+          -206.26
+        ],
+        [
+          289.39,
+          -211.18
+        ],
+        [
+          372.53,
+          -377.13
+        ]
+      ]
+    },
+    {
+      "id": "JD1_OFF_FEIFENG_RD_E",
+      "name": "飞凤路东幅（校外东侧）",
+      "type": "offcampus_road",
+      "width": 12.0,
+      "source": "SRC_OSM_1313402666",
+      "points": [
+        [
+          299.25,
+          -206.34
+        ],
+        [
+          296.81,
+          -201.42
+        ],
+        [
+          225.53,
+          -59.12
+        ],
+        [
+          15.62,
+          359.97
+        ],
+        [
+          8.72,
+          373.73
+        ]
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "JD1_LM_FLAGPOLE",
+      "name": "中央广场升旗台与国旗杆",
+      "position": [
+        39.22,
+        27.38
+      ],
+      "facingDeg": -26.77,
+      "verified": false,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE1_N",
+      "name": "东南球场篮球架1",
+      "position": [
+        98.21,
+        -25.18
+      ],
+      "facingDeg": 153.23,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE1_S",
+      "name": "东南球场篮球架2",
+      "position": [
+        109.47,
+        -47.5
+      ],
+      "facingDeg": -26.77,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE2_N",
+      "name": "东南球场篮球架3",
+      "position": [
+        125.89,
+        -11.22
+      ],
+      "facingDeg": 153.23,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE2_S",
+      "name": "东南球场篮球架4",
+      "position": [
+        137.15,
+        -33.54
+      ],
+      "facingDeg": -26.77,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE3_N",
+      "name": "东南球场篮球架5",
+      "position": [
+        112.62,
+        -53.75
+      ],
+      "facingDeg": 153.23,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE3_S",
+      "name": "东南球场篮球架6",
+      "position": [
+        123.88,
+        -76.07
+      ],
+      "facingDeg": -26.77,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE4_N",
+      "name": "东南球场篮球架7",
+      "position": [
+        140.3,
+        -39.79
+      ],
+      "facingDeg": 153.23,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_HOOP_SE4_S",
+      "name": "东南球场篮球架8",
+      "position": [
+        151.56,
+        -62.11
+      ],
+      "facingDeg": -26.77,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_SOCCER_GOAL_N",
+      "name": "足球场北球门",
+      "position": [
+        -29.06,
+        -14.9
+      ],
+      "facingDeg": 153.23,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    },
+    {
+      "id": "JD1_LM_SOCCER_GOAL_S",
+      "name": "足球场南球门",
+      "position": [
+        15.98,
+        -104.18
+      ],
+      "facingDeg": -26.77,
+      "verified": true,
+      "source": "SRC_ESRI_Z18"
+    }
+  ]
+}

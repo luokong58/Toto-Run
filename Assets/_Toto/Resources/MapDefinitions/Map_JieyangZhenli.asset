@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ae497233f382474da0c2940e2d56e5e, type: 3}
+  m_Name: Map_JieyangZhenli
+  m_EditorClassIdentifier: 
+  mapId: JieyangZhenliMiddleSchool
+  schoolId: JieyangZhenli
+  schoolName: "\u63ED\u9633\u5E02\u771F\u7406\u4E2D\u5B66"
+  campusName: "\u4E3B\u6821\u533A"
+  displayName: "\u63ED\u9633\u5E02\u771F\u7406\u4E2D\u5B66\uFF08\u4E3B\u6821\u533A\uFF09"
+  category: "\u63ED\u9633\u6821\u56ED"
+  subtitle: "\u63ED\u9633\u6995\u57CE \xB7 \u9A6C\u7259\u885714\u53F7\uFF08\u59CB\u521B\u4E8E1906\u5E74\uFF09"
+  description: "\u4E25\u683C\u533A\u5206\u4E3B\u6821\u533A\uFF08OSM way 1051188322\uFF09\u4E0E\u5206\u6559\u5904\uFF0C\u6BD7\u90BB\u6995\u6C5F\u5317\u6CB3\uFF0C\u590D\u539F\u6821\u95E8\u3001\u201C\u8FFD\u6C42\u771F\u7406\uFF0C\u5B66\u505A\u771F\u4EBA\u201D\u6821\u8BAD\u5E7F\u573A\u3001\u6559\u5B66\u697C\u7FA4\u4E0E\u5357\u679D\u62F3\u64CD\u573A\u3002"
+  routeSummary: "\u6BCF\u5708 0.26 km \xB7 \u767E\u5E74\u6995\u6C5F\u540D\u6821"
+  verificationStatus: "\u5DF2\u6838\u9A8C\uFF1AOSM\u4E3B\u6821\u533A\u6821\u754C
+    + z18\u822A\u62CD\uFF08\u697C\u540DTBD\uFF09"
+  supportsRunner: 1
+  supportsCampusWalk: 1
+  isPoliceTheme: 0
+  gameplaySceneName: 41_JieyangZhenli_Gameplay
+  walkSceneName: 42_JieyangZhenli_Walk
+  blockoutSceneName: 40_JieyangZhenli_Blockout
+  landmarksSceneName: 43_JieyangZhenli_Landmarks
+  campusJsonResourcePath: Maps/JieyangZhenli/zhenli_campus
+  routeJsonResourcePath: Maps/JieyangZhenli/zhenli_route
+  walkSpawnPoint: {x: -4, y: 0.1, z: 18}
+  walkSpawnYaw: 63.4
+  menuStagePoint: {x: -50.1, y: 0.04, z: 48.3}
+  menuStageYaw: 340
+  expectedLandmarkCount: 5
+  previewImageResourcePath: MapPreviews/preview_zhenli
+  previewImage: {fileID: 2800000, guid: f2a9fdf37c270734c885b2ee0da927b5, type: 3}
+  unlockedByDefault: 1
+  unlockCherryCost: 0

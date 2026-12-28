@@ -1,0 +1,42 @@
+# 广东警官学院滨江校区 · 素材与使用边界
+
+原建筑保持外观。原创展览亭与运动场馆使用独立落位和配色，不与嘉禾混用影像。
+
+原地图的地理依据沿用既有记录，具体出处见 [影像登记](CAMPUS_MEDIA_REFERENCE.md)。包括 © OpenStreetMap contributors，按 [ODbL](https://www.openstreetmap.org/copyright) 标注。图片与视频未获得提取、复制或分发授权。以下授权列描述原始参考材料。新室内模型、摆件、接触阴影和地面引导均在本工程内创作，未导入网络照片、视频帧或第三方三维模型。
+
+未使用校徽、人脸、个人物品、宿舍私密空间及受限场所细节。原有地图基础数据的发布权限需随原工程一并复核。
+
+|建筑|影像索引|已有定位依据|参考材料许可|
+|---|---|---|---|
+|GPB_BUILDING_TBD_01|无直接出处|SRC_OSM_952383922 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_02|无直接出处|SRC_OSM_952384113 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_03|无直接出处|SRC_OSM_952384114 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_04|无直接出处|SRC_OSM_952384115 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_05|无直接出处|SRC_OSM_952386932 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_06|无直接出处|SRC_OSM_952386933 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_07|无直接出处|SRC_OSM_952386934 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_08|无直接出处|SRC_OSM_952386935 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_09|无直接出处|SRC_OSM_952387095 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_10|无直接出处|SRC_OSM_952387096 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_11|无直接出处|SRC_OSM_952584686 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_12|无直接出处|SRC_OSM_952584687 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_13|无直接出处|SRC_OSM_952584688 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_14|无直接出处|SRC_OSM_952584689 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_15|无直接出处|SRC_OSM_952584690 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_16|无直接出处|SRC_OSM_952720396 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_17|无直接出处|SRC_OSM_952720397 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_18|无直接出处|SRC_OSM_952720398 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_19|无直接出处|SRC_OSM_952720399 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_20|无直接出处|SRC_OSM_952720400 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_21|无直接出处|SRC_OSM_952720401 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_22|无直接出处|SRC_OSM_952721731 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_23|无直接出处|SRC_OSM_952721732 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_24|无直接出处|SRC_OSM_952721733 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_25|无直接出处|SRC_OSM_952721734 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_26|无直接出处|SRC_OSM_952721735 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_27|无直接出处|SRC_OSM_952721736 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_28|无直接出处|SRC_OSM_952721737 + SRC_ESRI_Z18|无素材复用许可|
+|GPB_BUILDING_TBD_29|无直接出处|SRC_OSM_952721738 + SRC_ESRI_Z18|无素材复用许可|
+|BJ_OPEN_HOUSE|无直接出处|独立游戏设计|本项目原创|
+|BJ_MATCH_PAVILION|无直接出处|独立游戏设计|本项目原创|
+

@@ -1,0 +1,388 @@
+{
+ "entries": [
+  {
+   "name": "Skin",
+   "hex": "ffc396",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Ear",
+   "hex": "e98462",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Hair",
+   "hex": "231f29",
+   "metal": 0,
+   "gloss": 0.38
+  },
+  {
+   "name": "Frames",
+   "hex": "161a28",
+   "metal": 0.16,
+   "gloss": 0.6
+  },
+  {
+   "name": "Shirt",
+   "hex": "ed3925",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Star",
+   "hex": "ffcf27",
+   "metal": 0.32,
+   "gloss": 0.58
+  },
+  {
+   "name": "Shorts",
+   "hex": "216348",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Shoes",
+   "hex": "157054",
+   "metal": 0,
+   "gloss": 0.41
+  },
+  {
+   "name": "Cloud",
+   "hex": "fff9de",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Iris",
+   "hex": "502833",
+   "metal": 0,
+   "gloss": 0.65
+  },
+  {
+   "name": "Mouth",
+   "hex": "682334",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Tongue",
+   "hex": "ff7770",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Trim",
+   "hex": "ac2421",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Mint",
+   "hex": "66e1ae",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Rubber",
+   "hex": "203145",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Chrome",
+   "hex": "a7cbd3",
+   "metal": 0.74,
+   "gloss": 0.68
+  },
+  {
+   "name": "Blue",
+   "hex": "1777bc",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Orange",
+   "hex": "ff631d",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Cherry",
+   "hex": "d5223e",
+   "metal": 0,
+   "gloss": 0.59
+  },
+  {
+   "name": "Leaf",
+   "hex": "439445",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Gold",
+   "hex": "e99016",
+   "metal": 0.48,
+   "gloss": 0.63
+  },
+  {
+   "name": "Sea",
+   "hex": "15c9d9",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Ice",
+   "hex": "93faff",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Berry",
+   "hex": "8a57ce",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Wood",
+   "hex": "bc7448",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Bark",
+   "hex": "724537",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Palm",
+   "hex": "236449",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Fern",
+   "hex": "2b925d",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Lime",
+   "hex": "79c954",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Sun",
+   "hex": "b3dc57",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Bloom",
+   "hex": "f47291",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Petal",
+   "hex": "ffb496",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Brick",
+   "hex": "bc6350",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Clay",
+   "hex": "da8051",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Wall",
+   "hex": "ffeecb",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Stone",
+   "hex": "ddd0b4",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Glass",
+   "hex": "35657c",
+   "metal": 0.22,
+   "gloss": 0.75
+  },
+  {
+   "name": "Sky",
+   "hex": "61a8b5",
+   "metal": 0.18,
+   "gloss": 0.68
+  },
+  {
+   "name": "Pool",
+   "hex": "1c888d",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Steel",
+   "hex": "42586c",
+   "metal": 0.34,
+   "gloss": 0.24
+  },
+  {
+   "name": "Slate",
+   "hex": "647484",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Concrete",
+   "hex": "b8b5ac",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Rust",
+   "hex": "984338",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Pearl",
+   "hex": "fff9ee",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Pine",
+   "hex": "18463e",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Bronze",
+   "hex": "684634",
+   "metal": 0.56,
+   "gloss": 0.24
+  },
+  {
+   "name": "Olive",
+   "hex": "518e32",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "Blush",
+   "hex": "ffa183",
+   "metal": 0,
+   "gloss": 0.24
+  },
+  {
+   "name": "CourtGreen",
+   "hex": "16825b",
+   "metal": 0,
+   "gloss": 0.3
+  },
+  {
+   "name": "MapleFloor",
+   "hex": "dfa968",
+   "metal": 0,
+   "gloss": 0.55
+  },
+  {
+   "name": "LineWhite",
+   "hex": "ffffff",
+   "metal": 0,
+   "gloss": 0.35
+  },
+  {
+   "name": "LEDLight",
+   "hex": "fffbe8",
+   "metal": 0,
+   "gloss": 0.82
+  },
+  {
+   "name": "ScoreboardDark",
+   "hex": "121923",
+   "metal": 0.35,
+   "gloss": 0.48
+  },
+  {
+   "name": "BullHide",
+   "hex": "7b3626",
+   "metal": 0,
+   "gloss": 0.22
+  },
+  {
+   "name": "BullHideDark",
+   "hex": "4c2018",
+   "metal": 0,
+   "gloss": 0.26
+  },
+  {
+   "name": "HornIvory",
+   "hex": "f2e3be",
+   "metal": 0,
+   "gloss": 0.46
+  },
+  {
+   "name": "AmberEye",
+   "hex": "ffae1a",
+   "metal": 0,
+   "gloss": 0.88
+  },
+  {
+   "name": "BronzeArmor",
+   "hex": "8f6332",
+   "metal": 0.68,
+   "gloss": 0.64
+  },
+  {
+   "name": "CrimsonVelvet",
+   "hex": "a81728",
+   "metal": 0,
+   "gloss": 0.28
+  },
+  {
+   "name": "BrightGold",
+   "hex": "ffd344",
+   "metal": 0.62,
+   "gloss": 0.76
+  },
+  {
+   "name": "DarkStone",
+   "hex": "595e66",
+   "metal": 0,
+   "gloss": 0.2
+  },
+  {
+   "name": "JadeStone",
+   "hex": "3b7d6b",
+   "metal": 0,
+   "gloss": 0.52
+  },
+  {
+   "name": "FlameCore",
+   "hex": "ff6d1f",
+   "metal": 0,
+   "gloss": 0.78
+  },
+  {
+   "name": "MistPeak",
+   "hex": "6d8da3",
+   "metal": 0,
+   "gloss": 0.18
+  }
+ ]
+}

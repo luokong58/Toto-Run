@@ -1,0 +1,278 @@
+{
+  "school": "揭阳市真理中学主校区",
+  "id": "JieyangZhenliMiddleSchool",
+  "reviewDate": "2026-12-28",
+  "searchTasks": [
+    "揭阳市真理中学主校区 校园风光 官方 开放日",
+    "揭阳市真理中学主校区 航拍 校园宣传片",
+    "揭阳市真理中学主校区 校园漫步 生活实拍 B站 抖音",
+    "揭阳市真理中学主校区 教学楼内部 公开教室",
+    "揭阳市真理中学主校区 图书馆内部",
+    "揭阳市真理中学主校区 食堂 就餐大厅",
+    "揭阳市真理中学主校区 体育馆 公开比赛",
+    "揭阳市真理中学主校区 宿舍公共区",
+    "揭阳市真理中学主校区 实验楼 公共展览"
+  ],
+  "media": [
+    {
+      "code": "ZL01",
+      "date": "待核",
+      "url": "https://static.nfnews.com/content/202612/01/c13040804.html",
+      "source": "地方新闻索引",
+      "target": "全校",
+      "note": "报道未能打开，排除分教处混用。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "ZL02",
+      "date": "待核",
+      "url": "https://www.bilibili.com/video/BV11X4y1o7Lu/",
+      "source": "视频候选 · 回校记录",
+      "target": "全校",
+      "note": "未能播放，校址未核，不采用。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "ZL03",
+      "date": "待核",
+      "url": "https://www.bilibili.com/video/BV1r6421Z7eq/",
+      "source": "视频候选 · 百年老校",
+      "target": "全校",
+      "note": "未能打开核对，不采用。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "ZL04",
+      "date": "2025-01-03",
+      "url": "https://jjjc.jyrongcheng.gov.cn/index/index/detail?ID=1750",
+      "source": "榕城区公开报道 · 学生食堂",
+      "target": "食堂综合楼",
+      "note": "确认食堂综合楼项目当时正在建设。位置、校区分部、竣工状态和室内情况均未核。餐厅项目只作游戏功能参考。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    }
+  ],
+  "buildings": [
+    {
+      "id": "ZL_BUILDING_TBD_01",
+      "school": "揭阳市真理中学主校区",
+      "campus": "JieyangZhenliMiddleSchool",
+      "name": "北侧临江教学楼（待核名 TBD-01）",
+      "records": [
+        "ZL01"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "ZL_BUILDING_TBD_02",
+      "school": "揭阳市真理中学主校区",
+      "campus": "JieyangZhenliMiddleSchool",
+      "name": "西侧红顶综合主楼（待核名 TBD-02）",
+      "records": [
+        "ZL01"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "校园展览",
+          "x": -3.58,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "公共沙龙",
+          "x": 8.01,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "收藏展厅",
+          "x": -3.58,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "开放阅览",
+          "x": 8.01,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "ZL_BUILDING_TBD_03",
+      "school": "揭阳市真理中学主校区",
+      "campus": "JieyangZhenliMiddleSchool",
+      "name": "南侧教学楼（待核名 TBD-03）",
+      "records": [
+        "ZL01"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "ZL_BUILDING_TBD_04",
+      "school": "揭阳市真理中学主校区",
+      "campus": "JieyangZhenliMiddleSchool",
+      "name": "西南角辅楼（待核名 TBD-04）",
+      "records": [
+        "ZL01",
+        "ZL04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "就餐区",
+          "x": 0,
+          "z": 7.18,
+          "floor": 1
+        },
+        {
+          "label": "取餐与回收",
+          "x": 0,
+          "z": 13.81,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "ZL_MATCH_PAVILION",
+      "school": "揭阳市真理中学主校区",
+      "campus": "JieyangZhenliMiddleSchool",
+      "name": "羽球运动馆 · 创作",
+      "records": [],
+      "locationSource": "独立游戏设计",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "本项目原创",
+      "confidence": "非实景对象",
+      "verification": "纯创作",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "羽球场",
+          "x": 0,
+          "z": 9.05,
+          "floor": 1
+        },
+        {
+          "label": "看台",
+          "x": 6.686999999999999,
+          "z": 12.15,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "原创，不对应真实建筑",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    }
+  ]
+}

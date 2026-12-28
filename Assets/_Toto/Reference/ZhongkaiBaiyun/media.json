@@ -1,0 +1,2536 @@
+{
+  "school": "仲恺农业工程学院白云校区",
+  "id": "ZhongkaiBaiyunCampus",
+  "reviewDate": "2026-12-28",
+  "searchTasks": [
+    "仲恺农业工程学院白云校区 校园风光 官方 开放日",
+    "仲恺农业工程学院白云校区 航拍 校园宣传片",
+    "仲恺农业工程学院白云校区 校园漫步 生活实拍 B站 抖音",
+    "仲恺农业工程学院白云校区 教学楼内部 公开教室",
+    "仲恺农业工程学院白云校区 图书馆内部",
+    "仲恺农业工程学院白云校区 食堂 就餐大厅",
+    "仲恺农业工程学院白云校区 体育馆 公开比赛",
+    "仲恺农业工程学院白云校区 宿舍公共区",
+    "仲恺农业工程学院白云校区 实验楼 公共展览"
+  ],
+  "media": [
+    {
+      "code": "BY01",
+      "date": "2023-09-11",
+      "url": "https://news.zhku.edu.cn/info/1004/66221.htm",
+      "source": "官方转载 · 图书馆启用",
+      "target": "图书馆",
+      "note": "核实七层、14个书库阅览区、43间研修室、2个学术报告厅及橙白色、中庭、二楼电子借阅机。没有逐层平面依据。原图未成功加载。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY02",
+      "date": "2025-10-10",
+      "url": "https://tyb.zhku.edu.cn/info/1167/3464.htm",
+      "source": "官方图集 · 场馆",
+      "target": "体育馆",
+      "note": "可核霍英东体育馆及室外场地名称，球场内部按游戏设计。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY03",
+      "date": "2026-08-06",
+      "url": "https://jjc.zhku.edu.cn/info/1169/3894.htm",
+      "source": "官方 · 二期验收",
+      "target": "教学实验楼、体育馆、学生活动中心",
+      "note": "项目类型及范围，未据此推断房间。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY04",
+      "date": "待核",
+      "url": "https://news.zhku.edu.cn/gyzk/xyfg.htm",
+      "source": "校方图集 · 白云条目",
+      "target": "图书馆、校门、行政楼",
+      "note": "有校区标注的外观及内景条目，待多角度补证。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY05",
+      "date": "2021-09-13",
+      "url": "https://www.bilibili.com/video/BV1uv411w7e8/",
+      "source": "视频候选 · 欢迎了解白云校区",
+      "target": "全景",
+      "note": "片长 01:15。仅在 00:01 单个瞬间见「礼堂」文字、局部弧面及绿植，登录提示遮挡，无法确认建筑。无有效连续片段。原页禁止未经授权转载。拍摄发布早于新馆启用，排除。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": "00:01",
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY06",
+      "date": "2024-08-29",
+      "url": "https://news.zhku.edu.cn/info/1003/107683.htm",
+      "source": "官方报道 · 研学实访",
+      "target": "图书馆",
+      "note": "可核柱面展示、绿色 T 形台灯等公共陈设。无逐层定位。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY07",
+      "date": "2024-05-08",
+      "url": "https://news.zhku.edu.cn/info/1050/95583.htm",
+      "source": "官方照片 · 白云校区图书馆内景",
+      "target": "图书馆",
+      "note": "已核照片标注。见白色横栏、暖木阶梯陈设、细边条及圆弧形悬挑底部。只参考可见造型，未取得尺度及逐层关系。原工程图集的第 06 张按照片标题归入白云，排除海珠。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY08",
+      "date": "2024-05-08",
+      "url": "https://news.zhku.edu.cn/info/1050/95573.htm",
+      "source": "校方图集 · 图书馆外观",
+      "target": "图书馆",
+      "note": "外观页索引。不能用于推断内部。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY09",
+      "date": "2025-06-19",
+      "url": "https://news.zhku.edu.cn/info/1002/141273.htm",
+      "source": "官方 · 毕业典礼",
+      "target": "图书馆",
+      "note": "仅核实一楼有报告厅。未据此推断位置、数量或通道。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY10",
+      "date": "2026-07-18",
+      "url": "https://app.gaokaozhitongche.com/newsguide/h/YGJDM18X",
+      "source": "暑假开放安排转载 · 白云条目",
+      "target": "图书馆",
+      "note": "一楼自习室的功能佐证。无布局图。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY11",
+      "date": "2026-10-16",
+      "url": "https://news.zhku.edu.cn/info/1004/179343.htm",
+      "source": "校方转载 · 羊城晚报校馆报道",
+      "target": "图书馆",
+      "note": "文字佐证梯田式层次、绿色台灯和书墙。文中提及视频，未取得可核实连续画面。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY12",
+      "date": "待核",
+      "url": "https://news.zhku.edu.cn/info/1004/179353.htm",
+      "source": "校方报道关联页索引",
+      "target": "图书馆",
+      "note": "关联条目不能读取。未采用。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY13",
+      "date": "2023-09-26",
+      "url": "https://wlzx.zhku.edu.cn/info/1089/1859.htm",
+      "source": "校方 · 多媒体课室更新",
+      "target": "教学楼D",
+      "note": "D 栋课室设备更新，报道列出智慧屏、投影、音箱、班牌。用于普通公开教学环境的美术设计，未分配到实际楼层。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY14",
+      "date": "2024-04-12",
+      "url": "https://hxhg.zhku.edu.cn/info/1028/4382.htm",
+      "source": "校方 · 院庆活动公告",
+      "target": "教学楼D",
+      "note": "D 栋架空层展览及二楼活动的文字依据，不支持复原教室位置。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY15",
+      "date": "2024-04-28",
+      "url": "https://news.zhku.edu.cn/info/1004/94163.htm",
+      "source": "校方转载 · 广东教育馆舍报道",
+      "target": "图书馆",
+      "note": "印证两馆面积区别和新馆橙白色调，不提供楼层布局。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY16",
+      "date": "2024-04-28",
+      "url": "https://news.zhku.edu.cn/info/1004/94243.htm",
+      "source": "校方转载 · 寄语陈列",
+      "target": "图书馆",
+      "note": "二楼大厅曾设捐书寄语陈列。报道对柜面数的表述有出入，不采用数量与位置。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY17",
+      "date": "2024-09-30",
+      "url": "https://news.zhku.edu.cn/info/1075/111563.htm",
+      "source": "校方 · 专题展",
+      "target": "图书馆",
+      "note": "可核当年二楼曾办短期展，无法由此确认常设展厅或楼层连接。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY18",
+      "date": "2025-09-23",
+      "url": "https://news.zhku.edu.cn/info/1074/148393.htm",
+      "source": "校方 · 培训开班",
+      "target": "图书馆",
+      "note": "二楼曾有教职工活动空间。开放条件与具体布局不明，不据此增设参观区域。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "BY19",
+      "date": "待核",
+      "url": "https://v.eol.cn/video/detail?videoid=53205",
+      "source": "视频候选 · 中国教育在线校庆报道关联页",
+      "target": "图书馆",
+      "note": "公开播放器访问超时。未能观看，未下载，无时间码。未将校庆活动推定为室内导览。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    }
+  ],
+  "buildings": [
+    {
+      "id": "BY_BLDG_ADMIN",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "行政楼",
+      "records": [
+        "BY04"
+      ],
+      "locationSource": "SRC_OSM_1300525093 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "校园展览",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "公共沙龙",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "收藏展厅",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "开放阅览",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [
+        "BY04"
+      ],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_13",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓13栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525106 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_14",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓14栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525107 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_15",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓15栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525108 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_10",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓10栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525109 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_11",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓11栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525110 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_12",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓12栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525111 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_09",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓9栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525112 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.01,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.01,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.01,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.01,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_08",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓8栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525113 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.01,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.01,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.01,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.01,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_07",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓7栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525114 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.7220000000000001,
+          "z": 5.640000000000001,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 4.867999999999999,
+          "z": 5.640000000000001,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.7220000000000001,
+          "z": 5.640000000000001,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 4.867999999999999,
+          "z": 5.640000000000001,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_16",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓16栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525115 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_17",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓17栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525116 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_18",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓18栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300525117 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_21",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓21栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300526348 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_22",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓22栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300526349 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_19",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓19栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300526350 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_DORM_20",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生公寓20栋",
+      "records": [],
+      "locationSource": "SRC_OSM_1300526351 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_LIBRARY",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "图书馆",
+      "records": [
+        "BY01",
+        "BY04",
+        "BY06",
+        "BY07",
+        "BY08",
+        "BY09",
+        "BY10",
+        "BY11",
+        "BY12",
+        "BY15",
+        "BY16",
+        "BY17",
+        "BY18"
+      ],
+      "locationSource": "SRC_OSM_1300526352 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "借阅书库",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "静音阅览",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "电子检索",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "研修阅览",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [
+        "BY04",
+        "BY07",
+        "BY08"
+      ],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_CANTEEN_NEW",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "新饭堂",
+      "records": [],
+      "locationSource": "SRC_OSM_1300529071 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "取餐窗口",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "用餐大厅",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "风味窗口",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "二楼餐厅",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_CANTEEN_OLD",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "旧饭堂",
+      "records": [],
+      "locationSource": "SRC_OSM_1300529076 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "取餐窗口",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "用餐大厅",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "风味窗口",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "二楼餐厅",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_HEHONGSHEN_A",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "何鸿燊实验楼A",
+      "records": [
+        "BY03"
+      ],
+      "locationSource": "SRC_OSM_1300529077 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "科学展示",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "成果交流",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "学科展陈",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "公共休息",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_HEHONGSHEN_B",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "何鸿燊实验楼B",
+      "records": [
+        "BY03"
+      ],
+      "locationSource": "SRC_OSM_1300529078 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "科学展示",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "成果交流",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "学科展陈",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "公共休息",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_LIU_HALL",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "刘楼",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537025 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TEACHING_D",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "教学楼D",
+      "records": [
+        "BY03",
+        "BY13",
+        "BY14"
+      ],
+      "locationSource": "SRC_OSM_1300537026 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_AUDITORIUM",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "小礼堂",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537027 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "观众席",
+          "x": 0,
+          "z": 9.450000000000001,
+          "floor": 1
+        },
+        {
+          "label": "舞台",
+          "x": 0,
+          "z": 18,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_01",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-01）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537028 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -2.222,
+          "z": 6.300000000000001,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.367999999999999,
+          "z": 6.300000000000001,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -2.222,
+          "z": 6.300000000000001,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.367999999999999,
+          "z": 6.300000000000001,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_02",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-02）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537043 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_03",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区科研实验综合楼（待核名 TBD-03）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537046 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_04",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区科研实验综合楼（待核名 TBD-04）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537047 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_05",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区科研实验综合楼（待核名 TBD-05）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537052 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_06",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "农林科研实践大棚/设施（待核名 TBD-06）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537053 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_07",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "农林科研实践大棚/设施（待核名 TBD-07）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537054 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_08",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "农林科研实践大棚/设施（待核名 TBD-08）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537055 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_09",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "农林科研实践大棚/设施（待核名 TBD-09）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537056 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_10",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "农林科研实践大棚/设施（待核名 TBD-10）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300537057 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_11",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-11）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542222 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.472,
+          "z": 5.710000000000001,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.617999999999999,
+          "z": 5.710000000000001,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.472,
+          "z": 5.710000000000001,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.617999999999999,
+          "z": 5.710000000000001,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_12",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-12）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542223 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -2.222,
+          "z": 6.300000000000001,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.367999999999999,
+          "z": 6.300000000000001,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -2.222,
+          "z": 6.300000000000001,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.367999999999999,
+          "z": 6.300000000000001,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_13",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-13）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542224 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_14",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-14）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542225 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_15",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-15）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542226 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_16",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-16）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542227 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_17",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-17）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542228 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_18",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-18）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542229 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -2.222,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.367999999999999,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_19",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-19）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542230 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_20",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-20）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542231 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_21",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区学生公寓（待核名 TBD-21）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542232 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_22",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区教学实验楼（待核名 TBD-22）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542233 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_23",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区教学实验楼（待核名 TBD-23）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542234 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_24",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区教学实验楼（待核名 TBD-24）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542235 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_25",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区教学实验楼（待核名 TBD-25）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542236 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_26",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼（待核名 TBD-26）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542237 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_27",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼阶梯附楼（待核名 TBD-27）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542238 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_28",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼（待核名 TBD-28）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542239 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_29",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼阶梯附楼（待核名 TBD-29）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542240 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_30",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼（待核名 TBD-30）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542241 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_31",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼阶梯附楼（待核名 TBD-31）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300542242 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_32",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "南区教学实验楼（待核名 TBD-32）",
+      "records": [],
+      "locationSource": "SRC_OSM_1300544648 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_STUDENT_CENTER",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "学生活动中心",
+      "records": [
+        "BY03"
+      ],
+      "locationSource": "SRC_OSM_1302794247 + SRC_ESRI_Z17 + SRC_ZHKU_JJC_3894",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "校园展览",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "公共沙龙",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "收藏展厅",
+          "x": -4.722,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "开放阅览",
+          "x": 8.868,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_GYM",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "体育馆",
+      "records": [
+        "BY02",
+        "BY03"
+      ],
+      "locationSource": "SRC_OSM_1302794248 + SRC_ESRI_Z17 + SRC_ZHKU_JJC_3894",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "羽球场",
+          "x": 0,
+          "z": 10.05,
+          "floor": 1
+        },
+        {
+          "label": "看台",
+          "x": 10.187,
+          "z": 13.15,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [
+        "BY02"
+      ],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_33",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼（待核名 TBD-33）",
+      "records": [],
+      "locationSource": "SRC_OSM_1302794249 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_34",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼阶梯附楼（待核名 TBD-34）",
+      "records": [],
+      "locationSource": "SRC_OSM_1302794250 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_35",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼（待核名 TBD-35）",
+      "records": [],
+      "locationSource": "SRC_OSM_1302794251 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_36",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼（待核名 TBD-36）",
+      "records": [],
+      "locationSource": "SRC_OSM_1302794252 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -3.222,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 7.367999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_37",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼阶梯附楼（待核名 TBD-37）",
+      "records": [],
+      "locationSource": "SRC_OSM_1302794253 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "BY_BLDG_TBD_38",
+      "school": "仲恺农业工程学院白云校区",
+      "campus": "ZhongkaiBaiyunCampus",
+      "name": "北区教学实验楼阶梯附楼（待核名 TBD-38）",
+      "records": [],
+      "locationSource": "SRC_OSM_1302794254 + SRC_ESRI_Z17",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ae497233f382474da0c2940e2d56e5e, type: 3}
+  m_Name: Map_GDPolice_Binjiang
+  m_EditorClassIdentifier: 
+  mapId: GuangdongPoliceCollege_Binjiang
+  schoolId: GDPolice
+  schoolName: "\u5E7F\u4E1C\u8B66\u5B98\u5B66\u9662"
+  campusName: "\u6EE8\u6C5F\u6821\u533A"
+  displayName: "\u5E7F\u4E1C\u8B66\u5B98\u5B66\u9662\u6EE8\u6C5F\u6821\u533A"
+  category: "\u5E7F\u8B66\u53CC\u6821\u533A"
+  subtitle: "\u5E7F\u5DDE\u6D77\u73E0 \xB7 \u6EE8\u6C5F\u4E1C\u8DEF500\u53F7\uFF08\u73E0\u6C5F\u5357\u5CB8\uFF09"
+  description: "\u4E0E\u5609\u79BE\u6821\u533A\u4E25\u683C\u72EC\u7ACB\u7684\u73E0\u6C5F\u6EE8\u6C5F\u57F9\u8BAD\u6821\u533A\uFF0C\u4F9D
+    OSM way 514922725 \u5B9E\u6D4B29\u680B\u5EFA\u7B51\u8F6E\u5ED3\u4E0E\u73E0\u6C5F/\u6D77\u5370\u6865\u5468\u8FB9\u6784\u5EFA\uFF0C\u542B\u8B66\u6821\u8DD1\u9177\u4E0E\u6F2B\u6B65\u63A2\u7D22\u3002"
+  routeSummary: "\u6BCF\u5708 0.80 km \xB7 \u6EE8\u6C5F\u72EC\u7ACB\u6821\u533A"
+  verificationStatus: "\u5DF2\u6838\u9A8C\uFF1AOSM\u6821\u754C/29\u680B\u697C + z18\u822A\u62CD\uFF08\u697C\u540DTBD\uFF09"
+  supportsRunner: 1
+  supportsCampusWalk: 1
+  isPoliceTheme: 1
+  gameplaySceneName: 35_GDPolice_Binjiang_Gameplay
+  walkSceneName: 36_GDPolice_Binjiang_Walk
+  blockoutSceneName: 34_GDPolice_Binjiang_Blockout
+  landmarksSceneName: 37_GDPolice_Binjiang_Landmarks
+  campusJsonResourcePath: Maps/GDPolice/Binjiang/gdpolice_binjiang_campus
+  routeJsonResourcePath: Maps/GDPolice/Binjiang/gdpolice_binjiang_route
+  walkSpawnPoint: {x: 24, y: 0.1, z: 144}
+  walkSpawnYaw: 138.4
+  menuStagePoint: {x: 16, y: 0.04, z: 166}
+  menuStageYaw: 0
+  expectedLandmarkCount: 5
+  previewImageResourcePath: MapPreviews/preview_gdpolice_binjiang
+  previewImage: {fileID: 2800000, guid: 3027f95921f299144b547647cddbc4d5, type: 3}
+  unlockedByDefault: 1
+  unlockCherryCost: 0

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ae497233f382474da0c2940e2d56e5e, type: 3}
+  m_Name: Map_GDPolice_Jiahe
+  m_EditorClassIdentifier: 
+  mapId: GuangdongPoliceCollege_Jiahe
+  schoolId: GDPolice
+  schoolName: "\u5E7F\u4E1C\u8B66\u5B98\u5B66\u9662"
+  campusName: "\u5609\u79BE\u6821\u533A"
+  displayName: "\u5E7F\u4E1C\u8B66\u5B98\u5B66\u9662\u5609\u79BE\u6821\u533A"
+  category: "\u5E7F\u8B66\u53CC\u6821\u533A"
+  subtitle: "\u5E7F\u5DDE\u767D\u4E91 \xB7 \u4E1C\u5E73\u6587\u76DB\u5E84\u8DEF118\u53F7"
+  description: "\u534E\u5357\u516C\u5B89\u672C\u79D1\u4E3B\u6821\u533A\uFF0C\u4F9D
+    OSM relation 6675219 \u6821\u754C\u4E0E Esri z18 \u822A\u62CD\u6784\u5EFA\u6B63\u95E8\u3001\u53CC\u6E56\u666F\u3001\u4E00/\u4E8C\u98DF\u5802\u3001\u8B66\u4F53\u8BAD\u7EC3\u573A\u4E0E\u7530\u5F84\u573A\uFF08\u8DD1\u9177\u542B\u8B66\u6821\u8BAD\u7EC3\u969C\u788D\u4E3B\u9898\uFF09\u3002"
+  routeSummary: "\u6BCF\u5708 2.20 km \xB7 \u8B66\u6821\u8BAD\u7EC3\u4E3B\u9898"
+  verificationStatus: "\u5DF2\u6838\u9A8C\uFF1AOSM\u6821\u754C/16\u680B\u697C + z18\u822A\u62CD\uFF08\u90E8\u5206TBD\uFF09"
+  supportsRunner: 1
+  supportsCampusWalk: 1
+  isPoliceTheme: 1
+  gameplaySceneName: 31_GDPolice_Jiahe_Gameplay
+  walkSceneName: 32_GDPolice_Jiahe_Walk
+  blockoutSceneName: 30_GDPolice_Jiahe_Blockout
+  landmarksSceneName: 33_GDPolice_Jiahe_Landmarks
+  campusJsonResourcePath: Maps/GDPolice/Jiahe/gdpolice_jiahe_campus
+  routeJsonResourcePath: Maps/GDPolice/Jiahe/gdpolice_jiahe_route
+  walkSpawnPoint: {x: -162, y: 0.1, z: -214}
+  walkSpawnYaw: 30.1
+  menuStagePoint: {x: -222.7, y: 0.04, z: -261.7}
+  menuStageYaw: 222
+  expectedLandmarkCount: 6
+  previewImageResourcePath: MapPreviews/preview_gdpolice_jiahe
+  previewImage: {fileID: 2800000, guid: daf965435176b4c49b1c3b554bcb3729, type: 3}
+  unlockedByDefault: 1
+  unlockCherryCost: 0

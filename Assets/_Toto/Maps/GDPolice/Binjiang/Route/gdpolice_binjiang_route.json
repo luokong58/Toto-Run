@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "routeId": "GuangdongPoliceCollege_Binjiang_LOOP_01",
+  "closed": true,
+  "units": "meters",
+  "trackHalfWidth": 4.5,
+  "cornerRadius": 8.0,
+  "verifiedLengthMeters": 798.6,
+  "verifiedMinBuildingClearanceMeters": 5.82,
+  "verifiedMinWallMarginMeters": 6.33,
+  "points": [
+    [
+      24.0,
+      144.0
+    ],
+    [
+      63.0,
+      100.0
+    ],
+    [
+      62.0,
+      34.0
+    ],
+    [
+      61.0,
+      -14.0
+    ],
+    [
+      62.0,
+      -34.0
+    ],
+    [
+      10.0,
+      -34.0
+    ],
+    [
+      -68.0,
+      -34.0
+    ],
+    [
+      -106.0,
+      -44.0
+    ],
+    [
+      -164.0,
+      -38.0
+    ],
+    [
+      -174.0,
+      -12.0
+    ],
+    [
+      -162.0,
+      14.0
+    ],
+    [
+      -110.0,
+      18.0
+    ],
+    [
+      -72.0,
+      4.0
+    ],
+    [
+      -68.0,
+      -12.0
+    ],
+    [
+      -4.0,
+      -12.0
+    ],
+    [
+      4.8,
+      -6.0
+    ],
+    [
+      5.4,
+      52.0
+    ],
+    [
+      4.6,
+      106.0
+    ]
+  ],
+  "zones": [
+    {
+      "zone": "SWGate",
+      "startIndex": 0,
+      "label": "滨江北门广场"
+    },
+    {
+      "zone": "MainRoad",
+      "startIndex": 2,
+      "label": "东区中轴林荫道"
+    },
+    {
+      "zone": "Teaching",
+      "startIndex": 4,
+      "label": "教学楼中庭大道"
+    },
+    {
+      "zone": "Library",
+      "startIndex": 7,
+      "label": "西侧田径操场南弯"
+    },
+    {
+      "zone": "Garden",
+      "startIndex": 9,
+      "label": "田径场与球场环道"
+    },
+    {
+      "zone": "North",
+      "startIndex": 12,
+      "label": "中心文化广场"
+    },
+    {
+      "zone": "Connector",
+      "startIndex": 15,
+      "label": "滨江中轴返程道"
+    }
+  ],
+  "gamificationNotes": [
+    "严格独立于嘉禾校区，真实还原珠江南岸紧凑型滨江校园格局；跑酷模式融入警体训练主题障碍。",
+    "校外滨江东路、海印大桥、仲恺路、警安街与珠江航道仅作远景环境。"
+  ]
+}

@@ -1,0 +1,392 @@
+{
+  "school": "普宁市潮实高级中学",
+  "id": "PuningChaosShiHighSchool",
+  "reviewDate": "2026-12-28",
+  "searchTasks": [
+    "普宁市潮实高级中学 校园风光 官方 开放日",
+    "普宁市潮实高级中学 航拍 校园宣传片",
+    "普宁市潮实高级中学 校园漫步 生活实拍 B站 抖音",
+    "普宁市潮实高级中学 教学楼内部 公开教室",
+    "普宁市潮实高级中学 图书馆内部",
+    "普宁市潮实高级中学 食堂 就餐大厅",
+    "普宁市潮实高级中学 体育馆 公开比赛",
+    "普宁市潮实高级中学 宿舍公共区",
+    "普宁市潮实高级中学 实验楼 公共展览"
+  ],
+  "media": [
+    {
+      "code": "PN01",
+      "date": "2024-07-27",
+      "url": "https://static.nfnews.com/content/202407/27/c9161512.html",
+      "source": "南方+ · 落成报道",
+      "target": "全校",
+      "note": "确认教学综合楼和生活建筑等功能，资料不足以确定实际位置。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "PN02",
+      "date": "2024-07-31",
+      "url": "https://ep.ycwb.com/epaper/ywdf/h5/html5/2024-07/31/content_639_659917.htm",
+      "source": "羊城晚报 · 落成",
+      "target": "全校",
+      "note": "沿用原工程规模依据，只作体量参照。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "PN03",
+      "date": "待核",
+      "url": "https://www.eol.cn/guangdong/gdjc/202412/t20241230_2649009.shtml",
+      "source": "公开讲座报道索引",
+      "target": "报告厅",
+      "note": "待核图像，不据此设计教室。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "PN04",
+      "date": "待核",
+      "url": "https://www.douyin.com/video/7499314406091558159",
+      "source": "视频候选 · 普宁市潮实高级中学校园随拍",
+      "target": "全校",
+      "note": "仅检索到索引。无可核实的播放画面，不采用。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "PN05",
+      "date": "待核",
+      "url": "https://career.bnuzh.edu.cn/index.php/web/Index/company-info?id=489",
+      "source": "高校就业平台 · 学校单位简介",
+      "target": "体育馆兼礼堂及食堂",
+      "note": "与 PN02 相互印证合用功能，不提供分翼位置或室内动线。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    }
+  ],
+  "buildings": [
+    {
+      "id": "PNCS_BUILDING_TBD_01",
+      "school": "普宁市潮实高级中学",
+      "campus": "PuningChaosShiHighSchool",
+      "name": "教学综合楼1号（规划估算 TBD-01）",
+      "records": [
+        "PN01",
+        "PN02"
+      ],
+      "locationSource": "SRC_YCWB_20240731",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -2.675,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 6.415,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -2.675,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体报告厅",
+          "x": 6.415,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_02",
+      "school": "普宁市潮实高级中学",
+      "campus": "PuningChaosShiHighSchool",
+      "name": "教学综合楼2号（规划估算 TBD-02）",
+      "records": [
+        "PN01",
+        "PN02"
+      ],
+      "locationSource": "SRC_YCWB_20240731",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -2.675,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 6.415,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -2.675,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体报告厅",
+          "x": 6.415,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_03",
+      "school": "普宁市潮实高级中学",
+      "campus": "PuningChaosShiHighSchool",
+      "name": "体育馆兼礼堂及食堂（规划估算 TBD-03）",
+      "records": [
+        "PN01",
+        "PN02",
+        "PN05"
+      ],
+      "locationSource": "SRC_YCWB_20240731",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "羽球场",
+          "x": 0,
+          "z": 12.05,
+          "floor": 1
+        },
+        {
+          "label": "看台",
+          "x": 6.796999999999999,
+          "z": 15.15,
+          "floor": 1
+        },
+        {
+          "label": "风味餐厅",
+          "x": -16.83,
+          "z": 8.02,
+          "floor": 1
+        },
+        {
+          "label": "活动礼堂",
+          "x": 16.83,
+          "z": 8.02,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_04",
+      "school": "普宁市潮实高级中学",
+      "campus": "PuningChaosShiHighSchool",
+      "name": "学生宿舍楼1号（规划估算 TBD-04）",
+      "records": [
+        "PN01",
+        "PN02"
+      ],
+      "locationSource": "SRC_YCWB_20240731",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_05",
+      "school": "普宁市潮实高级中学",
+      "campus": "PuningChaosShiHighSchool",
+      "name": "学生宿舍楼2号（规划估算 TBD-05）",
+      "records": [
+        "PN01",
+        "PN02"
+      ],
+      "locationSource": "SRC_YCWB_20240731",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_06",
+      "school": "普宁市潮实高级中学",
+      "campus": "PuningChaosShiHighSchool",
+      "name": "学生宿舍楼3号（规划估算 TBD-06）",
+      "records": [
+        "PN01",
+        "PN02"
+      ],
+      "locationSource": "SRC_YCWB_20240731",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "PNCS_BUILDING_TBD_07",
+      "school": "普宁市潮实高级中学",
+      "campus": "PuningChaosShiHighSchool",
+      "name": "12层教师宿舍楼（规划估算 TBD-07）",
+      "records": [
+        "PN01",
+        "PN02"
+      ],
+      "locationSource": "SRC_YCWB_20240731",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    }
+  ]
+}

@@ -1,0 +1,1604 @@
+{
+  "schemaVersion": 1,
+  "campusId": "GuangdongPoliceCollege_Binjiang",
+  "name": "广东警官学院滨江校区",
+  "units": "meters",
+  "axes": "+X east, +Z north",
+  "origin": "WGS84 local tangent at (23.107067N, 113.282202E), OSM way 514922725",
+  "scaleMethod": "WGS84 equirectangular co-registered 1:1 with OSM way 514922725 (29 OSM buildings) & Esri World Imagery z18 (25/25 tiles)",
+  "sources": [
+    {
+      "id": "SRC_OSM",
+      "title": "OpenStreetMap Guangdong Police College Binjiang Campus (way 514922725)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "retrieved": "2026-12-27",
+      "license": "ODbL 1.0 © OpenStreetMap contributors"
+    },
+    {
+      "id": "SRC_ESRI_Z18",
+      "title": "Esri World Imagery z18 Aerial Mosaic (25 tiles)",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "retrieved": "2026-12-27",
+      "license": "仅作校园平面描线参考，不打包入游戏发布版"
+    },
+    {
+      "id": "SRC_GDPPLA_WEB",
+      "title": "广东警官学院滨江校区公开校址（广州市海珠区滨江东路500号）",
+      "url": "https://www.gdppla.edu.cn/",
+      "retrieved": "2026-12-27",
+      "license": "公开校址与功能定位参考"
+    }
+  ],
+  "boundary": {
+    "id": "GPB_BOUNDARY",
+    "points": [
+      [
+        -25.66,
+        155.55
+      ],
+      [
+        -71.79,
+        131.64
+      ],
+      [
+        -82.33,
+        125.47
+      ],
+      [
+        -96.87,
+        78.34
+      ],
+      [
+        -98.86,
+        52.82
+      ],
+      [
+        -170.86,
+        89.25
+      ],
+      [
+        -176.34,
+        76.37
+      ],
+      [
+        -184.63,
+        33.96
+      ],
+      [
+        -181.94,
+        22.04
+      ],
+      [
+        -177.33,
+        6.73
+      ],
+      [
+        -186.34,
+        -12.25
+      ],
+      [
+        -193.88,
+        -30.68
+      ],
+      [
+        -201.17,
+        -38.87
+      ],
+      [
+        -151.8,
+        -53.53
+      ],
+      [
+        -159.51,
+        -84.68
+      ],
+      [
+        -131.67,
+        -90.58
+      ],
+      [
+        -7.65,
+        -121.2
+      ],
+      [
+        77.23,
+        -141.78
+      ],
+      [
+        141.68,
+        -155.76
+      ],
+      [
+        191.93,
+        -160.57
+      ],
+      [
+        199.51,
+        -140.07
+      ],
+      [
+        199.63,
+        -102.08
+      ],
+      [
+        201.23,
+        -31.4
+      ],
+      [
+        200.35,
+        11.34
+      ],
+      [
+        184.88,
+        49.54
+      ],
+      [
+        74.17,
+        46.58
+      ],
+      [
+        77.66,
+        71.05
+      ],
+      [
+        87.11,
+        73.58
+      ],
+      [
+        92.47,
+        105.09
+      ],
+      [
+        74.63,
+        114.22
+      ],
+      [
+        66.19,
+        116.52
+      ],
+      [
+        57.08,
+        116.21
+      ],
+      [
+        55.78,
+        129.65
+      ],
+      [
+        14.0,
+        160.57
+      ]
+    ]
+  },
+  "gates": [
+    {
+      "id": "GPB_GATE_NORTH",
+      "name": "广东警官学院滨江校区北门（滨江东路500号）",
+      "position": [
+        16.0,
+        154.0
+      ],
+      "facingDeg": 180.0,
+      "width": 20.0,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_ESRI_Z18 + SRC_OSM_514922725",
+      "notes": "面对珠江南岸与滨江东路，毗邻海印大桥。"
+    },
+    {
+      "id": "GPB_GATE_SOUTH",
+      "name": "滨江校区南侧通道门（仲恺路侧）",
+      "position": [
+        1.0,
+        -108.0
+      ],
+      "facingDeg": 15.0,
+      "width": 12.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_186110103 + SRC_ESRI_Z18"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "GPB_BUILDING_TBD_01",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-01）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952383922 + SRC_ESRI_Z18",
+      "notes": "OSM way 952383922 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -177.55,
+          34.69
+        ],
+        [
+          -161.32,
+          33.37
+        ],
+        [
+          -160.06,
+          48.77
+        ],
+        [
+          -139.76,
+          47.11
+        ],
+        [
+          -138.32,
+          64.68
+        ],
+        [
+          -158.32,
+          66.32
+        ],
+        [
+          -157.7,
+          73.88
+        ],
+        [
+          -174.22,
+          75.22
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_02",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-02）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952384113 + SRC_ESRI_Z18",
+      "notes": "OSM way 952384113 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -94.27,
+          61.91
+        ],
+        [
+          -39.06,
+          62.26
+        ],
+        [
+          -39.12,
+          73.0
+        ],
+        [
+          -94.34,
+          72.65
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_03",
+      "name": "滨江校区楼宇（待核名 TBD-03）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952384114 + SRC_ESRI_Z18",
+      "notes": "OSM way 952384114 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -95.82,
+          46.58
+        ],
+        [
+          -95.41,
+          31.78
+        ],
+        [
+          -40.54,
+          33.29
+        ],
+        [
+          -40.95,
+          48.09
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_04",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-04）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952384115 + SRC_ESRI_Z18",
+      "notes": "OSM way 952384115 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -38.33,
+          46.72
+        ],
+        [
+          -38.5,
+          35.76
+        ],
+        [
+          -0.78,
+          35.23
+        ],
+        [
+          -0.62,
+          46.2
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_05",
+      "name": "滨江校区楼宇（待核名 TBD-05）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952386932 + SRC_ESRI_Z18",
+      "notes": "OSM way 952386932 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -55.15,
+          19.38
+        ],
+        [
+          -54.6,
+          5.11
+        ],
+        [
+          -3.03,
+          5.38
+        ],
+        [
+          -2.21,
+          18.56
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_06",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-06）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952386933 + SRC_ESRI_Z18",
+      "notes": "OSM way 952386933 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -84.14,
+          88.29
+        ],
+        [
+          -40.3,
+          88.94
+        ],
+        [
+          -40.46,
+          99.95
+        ],
+        [
+          -84.3,
+          99.3
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_07",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-07）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952386934 + SRC_ESRI_Z18",
+      "notes": "OSM way 952386934 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -37.87,
+          125.82
+        ],
+        [
+          -37.87,
+          116.21
+        ],
+        [
+          -5.5,
+          115.94
+        ],
+        [
+          -4.95,
+          126.08
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_08",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-08）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952386935 + SRC_ESRI_Z18",
+      "notes": "OSM way 952386935 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -78.86,
+          113.9
+        ],
+        [
+          -40.9,
+          115.61
+        ],
+        [
+          -41.37,
+          125.94
+        ],
+        [
+          -79.32,
+          124.24
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_09",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-09）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952387095 + SRC_ESRI_Z18",
+      "notes": "OSM way 952387095 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -37.16,
+          73.23
+        ],
+        [
+          -36.92,
+          62.28
+        ],
+        [
+          -3.32,
+          63.0
+        ],
+        [
+          -3.56,
+          73.96
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_10",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-10）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952387096 + SRC_ESRI_Z18",
+      "notes": "OSM way 952387096 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -36.92,
+          100.46
+        ],
+        [
+          -37.33,
+          89.09
+        ],
+        [
+          -2.63,
+          87.84
+        ],
+        [
+          -2.23,
+          99.22
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_11",
+      "name": "滨江校区楼宇（待核名 TBD-11）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952584686 + SRC_ESRI_Z18",
+      "notes": "OSM way 952584686 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -151.74,
+          -55.64
+        ],
+        [
+          -156.93,
+          -79.05
+        ],
+        [
+          -119.04,
+          -87.44
+        ],
+        [
+          -113.85,
+          -64.04
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_12",
+      "name": "滨江校区楼宇（待核名 TBD-12）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952584687 + SRC_ESRI_Z18",
+      "notes": "OSM way 952584687 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          60.45,
+          -111.06
+        ],
+        [
+          55.59,
+          -130.62
+        ],
+        [
+          121.43,
+          -147.01
+        ],
+        [
+          126.3,
+          -127.46
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_13",
+      "name": "滨江校区楼宇（待核名 TBD-13）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952584688 + SRC_ESRI_Z18",
+      "notes": "OSM way 952584688 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -59.92,
+          -79.56
+        ],
+        [
+          -65.37,
+          -98.57
+        ],
+        [
+          -1.3,
+          -116.96
+        ],
+        [
+          4.15,
+          -97.94
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_14",
+      "name": "滨江校区楼宇（待核名 TBD-14）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952584689 + SRC_ESRI_Z18",
+      "notes": "OSM way 952584689 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          17.51,
+          -98.22
+        ],
+        [
+          11.52,
+          -119.15
+        ],
+        [
+          52.38,
+          -130.84
+        ],
+        [
+          58.38,
+          -109.92
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_15",
+      "name": "滨江校区楼宇（待核名 TBD-15）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952584690 + SRC_ESRI_Z18",
+      "notes": "OSM way 952584690 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -108.8,
+          -66.87
+        ],
+        [
+          -114.04,
+          -87.96
+        ],
+        [
+          -69.47,
+          -99.01
+        ],
+        [
+          -64.24,
+          -77.93
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_16",
+      "name": "滨江东侧教学楼（待核名 TBD-16）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952720396 + SRC_ESRI_Z18",
+      "notes": "OSM way 952720396 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          129.37,
+          22.07
+        ],
+        [
+          129.32,
+          11.38
+        ],
+        [
+          172.1,
+          11.15
+        ],
+        [
+          172.15,
+          21.85
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_17",
+      "name": "滨江东侧教学楼（待核名 TBD-17）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952720397 + SRC_ESRI_Z18",
+      "notes": "OSM way 952720397 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          131.67,
+          40.16
+        ],
+        [
+          131.82,
+          30.81
+        ],
+        [
+          170.99,
+          31.47
+        ],
+        [
+          170.83,
+          40.83
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_18",
+      "name": "滨江东侧教学楼（待核名 TBD-18）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952720398 + SRC_ESRI_Z18",
+      "notes": "OSM way 952720398 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          128.83,
+          -17.99
+        ],
+        [
+          128.77,
+          -29.24
+        ],
+        [
+          168.22,
+          -29.46
+        ],
+        [
+          168.28,
+          -18.2
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_19",
+      "name": "滨江东侧教学楼（待核名 TBD-19）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952720399 + SRC_ESRI_Z18",
+      "notes": "OSM way 952720399 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          130.16,
+          2.62
+        ],
+        [
+          130.47,
+          -8.91
+        ],
+        [
+          170.78,
+          -7.84
+        ],
+        [
+          170.47,
+          3.69
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_20",
+      "name": "滨江东侧教学楼（待核名 TBD-20）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952720400 + SRC_ESRI_Z18",
+      "notes": "OSM way 952720400 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          129.02,
+          -90.5
+        ],
+        [
+          172.59,
+          -89.2
+        ],
+        [
+          171.97,
+          -68.33
+        ],
+        [
+          128.4,
+          -69.63
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_21",
+      "name": "滨江东侧教学楼（待核名 TBD-21）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952720401 + SRC_ESRI_Z18",
+      "notes": "OSM way 952720401 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          129.22,
+          -44.12
+        ],
+        [
+          129.56,
+          -57.6
+        ],
+        [
+          171.21,
+          -56.55
+        ],
+        [
+          170.87,
+          -43.09
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_22",
+      "name": "滨江礼堂/报告厅（待核名 TBD-22）",
+      "type": "sports",
+      "campusPart": "north",
+      "height": 15.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721731 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721731 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          102.04,
+          -49.09
+        ],
+        [
+          97.38,
+          -51.02
+        ],
+        [
+          91.61,
+          -46.08
+        ],
+        [
+          87.5,
+          -54.03
+        ],
+        [
+          86.13,
+          -65.0
+        ],
+        [
+          93.25,
+          -71.59
+        ],
+        [
+          105.33,
+          -74.6
+        ],
+        [
+          112.18,
+          -72.41
+        ],
+        [
+          118.77,
+          -66.65
+        ],
+        [
+          112.74,
+          -62.54
+        ],
+        [
+          114.11,
+          -60.89
+        ],
+        [
+          116.57,
+          -57.6
+        ],
+        [
+          114.38,
+          -54.03
+        ],
+        [
+          118.77,
+          -51.56
+        ],
+        [
+          116.3,
+          -46.9
+        ],
+        [
+          100.93,
+          -41.13
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_23",
+      "name": "滨江校区楼宇（待核名 TBD-23）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721732 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721732 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          11.8,
+          -42.8
+        ],
+        [
+          12.04,
+          -60.9
+        ],
+        [
+          58.66,
+          -60.31
+        ],
+        [
+          58.43,
+          -42.21
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_24",
+      "name": "滨江北区培训楼/宿舍（待核名 TBD-24）",
+      "type": "dorm",
+      "campusPart": "north",
+      "height": 21.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721733 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721733 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          11.38,
+          79.7
+        ],
+        [
+          11.52,
+          66.12
+        ],
+        [
+          52.79,
+          66.53
+        ],
+        [
+          52.66,
+          80.12
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_25",
+      "name": "滨江校区楼宇（待核名 TBD-25）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721734 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721734 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -40.27,
+          -43.93
+        ],
+        [
+          -40.39,
+          -52.45
+        ],
+        [
+          -0.48,
+          -53.02
+        ],
+        [
+          -0.36,
+          -44.5
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_26",
+      "name": "滨江校区楼宇（待核名 TBD-26）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721735 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721735 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          43.88,
+          -74.6
+        ],
+        [
+          44.15,
+          -89.69
+        ],
+        [
+          104.5,
+          -90.79
+        ],
+        [
+          103.69,
+          -74.88
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_27",
+      "name": "滨江校区楼宇（待核名 TBD-27）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721736 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721736 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          69.85,
+          -2.96
+        ],
+        [
+          69.45,
+          -24.9
+        ],
+        [
+          122.89,
+          -25.88
+        ],
+        [
+          123.29,
+          -3.93
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_28",
+      "name": "滨江中心教学综合楼（待核名 TBD-28）",
+      "type": "library",
+      "campusPart": "north",
+      "height": 20.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721737 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721737 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          10.66,
+          -0.78
+        ],
+        [
+          11.03,
+          -26.01
+        ],
+        [
+          52.29,
+          -25.42
+        ],
+        [
+          51.93,
+          -0.18
+        ]
+      ]
+    },
+    {
+      "id": "GPB_BUILDING_TBD_29",
+      "name": "滨江校区楼宇（待核名 TBD-29）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 17.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_OSM_952721738 + SRC_ESRI_Z18",
+      "notes": "OSM way 952721738 实测建筑轮廓，官方楼名待校方平面图核实。",
+      "footprint": [
+        [
+          -42.18,
+          -63.96
+        ],
+        [
+          -41.91,
+          -73.78
+        ],
+        [
+          -0.17,
+          -72.67
+        ],
+        [
+          -0.44,
+          -62.85
+        ]
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "GPB_ROAD_RING",
+      "name": "滨江校区主环道",
+      "type": "main",
+      "width": 9.0,
+      "verified": true,
+      "source": "SRC_OSM + SRC_ESRI_Z18",
+      "points": [
+        [
+          24.0,
+          144.0
+        ],
+        [
+          63.0,
+          100.0
+        ],
+        [
+          62.0,
+          34.0
+        ],
+        [
+          61.0,
+          -14.0
+        ],
+        [
+          62.0,
+          -34.0
+        ],
+        [
+          10.0,
+          -34.0
+        ],
+        [
+          -68.0,
+          -34.0
+        ],
+        [
+          -106.0,
+          -44.0
+        ],
+        [
+          -164.0,
+          -38.0
+        ],
+        [
+          -174.0,
+          -12.0
+        ],
+        [
+          -162.0,
+          14.0
+        ],
+        [
+          -110.0,
+          18.0
+        ],
+        [
+          -72.0,
+          4.0
+        ],
+        [
+          -68.0,
+          -12.0
+        ],
+        [
+          -4.0,
+          -12.0
+        ],
+        [
+          4.8,
+          -6.0
+        ],
+        [
+          5.4,
+          52.0
+        ],
+        [
+          4.6,
+          106.0
+        ],
+        [
+          24.0,
+          144.0
+        ]
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "GPB_AREA_TRACK",
+      "name": "滨江校区田径操场",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18 + SRC_OSM_958203878",
+      "verified": true,
+      "polygon": [
+        [
+          -153.59,
+          9.29
+        ],
+        [
+          -159.35,
+          10.16
+        ],
+        [
+          -165.15,
+          9.72
+        ],
+        [
+          -170.72,
+          8.01
+        ],
+        [
+          -175.76,
+          5.1
+        ],
+        [
+          -180.03,
+          1.14
+        ],
+        [
+          -183.31,
+          -3.67
+        ],
+        [
+          -185.43,
+          -9.09
+        ],
+        [
+          -186.3,
+          -14.85
+        ],
+        [
+          -185.87,
+          -20.66
+        ],
+        [
+          -184.15,
+          -26.22
+        ],
+        [
+          -181.24,
+          -31.26
+        ],
+        [
+          -177.28,
+          -35.53
+        ],
+        [
+          -172.47,
+          -38.81
+        ],
+        [
+          -167.05,
+          -40.94
+        ],
+        [
+          -128.41,
+          -51.29
+        ],
+        [
+          -122.65,
+          -52.16
+        ],
+        [
+          -116.85,
+          -51.72
+        ],
+        [
+          -111.28,
+          -50.01
+        ],
+        [
+          -106.24,
+          -47.1
+        ],
+        [
+          -101.97,
+          -43.14
+        ],
+        [
+          -98.69,
+          -38.33
+        ],
+        [
+          -96.57,
+          -32.91
+        ],
+        [
+          -95.7,
+          -27.15
+        ],
+        [
+          -96.13,
+          -21.34
+        ],
+        [
+          -97.85,
+          -15.78
+        ],
+        [
+          -100.76,
+          -10.74
+        ],
+        [
+          -104.72,
+          -6.47
+        ],
+        [
+          -109.53,
+          -3.19
+        ],
+        [
+          -114.95,
+          -1.06
+        ]
+      ]
+    },
+    {
+      "id": "GPB_AREA_SOCCER",
+      "name": "滨江操场中心草坪",
+      "type": "sportsfield",
+      "source": "SRC_OSM_958203878",
+      "verified": true,
+      "polygon": [
+        [
+          -166.56,
+          -34.43
+        ],
+        [
+          -115.29,
+          -49.04
+        ],
+        [
+          -106.32,
+          -15.95
+        ],
+        [
+          -158.57,
+          -2.03
+        ]
+      ]
+    },
+    {
+      "id": "GPB_AREA_COURT_B1",
+      "name": "西侧室外篮球场1",
+      "type": "sportsfield",
+      "source": "SRC_OSM_958203872",
+      "verified": true,
+      "polygon": [
+        [
+          -154.88,
+          11.06
+        ],
+        [
+          -129.22,
+          3.95
+        ],
+        [
+          -124.82,
+          19.87
+        ],
+        [
+          -150.48,
+          26.99
+        ]
+      ]
+    },
+    {
+      "id": "GPB_AREA_COURT_B2",
+      "name": "西侧室外篮球场2",
+      "type": "sportsfield",
+      "source": "SRC_OSM_958203873",
+      "verified": true,
+      "polygon": [
+        [
+          -125.77,
+          1.63
+        ],
+        [
+          -100.11,
+          -5.47
+        ],
+        [
+          -95.69,
+          10.44
+        ],
+        [
+          -121.35,
+          17.56
+        ]
+      ]
+    },
+    {
+      "id": "GPB_AREA_COURT_TENNIS",
+      "name": "西侧网球场",
+      "type": "sportsfield",
+      "source": "SRC_OSM_958203874",
+      "verified": true,
+      "polygon": [
+        [
+          -138.72,
+          25.93
+        ],
+        [
+          -105.42,
+          16.9
+        ],
+        [
+          -102.95,
+          26.03
+        ],
+        [
+          -136.25,
+          35.07
+        ]
+      ]
+    },
+    {
+      "id": "GPB_AREA_PLAZA_CENTRAL",
+      "name": "滨江中轴迎宾广场",
+      "type": "plaza",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          4.0,
+          16.0
+        ],
+        [
+          46.0,
+          16.0
+        ],
+        [
+          46.0,
+          68.0
+        ],
+        [
+          4.0,
+          68.0
+        ]
+      ]
+    },
+    {
+      "id": "GPB_AREA_GARDEN_EAST",
+      "name": "东侧林荫庭院",
+      "type": "garden",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          48.0,
+          8.0
+        ],
+        [
+          96.0,
+          8.0
+        ],
+        [
+          96.0,
+          44.0
+        ],
+        [
+          48.0,
+          44.0
+        ]
+      ]
+    }
+  ],
+  "offCampus": [
+    {
+      "id": "GPB_OFF_PEARL_RIVER",
+      "name": "珠江前航道（校外北侧）",
+      "type": "river",
+      "width": 160.0,
+      "source": "SRC_OSM_51813974",
+      "points": [
+        [
+          40.0,
+          360.0
+        ],
+        [
+          180.0,
+          270.0
+        ],
+        [
+          340.0,
+          165.0
+        ]
+      ]
+    },
+    {
+      "id": "GPB_OFF_BINJIANG_RD",
+      "name": "滨江东路（校外北侧）",
+      "type": "offcampus_road",
+      "width": 20.0,
+      "source": "SRC_OSM",
+      "points": [
+        [
+          -140.0,
+          265.0
+        ],
+        [
+          10.0,
+          178.0
+        ],
+        [
+          160.0,
+          95.0
+        ],
+        [
+          280.0,
+          25.0
+        ]
+      ]
+    },
+    {
+      "id": "GPB_OFF_HAIYIN_BRIDGE",
+      "name": "海印大桥引桥（校外西侧）",
+      "type": "offcampus_road",
+      "width": 26.0,
+      "source": "SRC_OSM_438547933",
+      "points": [
+        [
+          -125.0,
+          320.0
+        ],
+        [
+          -195.0,
+          125.0
+        ],
+        [
+          -255.0,
+          -90.0
+        ]
+      ]
+    },
+    {
+      "id": "GPB_OFF_ZHONGKAI_RD",
+      "name": "仲恺路（校外南侧）",
+      "type": "offcampus_road",
+      "width": 14.0,
+      "source": "SRC_OSM_186110103",
+      "points": [
+        [
+          -185.0,
+          -88.0
+        ],
+        [
+          10.0,
+          -135.0
+        ],
+        [
+          195.0,
+          -172.0
+        ]
+      ]
+    },
+    {
+      "id": "GPB_OFF_JINGAN_ST",
+      "name": "警安街（校外东侧）",
+      "type": "offcampus_road",
+      "width": 12.0,
+      "source": "SRC_OSM_854233493",
+      "points": [
+        [
+          195.0,
+          60.0
+        ],
+        [
+          202.0,
+          -40.0
+        ],
+        [
+          198.0,
+          -165.0
+        ]
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "GPB_LM_FLAGPOLE",
+      "name": "滨江校区中轴广场旗台",
+      "category": "广场",
+      "description": "位于滨江东路500号院内中轴广场（毗邻珠江南岸与海印大桥）。",
+      "position": [
+        24.0,
+        56.0
+      ],
+      "facingDeg": 180.0,
+      "verified": false,
+      "source": "SRC_ESRI_Z18"
+    }
+  ]
+}

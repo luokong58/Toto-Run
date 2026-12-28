@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "routeId": "JD1_ROUTE_LOOP_01",
+  "closed": true,
+  "units": "meters",
+  "trackHalfWidth": 4.5,
+  "cornerRadius": 11.0,
+  "verifiedLengthMeters": 990.6,
+  "verifiedMinBuildingClearanceMeters": 7.81,
+  "verifiedMinWallMarginMeters": 12.5,
+  "points": [
+    [
+      86.18,
+      -101.25
+    ],
+    [
+      65.01,
+      -58.17
+    ],
+    [
+      43.38,
+      -13.08
+    ],
+    [
+      22.21,
+      30.0
+    ],
+    [
+      8.78,
+      34.43
+    ],
+    [
+      -20.27,
+      29.85
+    ],
+    [
+      -55.12,
+      19.0
+    ],
+    [
+      -92.21,
+      12.6
+    ],
+    [
+      -107.93,
+      29.32
+    ],
+    [
+      -127.74,
+      68.6
+    ],
+    [
+      -148.0,
+      106.54
+    ],
+    [
+      -145.36,
+      117.96
+    ],
+    [
+      -91.56,
+      144.53
+    ],
+    [
+      -44.25,
+      168.4
+    ],
+    [
+      4.86,
+      193.18
+    ],
+    [
+      39.46,
+      208.95
+    ],
+    [
+      51.74,
+      202.83
+    ],
+    [
+      69.3,
+      168.0
+    ],
+    [
+      91.21,
+      119.69
+    ],
+    [
+      117.79,
+      65.9
+    ],
+    [
+      134.45,
+      32.86
+    ],
+    [
+      155.63,
+      -12.45
+    ],
+    [
+      175.46,
+      -53.97
+    ],
+    [
+      170.81,
+      -66.96
+    ],
+    [
+      132.42,
+      -86.33
+    ],
+    [
+      98.27,
+      -103.0
+    ]
+  ],
+  "zones": [
+    {
+      "zone": "SWGate",
+      "startIndex": 0,
+      "label": "南门起跑大道",
+      "startDistance": 0.0,
+      "endDistance": 128.8
+    },
+    {
+      "zone": "MainRoad",
+      "startIndex": 2,
+      "label": "田径场与风雨礼堂",
+      "startDistance": 128.8,
+      "endDistance": 257.6
+    },
+    {
+      "zone": "Library",
+      "startIndex": 4,
+      "label": "中央广场与科技楼",
+      "startDistance": 257.6,
+      "endDistance": 386.3
+    },
+    {
+      "zone": "Garden",
+      "startIndex": 8,
+      "label": "思源楼西侧生活区",
+      "startDistance": 386.3,
+      "endDistance": 515.1
+    },
+    {
+      "zone": "Teaching",
+      "startIndex": 11,
+      "label": "弘道楼与弘文楼教学区",
+      "startDistance": 515.1,
+      "endDistance": 703.3
+    },
+    {
+      "zone": "North",
+      "startIndex": 16,
+      "label": "东侧林荫与礼堂东路",
+      "startDistance": 703.3,
+      "endDistance": 881.7
+    },
+    {
+      "zone": "Connector",
+      "startIndex": 22,
+      "label": "东南球场与南门环线",
+      "startDistance": 881.7,
+      "endDistance": 990.6
+    }
+  ],
+  "gamificationNotes": [
+    "跑酷主赛道完全沿揭东一中真实校园内部主干道铺设（南门大道 -> 中央广场 -> 思源楼西侧大道 -> 弘道/弘文楼北侧大道 -> 东侧环校路 -> 南门环线）。",
+    "为满足三车道无限跑酷（净宽 9.0 m，每道 2.6 m）与平滑过弯需求，在四个转角处采用 11.0 m 圆弧平滑衔接，并与所有教学楼/宿舍/礼堂保持 >= 7.0 m 安全净距。",
+    "校外道路（一中街、君和街、飞凤路）仅作围墙外远景环境建模，严格排除在跑酷赛道之外，且严格排除东侧相邻的揭东区第二小学。"
+  ]
+}

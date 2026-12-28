@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "routeId": "JieyangZhenliMiddleSchool_LOOP_01",
+  "closed": true,
+  "units": "meters",
+  "trackHalfWidth": 4.5,
+  "cornerRadius": 7.5,
+  "verifiedLengthMeters": 259.9,
+  "verifiedMinBuildingClearanceMeters": 6.95,
+  "verifiedMinWallMarginMeters": 11.23,
+  "points": [
+    [
+      -4.0,
+      18.0
+    ],
+    [
+      8.0,
+      24.0
+    ],
+    [
+      24.0,
+      38.0
+    ],
+    [
+      52.0,
+      36.0
+    ],
+    [
+      58.0,
+      8.0
+    ],
+    [
+      56.0,
+      -34.0
+    ],
+    [
+      46.0,
+      -52.0
+    ],
+    [
+      14.0,
+      -52.0
+    ],
+    [
+      10.0,
+      -28.0
+    ],
+    [
+      -8.0,
+      -22.0
+    ],
+    [
+      -10.0,
+      2.0
+    ]
+  ],
+  "zones": [
+    {
+      "zone": "SWGate",
+      "startIndex": 0,
+      "label": "真中校训广场"
+    },
+    {
+      "zone": "MainRoad",
+      "startIndex": 1,
+      "label": "临江教学楼前道"
+    },
+    {
+      "zone": "Library",
+      "startIndex": 2,
+      "label": "操场北弯道"
+    },
+    {
+      "zone": "Teaching",
+      "startIndex": 4,
+      "label": "东侧南枝拳操场"
+    },
+    {
+      "zone": "Garden",
+      "startIndex": 6,
+      "label": "南侧林荫跑道"
+    },
+    {
+      "zone": "North",
+      "startIndex": 8,
+      "label": "中庭红顶主楼区"
+    },
+    {
+      "zone": "Connector",
+      "startIndex": 10,
+      "label": "百年广场回环"
+    }
+  ],
+  "gamificationNotes": [
+    "主校区占地紧凑（约 147m×130m），跑酷环线严格限定在校内广场与操场外环道，不穿墙不占马牙街/临江路。",
+    "已与东侧 1.5 km 外的“揭阳真理中学分教处”（OSM way 1312948768）严格区分。"
+  ]
+}

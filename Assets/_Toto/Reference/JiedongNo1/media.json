@@ -1,0 +1,914 @@
+{
+  "school": "揭阳市揭东第一中学",
+  "id": "JiedongNo1HighSchool",
+  "reviewDate": "2026-12-28",
+  "searchTasks": [
+    "揭阳市揭东第一中学 校园风光 官方 开放日",
+    "揭阳市揭东第一中学 航拍 校园宣传片",
+    "揭阳市揭东第一中学 校园漫步 生活实拍 B站 抖音",
+    "揭阳市揭东第一中学 教学楼内部 公开教室",
+    "揭阳市揭东第一中学 图书馆内部",
+    "揭阳市揭东第一中学 食堂 就餐大厅",
+    "揭阳市揭东第一中学 体育馆 公开比赛",
+    "揭阳市揭东第一中学 宿舍公共区",
+    "揭阳市揭东第一中学 实验楼 公共展览"
+  ],
+  "media": [
+    {
+      "code": "JD01",
+      "date": "待核",
+      "url": "https://www.gdjdedu.net/school/2009/6/09613174476103.html",
+      "source": "项目校方来源索引",
+      "target": "全校",
+      "note": "沿用既有登记，网页可用性与楼层待核。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "JD02",
+      "date": "待核",
+      "url": "https://www.yuedong.cc/News/57569.html",
+      "source": "地方报道索引",
+      "target": "全校",
+      "note": "页面未能读取，未用于推定室内。已排除揭阳一中和揭东第一初级中学。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "JD03",
+      "date": "2020-08-31",
+      "url": "https://cs.ymkymk.cn/xuexiao/3868.html",
+      "source": "地方学校介绍索引",
+      "target": "全校",
+      "note": "仅供名称核对，未提供获授权的内景和楼层图。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "JD04",
+      "date": "待核",
+      "url": "https://www.gdjdyz.com/portal/default/login",
+      "source": "校园门户入口",
+      "target": "全校",
+      "note": "登录页面，未进入、未取图。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    }
+  ],
+  "buildings": [
+    {
+      "id": "JD1_BUILDING_AUDITORIUM",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "风雨礼堂",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_OSM_1588462555 + SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "观众席",
+          "x": 0,
+          "z": 13.950000000000001,
+          "floor": 1
+        },
+        {
+          "label": "舞台",
+          "x": 0,
+          "z": 28,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_KEJI",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "科技楼",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_OSM_1588462556 + SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "科学展示",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "成果交流",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "学科展陈",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "公共休息",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_DORM_ABC",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "A、B、C宿舍",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_OSM_1588462559 + SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.472,
+          "z": 5.710000000000001,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.617999999999999,
+          "z": 5.710000000000001,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.472,
+          "z": 5.710000000000001,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.617999999999999,
+          "z": 5.710000000000001,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_HONGDAO",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "弘道楼",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_OSM_1588462557 + SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -2.55,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 6.04,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -2.55,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 6.04,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_HONGWEN",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "弘文楼",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_OSM_1588462558 + SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -2.55,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 6.04,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -2.55,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 6.04,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_SIYUAN",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "思源楼",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_OSM_1588462560 + SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "取餐窗口",
+          "x": -5.05,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "用餐大厅",
+          "x": 8.54,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "风味窗口",
+          "x": -5.05,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "二楼餐厅",
+          "x": 8.54,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_01",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "中央弧形综合楼（待核名 TBD-01）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_02",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "中南教学西翼（待核名 TBD-02）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_03",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "中南教学东翼（待核名 TBD-03）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_04",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "西中生活/食堂楼（待核名 TBD-04）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "取餐窗口",
+          "x": -4.05,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "用餐大厅",
+          "x": 7.54,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "风味窗口",
+          "x": -4.05,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "二楼餐厅",
+          "x": 7.54,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_05",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "西北庭院楼（待核名 TBD-05）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_06",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "西北临墙宿舍（待核名 TBD-06）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_07",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "北中临墙宿舍（待核名 TBD-07）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_08",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "东北临墙宿舍（待核名 TBD-08）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -0.7220000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 4.867999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "游戏创作，楼名、功能位置及实际内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_09",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "东北角辅助楼（待核名 TBD-09）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_10",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "东中北临墙楼（待核名 TBD-10）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_11",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "东中南临墙楼（待核名 TBD-11）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_12",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "东南临墙辅楼（待核名 TBD-12）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_13",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "田径场主席台看台（待核名 TBD-13）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_BUILDING_TBD_14",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "西北角辅楼（待核名 TBD-14）",
+      "records": [
+        "JD01",
+        "JD02",
+        "JD03",
+        "JD04"
+      ],
+      "locationSource": "SRC_ESRI_Z18",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "JD1_MATCH_PAVILION",
+      "school": "揭阳市揭东第一中学",
+      "campus": "JiedongNo1HighSchool",
+      "name": "羽球运动馆 · 创作",
+      "records": [],
+      "locationSource": "独立游戏设计",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "本项目原创",
+      "confidence": "非实景对象",
+      "verification": "纯创作",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "羽球场",
+          "x": 0,
+          "z": 9.05,
+          "floor": 1
+        },
+        {
+          "label": "看台",
+          "x": 6.686999999999999,
+          "z": 12.15,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "原创，不对应真实建筑",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    }
+  ]
+}

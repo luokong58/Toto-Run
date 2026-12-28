@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "campusId": "JieyangZhenliMiddleSchool",
+  "name": "揭阳市真理中学主校区",
+  "units": "meters",
+  "axes": "+X east, +Z north",
+  "origin": "WGS84 local tangent at (23.545190N, 116.358131E), OSM way 1051188322",
+  "scaleMethod": "WGS84 equirectangular co-registered 1:1 with OSM way 1051188322 (distinguished from branch way 1312948768) & Esri World Imagery z18",
+  "sources": [
+    {
+      "id": "SRC_OSM",
+      "title": "OpenStreetMap Jieyang Zhenli Middle School Main Campus (way 1051188322)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "retrieved": "2026-12-27",
+      "license": "ODbL 1.0 © OpenStreetMap contributors"
+    },
+    {
+      "id": "SRC_ESRI_Z18",
+      "title": "Esri World Imagery z18 Aerial Mosaic (25 tiles)",
+      "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+      "retrieved": "2026-12-27",
+      "license": "仅作校园平面描线参考，不打包入游戏发布版"
+    },
+    {
+      "id": "SRC_ZHENLI_PUBLIC",
+      "title": "揭阳市真理中学公开校史与非遗南枝拳特色资料（马牙街14号）",
+      "url": "https://ditu.amap.com/place/B029701056",
+      "retrieved": "2026-12-27",
+      "license": "公开事实简介参考，未绕过受限页面"
+    }
+  ],
+  "boundary": {
+    "id": "ZL_BOUNDARY",
+    "points": [
+      [
+        -73.42,
+        22.98
+      ],
+      [
+        -48.8,
+        -60.56
+      ],
+      [
+        69.32,
+        -65.05
+      ],
+      [
+        73.42,
+        16.15
+      ],
+      [
+        54.01,
+        65.09
+      ]
+    ]
+  },
+  "gates": [
+    {
+      "id": "ZL_GATE_MAIN",
+      "name": "揭阳市真理中学主校门（马牙街14号）",
+      "position": [
+        -46.0,
+        37.0
+      ],
+      "facingDeg": 160.0,
+      "width": 16.0,
+      "verified": true,
+      "confidence": "high",
+      "source": "SRC_OSM_1051188322 + SRC_ESRI_Z18",
+      "notes": "揭阳市真理中学主校区（始创于1906年，位于榕城区马牙街14号，已与分教处严格区分）。"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "ZL_BUILDING_TBD_01",
+      "name": "北侧临江教学楼（待核名 TBD-01）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 18.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "Esri z18 航拍实测轮廓，沿主校区北侧临江围墙布置，官方楼名待核实。",
+      "footprint": [
+        [
+          -39.59,
+          21.32
+        ],
+        [
+          39.59,
+          49.36
+        ],
+        [
+          35.59,
+          60.68
+        ],
+        [
+          -43.59,
+          32.64
+        ]
+      ]
+    },
+    {
+      "id": "ZL_BUILDING_TBD_02",
+      "name": "西侧红顶综合主楼（待核名 TBD-02）",
+      "type": "admin",
+      "campusPart": "north",
+      "height": 16.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "Esri z18 航拍清晰可见西侧标志性暖陶红坡屋顶及弧形东门厅主楼，官方楼名待核实。",
+      "footprint": [
+        [
+          -47.2,
+          -15.31
+        ],
+        [
+          -16.77,
+          -5.42
+        ],
+        [
+          -24.8,
+          19.31
+        ],
+        [
+          -55.23,
+          9.42
+        ]
+      ]
+    },
+    {
+      "id": "ZL_BUILDING_TBD_03",
+      "name": "南侧教学楼（待核名 TBD-03）",
+      "type": "teaching",
+      "campusPart": "north",
+      "height": 16.0,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "Esri z18 航拍实测南侧长条教学楼轮廓，官方楼名待核实。",
+      "footprint": [
+        [
+          -39.21,
+          -51.76
+        ],
+        [
+          2.76,
+          -53.23
+        ],
+        [
+          3.21,
+          -40.24
+        ],
+        [
+          -38.76,
+          -38.77
+        ]
+      ]
+    },
+    {
+      "id": "ZL_BUILDING_TBD_04",
+      "name": "西南角辅楼（待核名 TBD-04）",
+      "type": "other",
+      "campusPart": "north",
+      "height": 11.5,
+      "verified": false,
+      "confidence": "medium",
+      "source": "SRC_ESRI_Z18",
+      "notes": "Esri z18 航拍实测西南侧辅助建筑轮廓，官方楼名待核实。",
+      "footprint": [
+        [
+          -49.39,
+          -55.28
+        ],
+        [
+          -36.77,
+          -52.13
+        ],
+        [
+          -41.61,
+          -32.72
+        ],
+        [
+          -54.23,
+          -35.87
+        ]
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "ZL_ROAD_COURTYARD",
+      "name": "真理中学主校区环校道",
+      "type": "main",
+      "width": 8.0,
+      "verified": true,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          -4.0,
+          18.0
+        ],
+        [
+          8.0,
+          24.0
+        ],
+        [
+          24.0,
+          38.0
+        ],
+        [
+          52.0,
+          36.0
+        ],
+        [
+          58.0,
+          8.0
+        ],
+        [
+          56.0,
+          -34.0
+        ],
+        [
+          46.0,
+          -52.0
+        ],
+        [
+          14.0,
+          -52.0
+        ],
+        [
+          10.0,
+          -28.0
+        ],
+        [
+          -8.0,
+          -22.0
+        ],
+        [
+          -10.0,
+          2.0
+        ],
+        [
+          -4.0,
+          18.0
+        ]
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "ZL_AREA_TRACK",
+      "name": "真理中学操场塑胶跑道（南枝拳大课间场地）",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          55.5,
+          23.0
+        ],
+        [
+          54.99,
+          27.56
+        ],
+        [
+          53.47,
+          31.89
+        ],
+        [
+          51.03,
+          35.78
+        ],
+        [
+          47.78,
+          39.03
+        ],
+        [
+          43.89,
+          41.47
+        ],
+        [
+          39.56,
+          42.99
+        ],
+        [
+          35.0,
+          43.5
+        ],
+        [
+          30.44,
+          42.99
+        ],
+        [
+          26.11,
+          41.47
+        ],
+        [
+          22.22,
+          39.03
+        ],
+        [
+          18.97,
+          35.78
+        ],
+        [
+          16.53,
+          31.89
+        ],
+        [
+          15.01,
+          27.56
+        ],
+        [
+          14.5,
+          23.0
+        ],
+        [
+          14.5,
+          -27.0
+        ],
+        [
+          15.01,
+          -31.56
+        ],
+        [
+          16.53,
+          -35.89
+        ],
+        [
+          18.97,
+          -39.78
+        ],
+        [
+          22.22,
+          -43.03
+        ],
+        [
+          26.11,
+          -45.47
+        ],
+        [
+          30.44,
+          -46.99
+        ],
+        [
+          35.0,
+          -47.5
+        ],
+        [
+          39.56,
+          -46.99
+        ],
+        [
+          43.89,
+          -45.47
+        ],
+        [
+          47.78,
+          -43.03
+        ],
+        [
+          51.03,
+          -39.78
+        ],
+        [
+          53.47,
+          -35.89
+        ],
+        [
+          54.99,
+          -31.56
+        ],
+        [
+          55.5,
+          -27.0
+        ]
+      ]
+    },
+    {
+      "id": "ZL_AREA_COURT_1",
+      "name": "操场中心篮球场北场",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          23.0,
+          0.0
+        ],
+        [
+          47.0,
+          0.0
+        ],
+        [
+          47.0,
+          24.0
+        ],
+        [
+          23.0,
+          24.0
+        ]
+      ]
+    },
+    {
+      "id": "ZL_AREA_COURT_2",
+      "name": "操场中心篮球场南场",
+      "type": "sportsfield",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          23.0,
+          -28.0
+        ],
+        [
+          47.0,
+          -28.0
+        ],
+        [
+          47.0,
+          -4.0
+        ],
+        [
+          23.0,
+          -4.0
+        ]
+      ]
+    },
+    {
+      "id": "ZL_AREA_PLAZA_CENTRAL",
+      "name": "真中百年校训文化广场",
+      "type": "plaza",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -18.0,
+          -28.0
+        ],
+        [
+          6.0,
+          -28.0
+        ],
+        [
+          6.0,
+          16.0
+        ],
+        [
+          -18.0,
+          16.0
+        ]
+      ]
+    },
+    {
+      "id": "ZL_AREA_GARDEN_SW",
+      "name": "校园西侧庭院绿地",
+      "type": "garden",
+      "source": "SRC_ESRI_Z18",
+      "verified": true,
+      "polygon": [
+        [
+          -59.0,
+          -29.0
+        ],
+        [
+          -37.0,
+          -29.0
+        ],
+        [
+          -37.0,
+          -15.0
+        ],
+        [
+          -59.0,
+          -15.0
+        ]
+      ]
+    }
+  ],
+  "offCampus": [
+    {
+      "id": "ZL_OFF_RONGJIANG",
+      "name": "榕江北河（校外北侧）",
+      "type": "river",
+      "width": 175.0,
+      "source": "SRC_OSM_28562302",
+      "points": [
+        [
+          -280.0,
+          40.0
+        ],
+        [
+          -50.0,
+          175.0
+        ],
+        [
+          220.0,
+          310.0
+        ]
+      ]
+    },
+    {
+      "id": "ZL_OFF_LINJIANG_RD",
+      "name": "马牙街 / 临江路（校外北侧）",
+      "type": "offcampus_road",
+      "width": 14.0,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          -160.0,
+          20.0
+        ],
+        [
+          0.0,
+          84.0
+        ],
+        [
+          180.0,
+          152.0
+        ]
+      ]
+    },
+    {
+      "id": "ZL_OFF_BRIDGE",
+      "name": "榕江北河大桥（校外东侧）",
+      "type": "offcampus_road",
+      "width": 20.0,
+      "source": "SRC_ESRI_Z18",
+      "points": [
+        [
+          -25.0,
+          360.0
+        ],
+        [
+          110.0,
+          85.0
+        ],
+        [
+          148.0,
+          -140.0
+        ]
+      ]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "ZL_LM_MOTTO_WALL",
+      "name": "“追求真理，学做真人”校训广场",
+      "category": "广场",
+      "description": "揭阳市真理中学始创于1906年，1996年评为广东省一级学校，校训为“追求真理，学做真人”。",
+      "position": [
+        -6.0,
+        -4.0
+      ],
+      "facingDeg": 90.0,
+      "verified": true,
+      "source": "公开校史资料"
+    },
+    {
+      "id": "ZL_LM_NANZHIQUAN",
+      "name": "南枝拳大课间操场展示点",
+      "category": "操场",
+      "description": "真理中学将地方非物质文化遗产“南枝拳”融入大课间体育操，曾获揭阳市中小学校大课间比赛一等奖。",
+      "position": [
+        35.0,
+        -2.0
+      ],
+      "facingDeg": -90.0,
+      "verified": true,
+      "source": "公开报道资料"
+    }
+  ]
+}

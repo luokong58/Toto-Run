@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 60927054ea1ab1b4ea6c642f5d53dfbf, type: 3}
+  m_Name: Activity_HongQuan
+  m_EditorClassIdentifier: 
+  activityId: HongQuanActivity
+  kind: 1
+  displayName: "\u6D2A\u62F3\u6311\u6218"
+  subtitle: "\u51CC\u4E91\u5E7B\u60F3\u6F14\u6B66\u573A \xB7 \u6D2A\u62F3\u5BF9\u51B3\u86EE\u89D2\u725B\u5934\u4EBA
+    Boss"
+  description: "\u5728\u539F\u521B\u4E1C\u65B9\u5E7B\u60F3\u6F14\u6B66\u573A\u4E2D\u64CD\u63A7
+    Toto \u8FD0\u7528\u56DB\u5E73\u9A6C\u6B65\u3001\u5F13\u6B65\u51B2\u62F3\u3001\u94C1\u6865\u53CC\u63A8\u638C\u3001\u6C89\u6865\u683C\u6321\u4E0E\u6885\u82B1\u6B65\u95EA\u907F\uFF0C\u4EE5\u4E94\u5957\u8FDE\u62DB\u8FCE\u6218\u4E09\u9636\u6BB5\u539F\u521B
+    3D \u725B\u5934\u4EBA Boss\uFF08\u5361\u901A\u975E\u5199\u5B9E\u4F4E\u8840\u8165\u98CE\u683C\uFF0C\u7EDD\u4E0D\u5192\u5145\u771F\u5B9E\u5B66\u6821\u5EFA\u7B51\uFF09\u3002"
+  rulesSummary: "WASD \u8D70\u4F4D | J \u8F7B\u62F3 / K \u91CD\u62F3 / L \u638C\u51FB
+    / I \u683C\u6321 / Space \u95EA\u907F | \u8FDE\u62DB\uFF1AJJ K\uFF08\u5DE5\u5B57\u4E09\u8FDE\uFF09\xB7
+    J L\uFF08\u53CC\u63A8\u638C\uFF09\xB7 \u683C\u6321\u53CD\u51FB \xB7 \u95EA\u907F\u51B2\u62F3
+    \xB7 JJ L K\uFF08\u864E\u9E64\u56DB\u8FDE\uFF09"
+  rewardsSummary: "\u4E30\u539A\u6218\u7EE9\u5956\u52B1 + \u6D2A\u62F3\u4E13\u5C5E\u6210\u5C31
+    + \u51FB\u8D25\u725B\u5934\u4EBA\u89E3\u9501\u300C\u6D2A\u62F3\u5B97\u5E08 Toto\u300D\u6B66\u9053\u670D"
+  sceneName: 81_HongQuanBossArena
+  controllerTypeName: Toto.Runtime.HongQuanSceneController
+  previewImageResourcePath: ActivityPreviews/preview_hongquan
+  previewImage: {fileID: 2800000, guid: 8875e4e10595b9c4cb618cbf176810f0, type: 3}
+  unlockedByDefault: 1
+  unlockCost: 0

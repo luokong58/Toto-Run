@@ -1,0 +1,1831 @@
+{
+  "school": "仲恺农业工程学院海珠校区",
+  "id": "ZHKU_HAIZHU",
+  "reviewDate": "2026-12-28",
+  "searchTasks": [
+    "仲恺农业工程学院海珠校区 校园风光 官方 开放日",
+    "仲恺农业工程学院海珠校区 航拍 校园宣传片",
+    "仲恺农业工程学院海珠校区 校园漫步 生活实拍 B站 抖音",
+    "仲恺农业工程学院海珠校区 教学楼内部 公开教室",
+    "仲恺农业工程学院海珠校区 图书馆内部",
+    "仲恺农业工程学院海珠校区 食堂 就餐大厅",
+    "仲恺农业工程学院海珠校区 体育馆 公开比赛",
+    "仲恺农业工程学院海珠校区 宿舍公共区",
+    "仲恺农业工程学院海珠校区 实验楼 公共展览"
+  ],
+  "media": [
+    {
+      "code": "HZ01",
+      "date": "2025-07-21",
+      "url": "https://jjc.zhku.edu.cn/info/1163/3408.htm",
+      "source": "校方总平面",
+      "target": "全校",
+      "note": "用于既有建筑占地配准，未提供室内平面。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ02",
+      "date": "待核",
+      "url": "https://news.zhku.edu.cn/gyzk/xyfg.htm",
+      "source": "官方图集 · 海珠条目",
+      "target": "校门、行政楼",
+      "note": "沿用项目已核外观，不使用白云内景。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ03",
+      "date": "待核",
+      "url": "https://yjs.zhku.edu.cn/info/1191/14514.htm",
+      "source": "官方 · 考点说明",
+      "target": "教学楼1",
+      "note": "可核架空层，教室布置待核。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ04",
+      "date": "待核",
+      "url": "https://news.zhku.edu.cn/info/1050/2802.htm",
+      "source": "校方图片 · 图书馆",
+      "target": "图书馆",
+      "note": "沿用工程西立面依据。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ05",
+      "date": "待核",
+      "url": "https://news.zhku.edu.cn/info/1050/2810.htm",
+      "source": "校方图片 · 英东楼",
+      "target": "英东实验楼",
+      "note": "沿用外观，未据此推定内部。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ06",
+      "date": "待核",
+      "url": "https://news.zhku.edu.cn/info/1050/2923.htm",
+      "source": "校方图片 · 纪念馆",
+      "target": "纪念馆",
+      "note": "仅外观。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ07",
+      "date": "2026-07-18",
+      "url": "https://app.gaokaozhitongche.com/newsguide/h/YGJDM18X",
+      "source": "暑假开放安排转载 · 海珠条目",
+      "target": "图书馆",
+      "note": "只佐证三楼电子阅览室及研修室的功能。游戏未开放第三层。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ08",
+      "date": "待核",
+      "url": "https://www.bilibili.com/video/BV1zX4y1Z7Mg/",
+      "source": "视频候选 · 学校介绍",
+      "target": "校园概貌",
+      "note": "索引同时提及多个校区。未能观看核实，排除。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ09",
+      "date": "2023-09-26",
+      "url": "https://wlzx.zhku.edu.cn/info/1089/1859.htm",
+      "source": "校方 · 课室设备更新海珠条目",
+      "target": "教学楼1",
+      "note": "报道明确海珠教学楼更新多媒体设备，未指定规划教学楼 2。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ10",
+      "date": "2021-11-10",
+      "url": "https://news.zhku.edu.cn/info/1003/56233.htm",
+      "source": "校方 · 艺术设计展",
+      "target": "教学楼1",
+      "note": "明确海珠教学楼架空层曾举办设计展，不据此推测内部房间布局。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    },
+    {
+      "code": "HZ11",
+      "date": "2024-04-28",
+      "url": "https://ysxy.zhku.edu.cn/info/1121/3172.htm",
+      "source": "校方 · 参观校外双清楼",
+      "target": "同名异址",
+      "note": "文中地点为海珠区龙溪新街，不能认定为校内轮廓。排除其展陈和阁楼安排。",
+      "license": "仅引用链接，未获素材授权",
+      "timecodes": [],
+      "excludedInstant": null,
+      "verifiedInteriorClip": false
+    }
+  ],
+  "buildings": [
+    {
+      "id": "HZ_BUILDING_YINGDONG",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "英东实验楼",
+      "records": [
+        "HZ01",
+        "HZ05"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "科学展示",
+          "x": -2.93,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "成果交流",
+          "x": 7.66,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "学科展陈",
+          "x": -2.93,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "公共休息",
+          "x": 7.66,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [
+        "HZ05"
+      ],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TEACHING_01",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教学楼1",
+      "records": [
+        "HZ01",
+        "HZ03",
+        "HZ09",
+        "HZ10"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM+SRC_YJS_14514",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_ADMIN",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "行政楼",
+      "records": [
+        "HZ01",
+        "HZ02"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM+SRC_NEWS_XYFG",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "校园展览",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "公共沙龙",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "收藏展厅",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "开放阅览",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [
+        "HZ02"
+      ],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_SCIENCE",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "科学楼",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM+SRC_JJC_PLAN",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "科学展示",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "成果交流",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "学科展陈",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "公共休息",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_LIBRARY",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "图书馆",
+      "records": [
+        "HZ01",
+        "HZ04",
+        "HZ07"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "借阅书库",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "静音阅览",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "电子检索",
+          "x": -0.9720000000000001,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "研修阅览",
+          "x": 5.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [
+        "HZ04"
+      ],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_BLDG_32",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "32幢",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "校园展览",
+          "x": -1.472,
+          "z": 5.710000000000001,
+          "floor": 1
+        },
+        {
+          "label": "公共沙龙",
+          "x": 5.617999999999999,
+          "z": 5.710000000000001,
+          "floor": 1
+        },
+        {
+          "label": "收藏展厅",
+          "x": -1.472,
+          "z": 5.710000000000001,
+          "floor": 2
+        },
+        {
+          "label": "开放阅览",
+          "x": 5.617999999999999,
+          "z": 5.710000000000001,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_SHUANGQING",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "双清楼(何香凝旧居艺术展览馆)",
+      "records": [
+        "HZ01",
+        "HZ11"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "同名异址 HZ11 已排除，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_STAGE",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "田径场看台/舞台",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "只留外观，全部室内未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_01",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_02",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_LOGISTICS_02",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "后勤用房2(规划位)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "只留外观，全部室内未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_03",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_04",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_05",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_CERAMICS",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "陶艺室",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "青瓷展区",
+          "x": 0,
+          "z": 5.89,
+          "floor": 1
+        },
+        {
+          "label": "陶器展区",
+          "x": 0,
+          "z": 14.478,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_06",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_DORM_07",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "7幢学生宿舍",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.9300000000000002,
+          "z": 6.300000000000001,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.66,
+          "z": 6.300000000000001,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.9300000000000002,
+          "z": 6.300000000000001,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.66,
+          "z": 6.300000000000001,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_DORM_08",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "8幢学生宿舍",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "公共客厅",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "阅报角",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "棋艺交流",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "共享自习",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_07",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_08",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_ART_COLLEGE",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "何香凝艺术设计学院",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": -1.9300000000000002,
+          "z": 7.0600000000000005,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 6.66,
+          "z": 7.0600000000000005,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_09",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_MEMORIAL_HALL",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "廖仲恺何香凝纪念馆",
+      "records": [
+        "HZ01",
+        "HZ06"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "校园展览",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "公共沙龙",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "收藏展厅",
+          "x": -1.472,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "开放阅览",
+          "x": 5.617999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [
+        "HZ06"
+      ],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_10",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_CANTEEN_N",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "北区食堂",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "取餐窗口",
+          "x": -4.43,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "用餐大厅",
+          "x": 9.16,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "风味窗口",
+          "x": -4.43,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "二楼餐厅",
+          "x": 9.16,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TEACHING_02",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教学楼2(规划位)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "普通教室",
+          "x": 0.027999999999999914,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "智慧课室",
+          "x": 4.117999999999999,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "研讨教室",
+          "x": 0.027999999999999914,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "多媒体室",
+          "x": 4.117999999999999,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_GUESTHOUSE",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "仲恺招待所",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "会客前厅",
+          "x": 0,
+          "z": 6.51,
+          "floor": 1
+        },
+        {
+          "label": "品茶休息区",
+          "x": 0,
+          "z": 16.002,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_N04",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(北04)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_N03",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(北03)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_W05",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(西05)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_W04",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(西04)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_W03",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(西03)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_W02",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(西02)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_W01",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(西01)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_N01",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(17层)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_N02",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅17",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_E05",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(东05)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_E06",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(东06)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_E03",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(东03)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_E04",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(东04)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_E02",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(东02)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_FACULTY_E01",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "教工住宅(东01)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "住宅不开放，未采集内部资料",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_LOGISTICS_01",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "后勤用房1(规划位)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "只留外观，全部室内未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_GYM",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "体育馆(篮球馆)",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 1,
+      "spaces": [
+        {
+          "label": "羽球场",
+          "x": 0,
+          "z": 8.55,
+          "floor": 1
+        },
+        {
+          "label": "看台",
+          "x": 4.186999999999999,
+          "z": 11.65,
+          "floor": 1
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_11",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_12",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_SOUTH_DORM_D",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "南区宿舍楼D",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "在当前北区漫步边界外，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_13",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_14",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_15",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_16",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_17",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_18",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_19",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_20",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_21",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_22",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_TBD_23",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "TBD",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置或名称待核",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L1",
+      "modelledFloors": 0,
+      "spaces": [],
+      "imageSourceCodes": [],
+      "unverified": "轮廓用途或楼名待核，内部未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    },
+    {
+      "id": "HZ_BUILDING_SIHEYUAN",
+      "school": "仲恺农业工程学院海珠校区",
+      "campus": "ZHKU_HAIZHU",
+      "name": "历史建筑四合院",
+      "records": [
+        "HZ01"
+      ],
+      "locationSource": "SRC_JJC_PLAN+SRC_OSM",
+      "levelPlans": [],
+      "videoClips": [],
+      "license": "无素材复用许可",
+      "confidence": "位置有原图记录",
+      "verification": "无经核实的逐层室内测绘",
+      "detailLevel": "L3",
+      "modelledFloors": 2,
+      "spaces": [
+        {
+          "label": "校园展览",
+          "x": -3.43,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "公共沙龙",
+          "x": 8.16,
+          "z": 7.16,
+          "floor": 1
+        },
+        {
+          "label": "收藏展厅",
+          "x": -3.43,
+          "z": 7.16,
+          "floor": 2
+        },
+        {
+          "label": "开放阅览",
+          "x": 8.16,
+          "z": 7.16,
+          "floor": 2
+        }
+      ],
+      "imageSourceCodes": [],
+      "unverified": "公共区原创，实际布局未核",
+      "interiorVideoVerified": false,
+      "interiorPlanVerified": false
+    }
+  ]
+}

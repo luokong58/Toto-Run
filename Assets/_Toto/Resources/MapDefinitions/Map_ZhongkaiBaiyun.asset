@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ae497233f382474da0c2940e2d56e5e, type: 3}
+  m_Name: Map_ZhongkaiBaiyun
+  m_EditorClassIdentifier: 
+  mapId: ZhongkaiBaiyunCampus
+  schoolId: ZHKU
+  schoolName: "\u4EF2\u607A\u519C\u4E1A\u5DE5\u7A0B\u5B66\u9662"
+  campusName: "\u767D\u4E91\u6821\u533A"
+  displayName: "\u4EF2\u607A\u519C\u4E1A\u5DE5\u7A0B\u5B66\u9662\u767D\u4E91\u6821\u533A"
+  category: "\u4EF2\u607A\u53CC\u6821\u533A"
+  subtitle: "\u5E7F\u5DDE\u767D\u4E91 \xB7 \u5E7F\u4ECE\u516B\u8DEF1188\u53F7 / \u4E1C\u4E00\u95E8\u5E7F\u65B0\u8DEF388\u53F7"
+  description: "\u72EC\u7ACB\u6784\u5EFA\u7684\u4EF2\u607A\u767D\u4E91\u751F\u6001\u56ED\u6797\u5927\u6821\u533A\uFF08\u7EA61570\u4EA9\uFF09\uFF0C\u4F9D\u636E
+    OSM way 399938599\u3001Esri z17 \u822A\u62CD\u4E0E\u5B98\u7F51\u4E8C\u671F\u7AE3\u5DE5\u8D44\u6599\u91CD\u5EFA\u884C\u653F\u697C\u3001\u56FE\u4E66\u9986\u3001\u6559\u5B66\u5B9E\u9A8C\u697C\u3001\u4F53\u80B2\u9986\u3001\u5B66\u751F\u6D3B\u52A8\u4E2D\u5FC3\u3001\u8FD0\u6CB3\u6C34\u7CFB\u4E0E400\u7C73\u8FD0\u52A8\u573A\u3002"
+  routeSummary: "\u6BCF\u5708 2.23 km \xB7 7 \u5927\u6821\u56ED\u533A\u57DF"
+  verificationStatus: "\u5DF2\u6838\u9A8C\uFF1AOSM\u6821\u754C/65\u680B\u697C + \u5B98\u7F51\u4E8C\u671F\u8D44\u6599
+    + z17\u822A\u62CD\uFF0838\u680BTBD\uFF09"
+  supportsRunner: 1
+  supportsCampusWalk: 1
+  isPoliceTheme: 0
+  gameplaySceneName: 61_ZhongkaiBaiyun_Gameplay
+  walkSceneName: 62_ZhongkaiBaiyun_Walk
+  blockoutSceneName: 60_ZhongkaiBaiyun_Blockout
+  landmarksSceneName: 63_ZhongkaiBaiyun_Landmarks
+  campusJsonResourcePath: Maps/ZhongkaiBaiyun/baiyun_campus
+  routeJsonResourcePath: Maps/ZhongkaiBaiyun/baiyun_route
+  walkSpawnPoint: {x: -474, y: 0.1, z: 1296}
+  walkSpawnYaw: 149.74
+  menuStagePoint: {x: -488.5, y: 0.04, z: 1350.39}
+  menuStageYaw: 330
+  expectedLandmarkCount: 12
+  previewImageResourcePath: MapPreviews/preview_baiyun
+  previewImage: {fileID: 2800000, guid: 658e0e217f9539445bfc47deb47e7311, type: 3}
+  unlockedByDefault: 1
+  unlockCherryCost: 0

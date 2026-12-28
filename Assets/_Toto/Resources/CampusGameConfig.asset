@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efe5829f8ca13d84d9443a0b489a2a36, type: 3}
+  m_Name: CampusGameConfig
+  m_EditorClassIdentifier: 
+  laneWidth: 2.6
+  laneChangeTime: 0.16
+  gravity: 32
+  jumpHeight: 1.45
+  slideDuration: 0.72
+  inputBufferTime: 0.2
+  startSpeed: 10
+  maxSpeed: 23
+  speedRampDistance: 2600
+  minReactionTime: 0.6
+  pickupRadius: 0.95
+  magnetRadius: 11
+  magnetDuration: 10
+  cherryBoostDuration: 12
+  cherryBoostMultiplier: 2

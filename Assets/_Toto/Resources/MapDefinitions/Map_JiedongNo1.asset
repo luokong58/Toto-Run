@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ae497233f382474da0c2940e2d56e5e, type: 3}
+  m_Name: Map_JiedongNo1
+  m_EditorClassIdentifier: 
+  mapId: JiedongNo1HighSchool
+  schoolId: JiedongNo1
+  schoolName: "\u63ED\u9633\u5E02\u63ED\u4E1C\u7B2C\u4E00\u4E2D\u5B66"
+  campusName: "\u4E3B\u6821\u533A"
+  displayName: "\u63ED\u9633\u5E02\u63ED\u4E1C\u7B2C\u4E00\u4E2D\u5B66"
+  category: "\u63ED\u9633\u6821\u56ED"
+  subtitle: "\u5E7F\u4E1C\u63ED\u9633 \xB7 \u63ED\u4E1C\u4E00\u4E2D\u6821\u56ED\u73AF\u7EBF"
+  description: "\u4EE5\u63ED\u4E1C\u4E00\u4E2D\u771F\u5B9E\u536B\u661F\u5F71\u50CF\u4E0E
+    OSM \u5B9E\u6D4B\u77E2\u91CF\u63CF\u7EBF\u6784\u5EFA\uFF0C\u9014\u5F84\u5357\u95E8\u5927\u9053\u3001400\u7C73\u6807\u51C6\u7530\u5F84\u573A\u3001\u98CE\u96E8\u793C\u5802\u3001\u79D1\u6280\u697C\u3001\u601D\u6E90\u697C\u3001\u5F18\u9053\u697C\u4E0E\u5F18\u6587\u697C\u3002"
+  routeSummary: "\u6BCF\u5708 0.99 km \xB7 7 \u5927\u6821\u56ED\u533A\u57DF"
+  verificationStatus: "\u5DF2\u6838\u9A8C\uFF1AOSM\u5B9E\u6D4B\u8F6E\u5ED3 + z18\u822A\u62CD
+    + \u5B9E\u62CD\u6838\u5BF9"
+  supportsRunner: 1
+  supportsCampusWalk: 1
+  isPoliceTheme: 0
+  gameplaySceneName: 21_JiedongNo1_Gameplay
+  walkSceneName: 23_JiedongNo1_Walk
+  blockoutSceneName: 20_JiedongNo1_Blockout
+  landmarksSceneName: 22_JiedongNo1_Landmarks
+  campusJsonResourcePath: Maps/JiedongNo1/jiedong_no1_campus
+  routeJsonResourcePath: Maps/JiedongNo1/jiedong_no1_route
+  walkSpawnPoint: {x: 84.4, y: 0.1, z: -97.7}
+  walkSpawnYaw: -26.77
+  menuStagePoint: {x: 99.02, y: 0.04, z: -126.7}
+  menuStageYaw: 153.23
+  expectedLandmarkCount: 11
+  previewImageResourcePath: MapPreviews/preview_jiedong_no1
+  previewImage: {fileID: 2800000, guid: 1d0945bbd8a6e9d4c8dcbbe2f17b6b2a, type: 3}
+  unlockedByDefault: 1
+  unlockCherryCost: 0
