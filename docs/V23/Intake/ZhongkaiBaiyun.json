@@ -1,0 +1,46 @@
+{
+  "campus": "ZhongkaiBaiyun",
+  "school": "仲恺农业工程学院白云校区",
+  "media": [
+    {
+      "campusId": "ZhongkaiBaiyunCampus",
+      "building": "BY_BLDG_LIBRARY",
+      "localFile": "",
+      "source": "",
+      "date": "",
+      "permissionRecord": "",
+      "allowReference": false,
+      "allowExtraction": false,
+      "reviewed": [
+        {
+          "still": false,
+          "start": null,
+          "end": null,
+          "view": "",
+          "floorLabel": "",
+          "levelEvidence": "",
+          "visible": false,
+          "campusConfirmed": false,
+          "publicOnly": false,
+          "privacyClear": false,
+          "scope": "",
+          "structure": "",
+          "entrance": "",
+          "levels": "",
+          "corridor": "",
+          "stairs": "",
+          "lift": "",
+          "room": "",
+          "openings": "",
+          "ceiling": "",
+          "floor": "",
+          "walls": "",
+          "light": "",
+          "furniture": "",
+          "facilities": "",
+          "connections": ""
+        }
+      ]
+    }
+  ]
+}

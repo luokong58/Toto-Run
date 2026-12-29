@@ -1,0 +1,49 @@
+Review captured Menu
+Review captured MapSelect
+Review captured MapSelect_ZK
+Review captured Menu_ZhongkaiBaiyun
+Review captured Walk_GDPolice_FullMap
+Review captured Walk_PilotModal
+Review captured Pilot_CockpitSunglassesHero
+Review captured Pilot_CockpitInterior
+Review captured Pilot_AirborneRings
+Review captured Pilot_Pause
+[ArtReview] Returned from Pilot Flight to GDPolice Walk: delta=0.000m, career=Default
+Review captured Walk_PoliceModal
+Review captured Police_OfficerPatrolHUD
+Review captured Police_Pause
+Review captured Police_ChaseShootout
+Review captured Police_SurrenderPrompt
+Review captured Police_ArrestSuccess
+[ArtReview] Returned from Police Patrol to GDPolice Walk: delta=0.000m, career=Default
+Review captured Walk_Baiyun_HUD
+Review captured Walk_Baiyun_FullMap
+Review captured Walk_Baiyun_CheckpointBossModal
+Review captured HongQuan_LiveCombat
+Review captured HongQuan_BossWarning
+[ArtReview] Returned from Boss Arena to Baiyun Walk: delta=0.000m
+Review captured Walk_Baiyun_AfterBossReturn
+Review captured Walk_Baiyun_BadmintonModal
+Review captured Badminton_LiveRally
+Review captured Badminton_Pause
+[ArtReview] Returned from Badminton Arena to Baiyun Walk: delta=0.000m
+Review captured HUD_ZhongkaiBaiyun
+Review captured HUD_GDPolice_Jiahe
+Review captured HUD_GDPolice_Binjiang
+Review captured HUD_JieyangZhenli
+Review captured HUD_PuningChaosShi
+Review captured HUD_JiedongNo1
+Review captured Chase_JiedongNo1
+Review captured Walk_Haizhu_HUD
+Review captured Walk_Haizhu_CheckIn
+Review captured Walk_Haizhu_FullMap
+Review captured Walk_Haizhu_PhotoMode
+Review captured Chars
+Review captured Collect
+Review captured Settings
+Review captured HUD
+Review captured Chase
+Review captured Pause
+Review captured Results
+Review captured ActivePowerUps
+Review captured EndSample

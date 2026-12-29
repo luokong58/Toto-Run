@@ -1,0 +1,8 @@
+# 海珠校区地图参考资料台账（MAP_REFERENCE_LOG）
+
+| 资料 ID | 名称 | 来源 URL | 获取日期 | 本地文件 | 涵盖内容 | 许可与使用说明 | 数据性质（实测/估算） |
+|---|---|---|---|---|---|---|---|
+| `SRC_JJC_PLAN` | 仲恺农业工程学院海珠校区校园规划总平面（2025-07-21） | https://jjc.zhku.edu.cn/info/1163/3408.htm | 2026-12-26 | `Assets/_Toto/Maps/Haizhu/Source/jjc_3408.html`、`jjc_plan_A.jpg`(1742×2467)、`jjc_plan_B.jpg`(1743×2467) | 海珠校区北区+南区规划红线、所有核心建筑名称、规划层数与标高（如 22.8m、24m、10.2m、15.6m、13.5m、32m、98.7m）、校门（北区主要出入口、北出入口、南区主要出入口）、广场与田径场 | 官方公开规划信息；仅用于开发期地理拓扑与建筑名称/高度参考，不直接将原图打包进游戏发布版 | 权威建筑名称与规划标高（实测/规划值），平面比例经 9 点相似变换配准为 `2.9188 px/m` |
+| `SRC_NEWS_XYFG` | 仲恺农业工程学院官方校园风光 | https://news.zhku.edu.cn/gyzk/xyfg.htm | 2026-12-26 | `Assets/_Toto/Maps/Haizhu/Source/news_xyfg.html`、`news_xyfg_01..09.jpg` | **已核实区分海珠与白云校区**：仅 `news_xyfg_02.jpg`（海珠校区校门）与 `news_xyfg_04.jpg`（海珠校区行政楼+廖仲恺铜像）为海珠校区实景；其余 7 张为白云校区（不得混用于海珠建筑建模） | 官方公开新闻图片；仅作 3D 建筑立面与配色风格参考，不直接作为贴图使用 | 实拍外观参考 |
+| `SRC_YJS_14514` | 研究生招生考试仲恺考点赴考须知 | https://yjs.zhku.edu.cn/info/1191/14514.htm | 2026-12-26 | `Assets/_Toto/Maps/Haizhu/Source/yjs_14514.html`、`yjs_14514_img.png` | 核实海珠校区地址（广州市海珠区仲恺路501号）、正门即导航所称“西南门”（紧邻仲恺路公交站）、北门紧邻滨江路、教学楼设一楼架空层 | 官方公开文字公告；页面所附《附件1.海珠校区教学楼位置示意图.pdf》位于 `download.jsp`，未绕过任何访问/验证码控制，当前状态为**待用户合法提供（可选）** | 官方文字核实 |
+| `SRC_OSM` | OpenStreetMap 海珠校区及周边矢量数据 | https://overpass-api.de/api/interpreter | 2026-12-26 | `Assets/_Toto/Maps/Haizhu/Source/osm_overpass_campus.json`、`overpass_query.overpassql` | 校园红线多边形（北区 `way/514923172`、南区 `way/601088024`）、建筑精确经纬度轮廓、校内道路网、400m 田径场、中心园林与水体、校外仲恺路/滨江中路/珠江前航道 | Open Database License (**ODbL 1.0**)，© OpenStreetMap contributors（已记入 `ASSET_LICENSES.md`） | WGS84 实测经纬度投影至局部米制坐标系；未标注高度的建筑高度为估算值（均已标记 `heightEstimated: true`） |

@@ -1,0 +1,46 @@
+{
+  "campus": "JiedongNo1",
+  "school": "揭阳市揭东第一中学",
+  "media": [
+    {
+      "campusId": "JiedongNo1HighSchool",
+      "building": "",
+      "localFile": "",
+      "source": "",
+      "date": "",
+      "permissionRecord": "",
+      "allowReference": false,
+      "allowExtraction": false,
+      "reviewed": [
+        {
+          "still": false,
+          "start": null,
+          "end": null,
+          "view": "",
+          "floorLabel": "",
+          "levelEvidence": "",
+          "visible": false,
+          "campusConfirmed": false,
+          "publicOnly": false,
+          "privacyClear": false,
+          "scope": "",
+          "structure": "",
+          "entrance": "",
+          "levels": "",
+          "corridor": "",
+          "stairs": "",
+          "lift": "",
+          "room": "",
+          "openings": "",
+          "ceiling": "",
+          "floor": "",
+          "walls": "",
+          "light": "",
+          "furniture": "",
+          "facilities": "",
+          "connections": ""
+        }
+      ]
+    }
+  ]
+}

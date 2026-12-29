@@ -1,4 +1,8 @@
-# 可编辑 3D 资产（V2.4 · 15 份 Blender 4.5.9 LTS 源文件）
+# 可编辑 3D 资产（V2.4.1 · 23 份 Blender 4.5.9 LTS 源文件）
+
+`Interiors/` 包含 7 套校园室内工程与 1 套公共家具，对应 85 份 FBX，可用 `Tools/Interiors/verify_sources.py` 回读。[室内校验记录](../docs/V23/QA/geometry.txt) 与 [其余 15 份校验记录](../docs/Merged/SourceChecks.txt) 分开保存。
+
+## 角色、活动与室外场景
 
 本项目全部 3D 角色、Boss、飞机与机场、职业配饰、虚构演练嫌犯/市民 NPC、室内场馆、幻想演武场、道具与 **7 所独立校园建筑**均采用 **Blender 4.5.9 LTS** 制作（Z 向上，米制 1:1 真实尺度），一一导出至 Unity FBX 并通过 `Tools/Art/verify_sources.py` 逐网格、逐骨骼、逐动作双向回读校验（**15/15 PASS**）：
 

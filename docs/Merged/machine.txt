@@ -1,0 +1,4 @@
+Windows 11  (10.0.26300) 64bit / Intel(R) Core(TM) i9-14900HX / RAM 16002 MiB
+NVIDIA GeForce RTX 4070 Laptop GPU / 7948 MiB / Direct3D11
+1920 x 1080 / Unity 6000.0.63f1 / High / vSync off
+frames=9160, FPS=508.85, p95=2.263 ms, distance=189.2, state=Playing

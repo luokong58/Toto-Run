@@ -1,0 +1,2354 @@
+Windows 11  (10.0.26300) 64bit | Intel(R) Core(TM) i9-14900HX | NVIDIA GeForce RTX 4070 Laptop GPU | Direct3D11 | High | 1920x1080 manual render and GPU readback
+PASS activities nested
+PASS ZhongkaiBaiyunCampus walk
+PASS ZhongkaiBaiyunCampus menu and game totals 88/88
+PASS ZhongkaiBaiyunCampus public scope and stamps
+ZhongkaiBaiyunCampus_outdoor n=160 avgFPS=249.7 p95ms=7.65 maxms=15.37 loaded=0
+PASS ZhongkaiBaiyunCampus last map page
+PASS ZhongkaiBaiyunCampus indoor map link
+PASS ZhongkaiBaiyunCampus map to indoor court
+PASS ZhongkaiBaiyunCampus switch guide to pilot
+PASS ZhongkaiBaiyunCampus switch guide to police
+PASS ZhongkaiBaiyunCampus return to indoor guide
+PASS ZhongkaiBaiyunCampus movement after map
+BY_BLDG_LIBRARY approach ready ms=36.6 active=1 warm=False
+PASS BY_BLDG_LIBRARY road to door
+PASS BY_BLDG_LIBRARY collision and detail layers
+PASS BY_BLDG_LIBRARY stair clearance
+PASS BY_BLDG_LIBRARY closed (-0.03, 0.05, -0.65)
+PASS BY_BLDG_LIBRARY enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_LIBRARY lobby checkpoint
+PASS BY_BLDG_LIBRARY camera 12 angles
+PASS BY_BLDG_LIBRARY E close
+PASS BY_BLDG_LIBRARY closed inside
+PASS BY_BLDG_LIBRARY door clear view
+PASS BY_BLDG_LIBRARY 1F room routes
+PASS ZhongkaiBaiyunCampus directory pages
+PASS ZhongkaiBaiyunCampus room guide
+PASS ZhongkaiBaiyunCampus stop guide
+PASS BY_BLDG_LIBRARY ascend (-14.49, 4.08, 10.45)
+PASS BY_BLDG_LIBRARY landing (-12.39, 4.08, 4.29)
+PASS BY_BLDG_LIBRARY 2F room routes
+PASS ZhongkaiBaiyunCampus indoor M map
+PASS ZhongkaiBaiyunCampus indoor P photo
+PASS BY_BLDG_LIBRARY upstairs stamp
+PASS BY_BLDG_LIBRARY upper camera
+PASS BY_BLDG_LIBRARY upper room (-4.72, 4.08, 6.99)
+PASS BY_BLDG_LIBRARY upper room (8.87, 4.08, 6.99)
+PASS BY_BLDG_LIBRARY descend (-14.49, 0.03, 2.36)
+PASS BY_BLDG_LIBRARY bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_LIBRARY room (-4.72, 0.03, 7.00)
+PASS BY_BLDG_LIBRARY room (8.87, 0.03, 7.00)
+PASS BY_BLDG_LIBRARY exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_LIBRARY view restored
+PASS BY_BLDG_LIBRARY back to road
+BY_BLDG_TEACHING_D approach ready ms=23.3 active=1 warm=False
+PASS BY_BLDG_TEACHING_D road to door
+PASS BY_BLDG_TEACHING_D collision and detail layers
+PASS BY_BLDG_TEACHING_D stair clearance
+PASS BY_BLDG_TEACHING_D closed (0.04, 0.05, -0.65)
+PASS BY_BLDG_TEACHING_D enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TEACHING_D lobby checkpoint
+PASS BY_BLDG_TEACHING_D camera 12 angles
+PASS BY_BLDG_TEACHING_D E close
+PASS BY_BLDG_TEACHING_D closed inside
+PASS BY_BLDG_TEACHING_D door clear view
+PASS BY_BLDG_TEACHING_D 1F room routes
+PASS BY_BLDG_TEACHING_D hall stamp
+PASS BY_BLDG_TEACHING_D ascend (-6.99, 4.08, 10.45)
+PASS BY_BLDG_TEACHING_D landing (-4.89, 4.08, 4.29)
+PASS BY_BLDG_TEACHING_D 2F room routes
+PASS BY_BLDG_TEACHING_D upstairs stamp
+PASS BY_BLDG_TEACHING_D upper camera
+PASS BY_BLDG_TEACHING_D upper room (-0.97, 4.08, 6.99)
+PASS BY_BLDG_TEACHING_D upper room (5.12, 4.08, 6.99)
+PASS BY_BLDG_TEACHING_D descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_TEACHING_D bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TEACHING_D room (-0.97, 0.03, 7.00)
+PASS BY_BLDG_TEACHING_D room (5.12, 0.03, 7.00)
+PASS BY_BLDG_TEACHING_D exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TEACHING_D view restored
+PASS BY_BLDG_TEACHING_D back to road
+BY_BLDG_CANTEEN_NEW approach ready ms=12.6 active=1 warm=False
+PASS BY_BLDG_CANTEEN_NEW road to door
+PASS BY_BLDG_CANTEEN_NEW collision and detail layers
+PASS BY_BLDG_CANTEEN_NEW stair clearance
+PASS BY_BLDG_CANTEEN_NEW closed (0.01, 0.05, -0.65)
+PASS BY_BLDG_CANTEEN_NEW enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_CANTEEN_NEW lobby checkpoint
+PASS BY_BLDG_CANTEEN_NEW camera 12 angles
+PASS BY_BLDG_CANTEEN_NEW E close
+PASS BY_BLDG_CANTEEN_NEW closed inside
+PASS BY_BLDG_CANTEEN_NEW door clear view
+PASS BY_BLDG_CANTEEN_NEW 1F room routes
+PASS BY_BLDG_CANTEEN_NEW hall stamp
+PASS BY_BLDG_CANTEEN_NEW ascend (-14.49, 4.08, 10.45)
+PASS BY_BLDG_CANTEEN_NEW landing (-12.39, 4.08, 4.29)
+PASS BY_BLDG_CANTEEN_NEW 2F room routes
+PASS BY_BLDG_CANTEEN_NEW upstairs stamp
+PASS BY_BLDG_CANTEEN_NEW upper camera
+PASS BY_BLDG_CANTEEN_NEW upper room (-4.72, 4.08, 6.99)
+PASS BY_BLDG_CANTEEN_NEW upper room (8.87, 4.08, 6.99)
+PASS BY_BLDG_CANTEEN_NEW descend (-14.49, 0.03, 2.36)
+PASS BY_BLDG_CANTEEN_NEW bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_CANTEEN_NEW room (-4.72, 0.03, 7.00)
+PASS BY_BLDG_CANTEEN_NEW room (8.87, 0.03, 7.00)
+PASS BY_BLDG_CANTEEN_NEW exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_CANTEEN_NEW view restored
+PASS BY_BLDG_CANTEEN_NEW back to road
+BY_BLDG_GYM approach ready ms=20.8 active=1 warm=False
+PASS BY_BLDG_GYM road to door
+PASS BY_BLDG_GYM collision and detail layers
+PASS BY_BLDG_GYM closed (-0.03, 0.05, -0.65)
+PASS BY_BLDG_GYM enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_GYM lobby checkpoint
+PASS BY_BLDG_GYM camera 12 angles
+PASS BY_BLDG_GYM E close
+PASS BY_BLDG_GYM closed inside
+PASS BY_BLDG_GYM door clear view
+PASS BY_BLDG_GYM hall stamp
+PASS BY_BLDG_GYM activity
+PASS BY_BLDG_GYM exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_GYM view restored
+PASS BY_BLDG_GYM back to road
+BY_BLDG_HEHONGSHEN_A approach ready ms=14.4 active=1 warm=False
+PASS BY_BLDG_HEHONGSHEN_A road to door
+PASS BY_BLDG_HEHONGSHEN_A collision and detail layers
+PASS BY_BLDG_HEHONGSHEN_A stair clearance
+PASS BY_BLDG_HEHONGSHEN_A closed (-0.04, 0.06, -0.65)
+PASS BY_BLDG_HEHONGSHEN_A enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_HEHONGSHEN_A lobby checkpoint
+PASS BY_BLDG_HEHONGSHEN_A camera 12 angles
+PASS BY_BLDG_HEHONGSHEN_A E close
+PASS BY_BLDG_HEHONGSHEN_A closed inside
+PASS BY_BLDG_HEHONGSHEN_A door clear view
+PASS BY_BLDG_HEHONGSHEN_A 1F room routes
+PASS BY_BLDG_HEHONGSHEN_A hall stamp
+PASS BY_BLDG_HEHONGSHEN_A ascend (-14.49, 4.08, 10.45)
+PASS BY_BLDG_HEHONGSHEN_A landing (-12.39, 4.08, 4.29)
+PASS BY_BLDG_HEHONGSHEN_A 2F room routes
+PASS BY_BLDG_HEHONGSHEN_A upstairs stamp
+PASS BY_BLDG_HEHONGSHEN_A upper camera
+PASS BY_BLDG_HEHONGSHEN_A upper room (-4.72, 4.08, 6.99)
+PASS BY_BLDG_HEHONGSHEN_A upper room (8.87, 4.08, 6.99)
+PASS BY_BLDG_HEHONGSHEN_A descend (-14.49, 0.03, 2.36)
+PASS BY_BLDG_HEHONGSHEN_A bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_HEHONGSHEN_A room (-4.72, 0.03, 7.00)
+PASS BY_BLDG_HEHONGSHEN_A room (8.87, 0.03, 7.00)
+PASS BY_BLDG_HEHONGSHEN_A exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_HEHONGSHEN_A view restored
+PASS BY_BLDG_HEHONGSHEN_A back to road
+BY_BLDG_DORM_13 approach ready ms=21.6 active=1 warm=False
+PASS BY_BLDG_DORM_13 road to door
+PASS BY_BLDG_DORM_13 collision and detail layers
+PASS BY_BLDG_DORM_13 stair clearance
+PASS BY_BLDG_DORM_13 closed (0.03, 0.06, -0.65)
+PASS BY_BLDG_DORM_13 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_13 lobby checkpoint
+PASS BY_BLDG_DORM_13 camera 12 angles
+PASS BY_BLDG_DORM_13 E close
+PASS BY_BLDG_DORM_13 closed inside
+PASS BY_BLDG_DORM_13 door clear view
+PASS BY_BLDG_DORM_13 1F room routes
+PASS BY_BLDG_DORM_13 hall stamp
+PASS BY_BLDG_DORM_13 ascend (-6.99, 4.08, 10.45)
+PASS BY_BLDG_DORM_13 landing (-4.89, 4.08, 4.29)
+PASS BY_BLDG_DORM_13 2F room routes
+PASS BY_BLDG_DORM_13 upstairs stamp
+PASS BY_BLDG_DORM_13 upper camera
+PASS BY_BLDG_DORM_13 upper room (-0.97, 4.08, 6.99)
+PASS BY_BLDG_DORM_13 upper room (5.12, 4.08, 6.99)
+PASS BY_BLDG_DORM_13 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_13 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_13 room (-0.97, 0.03, 7.00)
+PASS BY_BLDG_DORM_13 room (5.12, 0.03, 7.00)
+PASS BY_BLDG_DORM_13 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_13 view restored
+PASS BY_BLDG_DORM_13 back to road
+BY_BLDG_CANTEEN_OLD approach ready ms=13.7 active=1 warm=False
+PASS BY_BLDG_CANTEEN_OLD road to door
+PASS BY_BLDG_CANTEEN_OLD collision and detail layers
+PASS BY_BLDG_CANTEEN_OLD stair clearance
+PASS BY_BLDG_CANTEEN_OLD closed (-0.02, 0.06, -0.65)
+PASS BY_BLDG_CANTEEN_OLD enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_CANTEEN_OLD lobby checkpoint
+PASS BY_BLDG_CANTEEN_OLD camera 12 angles
+PASS BY_BLDG_CANTEEN_OLD E close
+PASS BY_BLDG_CANTEEN_OLD closed inside
+PASS BY_BLDG_CANTEEN_OLD door clear view
+PASS BY_BLDG_CANTEEN_OLD 1F room routes
+PASS BY_BLDG_CANTEEN_OLD hall stamp
+PASS BY_BLDG_CANTEEN_OLD ascend (-14.49, 4.08, 10.45)
+PASS BY_BLDG_CANTEEN_OLD landing (-12.39, 4.08, 4.29)
+PASS BY_BLDG_CANTEEN_OLD 2F room routes
+PASS BY_BLDG_CANTEEN_OLD upstairs stamp
+PASS BY_BLDG_CANTEEN_OLD upper camera
+PASS BY_BLDG_CANTEEN_OLD upper room (-4.72, 4.08, 6.99)
+PASS BY_BLDG_CANTEEN_OLD upper room (8.87, 4.08, 6.99)
+PASS BY_BLDG_CANTEEN_OLD descend (-14.49, 0.03, 2.36)
+PASS BY_BLDG_CANTEEN_OLD bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_CANTEEN_OLD room (-4.72, 0.03, 7.00)
+PASS BY_BLDG_CANTEEN_OLD room (8.87, 0.03, 7.00)
+PASS BY_BLDG_CANTEEN_OLD exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_CANTEEN_OLD view restored
+PASS BY_BLDG_CANTEEN_OLD back to road
+BY_BLDG_LIU_HALL approach ready ms=23.1 active=1 warm=False
+PASS BY_BLDG_LIU_HALL road to door
+PASS BY_BLDG_LIU_HALL collision and detail layers
+PASS BY_BLDG_LIU_HALL stair clearance
+PASS BY_BLDG_LIU_HALL closed (0.02, 0.06, -0.65)
+PASS BY_BLDG_LIU_HALL enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_LIU_HALL lobby checkpoint
+PASS BY_BLDG_LIU_HALL camera 12 angles
+PASS BY_BLDG_LIU_HALL E close
+PASS BY_BLDG_LIU_HALL closed inside
+PASS BY_BLDG_LIU_HALL door clear view
+PASS BY_BLDG_LIU_HALL 1F room routes
+PASS BY_BLDG_LIU_HALL hall stamp
+PASS BY_BLDG_LIU_HALL ascend (-14.49, 4.08, 10.45)
+PASS BY_BLDG_LIU_HALL landing (-12.39, 4.08, 4.29)
+PASS BY_BLDG_LIU_HALL 2F room routes
+PASS BY_BLDG_LIU_HALL upstairs stamp
+PASS BY_BLDG_LIU_HALL upper camera
+PASS BY_BLDG_LIU_HALL upper room (-4.72, 4.08, 6.99)
+PASS BY_BLDG_LIU_HALL upper room (8.87, 4.08, 6.99)
+PASS BY_BLDG_LIU_HALL descend (-14.49, 0.03, 2.36)
+PASS BY_BLDG_LIU_HALL bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_LIU_HALL room (-4.72, 0.03, 7.00)
+PASS BY_BLDG_LIU_HALL room (8.87, 0.03, 7.00)
+PASS BY_BLDG_LIU_HALL exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_LIU_HALL view restored
+PASS BY_BLDG_LIU_HALL back to road
+BY_BLDG_STUDENT_CENTER approach ready ms=17.6 active=1 warm=False
+PASS BY_BLDG_STUDENT_CENTER road to door
+PASS BY_BLDG_STUDENT_CENTER collision and detail layers
+PASS BY_BLDG_STUDENT_CENTER stair clearance
+PASS BY_BLDG_STUDENT_CENTER closed (0.02, 0.06, -0.65)
+PASS BY_BLDG_STUDENT_CENTER enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_STUDENT_CENTER lobby checkpoint
+PASS BY_BLDG_STUDENT_CENTER camera 12 angles
+PASS BY_BLDG_STUDENT_CENTER E close
+PASS BY_BLDG_STUDENT_CENTER closed inside
+PASS BY_BLDG_STUDENT_CENTER door clear view
+PASS BY_BLDG_STUDENT_CENTER 1F room routes
+PASS BY_BLDG_STUDENT_CENTER hall stamp
+PASS BY_BLDG_STUDENT_CENTER ascend (-14.49, 4.08, 10.45)
+PASS BY_BLDG_STUDENT_CENTER landing (-12.39, 4.08, 4.29)
+PASS BY_BLDG_STUDENT_CENTER 2F room routes
+PASS BY_BLDG_STUDENT_CENTER upstairs stamp
+PASS BY_BLDG_STUDENT_CENTER upper camera
+PASS BY_BLDG_STUDENT_CENTER upper room (-4.72, 4.08, 6.99)
+PASS BY_BLDG_STUDENT_CENTER upper room (8.87, 4.08, 6.99)
+PASS BY_BLDG_STUDENT_CENTER descend (-14.49, 0.03, 2.36)
+PASS BY_BLDG_STUDENT_CENTER bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_STUDENT_CENTER room (-4.72, 0.03, 7.00)
+PASS BY_BLDG_STUDENT_CENTER room (8.87, 0.03, 7.00)
+PASS BY_BLDG_STUDENT_CENTER exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_STUDENT_CENTER view restored
+PASS BY_BLDG_STUDENT_CENTER back to road
+BY_BLDG_AUDITORIUM approach ready ms=25.0 active=1 warm=False
+PASS BY_BLDG_AUDITORIUM road to door
+PASS BY_BLDG_AUDITORIUM collision and detail layers
+PASS BY_BLDG_AUDITORIUM closed (0.04, 0.05, -0.65)
+PASS BY_BLDG_AUDITORIUM enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_AUDITORIUM lobby checkpoint
+PASS BY_BLDG_AUDITORIUM camera 12 angles
+PASS BY_BLDG_AUDITORIUM E close
+PASS BY_BLDG_AUDITORIUM closed inside
+PASS BY_BLDG_AUDITORIUM door clear view
+PASS BY_BLDG_AUDITORIUM hall stamp
+PASS BY_BLDG_AUDITORIUM stage
+PASS BY_BLDG_AUDITORIUM exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_AUDITORIUM view restored
+PASS BY_BLDG_AUDITORIUM back to road
+BY_BLDG_HEHONGSHEN_B approach ready ms=15.2 active=1 warm=False
+PASS BY_BLDG_HEHONGSHEN_B road to door
+PASS BY_BLDG_HEHONGSHEN_B collision and detail layers
+PASS BY_BLDG_HEHONGSHEN_B stair clearance
+PASS BY_BLDG_HEHONGSHEN_B closed (0.04, 0.06, -0.65)
+PASS BY_BLDG_HEHONGSHEN_B enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_HEHONGSHEN_B lobby checkpoint
+PASS BY_BLDG_HEHONGSHEN_B camera 12 angles
+PASS BY_BLDG_HEHONGSHEN_B E close
+PASS BY_BLDG_HEHONGSHEN_B closed inside
+PASS BY_BLDG_HEHONGSHEN_B door clear view
+PASS BY_BLDG_HEHONGSHEN_B 1F room routes
+PASS BY_BLDG_HEHONGSHEN_B hall stamp
+PASS BY_BLDG_HEHONGSHEN_B ascend (-9.49, 4.08, 9.33)
+PASS BY_BLDG_HEHONGSHEN_B landing (-7.39, 4.08, 4.19)
+PASS BY_BLDG_HEHONGSHEN_B 2F room routes
+PASS BY_BLDG_HEHONGSHEN_B upstairs stamp
+PASS BY_BLDG_HEHONGSHEN_B upper camera
+PASS BY_BLDG_HEHONGSHEN_B upper room (-2.22, 4.08, 6.89)
+PASS BY_BLDG_HEHONGSHEN_B upper room (6.37, 4.08, 6.89)
+PASS BY_BLDG_HEHONGSHEN_B descend (-9.49, 0.03, 2.36)
+PASS BY_BLDG_HEHONGSHEN_B bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_HEHONGSHEN_B room (-2.22, 0.03, 6.90)
+PASS BY_BLDG_HEHONGSHEN_B room (6.37, 0.03, 6.90)
+PASS BY_BLDG_HEHONGSHEN_B exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_HEHONGSHEN_B view restored
+PASS BY_BLDG_HEHONGSHEN_B back to road
+BY_BLDG_ADMIN approach ready ms=27.1 active=1 warm=False
+PASS BY_BLDG_ADMIN road to door
+PASS BY_BLDG_ADMIN collision and detail layers
+PASS BY_BLDG_ADMIN stair clearance
+PASS BY_BLDG_ADMIN closed (-0.03, 0.05, -0.65)
+PASS BY_BLDG_ADMIN enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_ADMIN lobby checkpoint
+PASS BY_BLDG_ADMIN camera 12 angles
+PASS BY_BLDG_ADMIN E close
+PASS BY_BLDG_ADMIN closed inside
+PASS BY_BLDG_ADMIN door clear view
+PASS BY_BLDG_ADMIN 1F room routes
+PASS BY_BLDG_ADMIN hall stamp
+PASS BY_BLDG_ADMIN ascend (-14.49, 4.08, 10.45)
+PASS BY_BLDG_ADMIN landing (-12.39, 4.08, 4.29)
+PASS BY_BLDG_ADMIN 2F room routes
+PASS BY_BLDG_ADMIN upstairs stamp
+PASS BY_BLDG_ADMIN upper camera
+PASS BY_BLDG_ADMIN upper room (-4.72, 4.08, 6.99)
+PASS BY_BLDG_ADMIN upper room (8.87, 4.08, 6.99)
+PASS BY_BLDG_ADMIN descend (-14.49, 0.03, 2.36)
+PASS BY_BLDG_ADMIN bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_ADMIN room (-4.72, 0.03, 7.00)
+PASS BY_BLDG_ADMIN room (8.87, 0.03, 7.00)
+PASS BY_BLDG_ADMIN exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_ADMIN view restored
+PASS BY_BLDG_ADMIN back to road
+BY_BLDG_DORM_07 approach ready ms=18.4 active=1 warm=False
+PASS BY_BLDG_DORM_07 road to door
+PASS BY_BLDG_DORM_07 collision and detail layers
+PASS BY_BLDG_DORM_07 stair clearance
+PASS BY_BLDG_DORM_07 closed (-0.04, 0.05, -0.65)
+PASS BY_BLDG_DORM_07 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_07 lobby checkpoint
+PASS BY_BLDG_DORM_07 camera 12 angles
+PASS BY_BLDG_DORM_07 E close
+PASS BY_BLDG_DORM_07 closed inside
+PASS BY_BLDG_DORM_07 door clear view
+PASS BY_BLDG_DORM_07 1F room routes
+PASS BY_BLDG_DORM_07 hall stamp
+PASS BY_BLDG_DORM_07 ascend (-6.49, 4.08, 7.91)
+PASS BY_BLDG_DORM_07 landing (-4.39, 4.08, 2.77)
+PASS BY_BLDG_DORM_07 2F room routes
+PASS BY_BLDG_DORM_07 upstairs stamp
+PASS BY_BLDG_DORM_07 upper camera
+PASS BY_BLDG_DORM_07 upper room (-0.72, 4.08, 5.47)
+PASS BY_BLDG_DORM_07 upper room (4.87, 4.08, 5.47)
+PASS BY_BLDG_DORM_07 descend (-6.49, 0.03, 1.13)
+PASS BY_BLDG_DORM_07 bottom turn (-0.04, 0.03, 2.31)
+PASS BY_BLDG_DORM_07 room (-0.72, 0.03, 5.48)
+PASS BY_BLDG_DORM_07 room (4.87, 0.03, 5.48)
+PASS BY_BLDG_DORM_07 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_07 view restored
+PASS BY_BLDG_DORM_07 back to road
+BY_BLDG_DORM_08 approach ready ms=11.8 active=2 warm=False
+PASS BY_BLDG_DORM_08 road to door
+PASS BY_BLDG_DORM_08 collision and detail layers
+PASS BY_BLDG_DORM_08 stair clearance
+PASS BY_BLDG_DORM_08 closed (0.00, 0.05, -0.65)
+PASS BY_BLDG_DORM_08 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_08 lobby checkpoint
+PASS BY_BLDG_DORM_08 camera 12 angles
+PASS BY_BLDG_DORM_08 E close
+PASS BY_BLDG_DORM_08 closed inside
+PASS BY_BLDG_DORM_08 door clear view
+PASS BY_BLDG_DORM_08 1F room routes
+PASS BY_BLDG_DORM_08 hall stamp
+PASS BY_BLDG_DORM_08 ascend (-6.99, 4.08, 9.28)
+PASS BY_BLDG_DORM_08 landing (-4.89, 4.08, 4.14)
+PASS BY_BLDG_DORM_08 2F room routes
+PASS BY_BLDG_DORM_08 upstairs stamp
+PASS BY_BLDG_DORM_08 upper camera
+PASS BY_BLDG_DORM_08 upper room (-0.97, 4.08, 6.84)
+PASS BY_BLDG_DORM_08 upper room (5.12, 4.08, 6.84)
+PASS BY_BLDG_DORM_08 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_08 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_08 room (-0.97, 0.03, 6.85)
+PASS BY_BLDG_DORM_08 room (5.12, 0.03, 6.85)
+PASS BY_BLDG_DORM_08 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_08 view restored
+PASS BY_BLDG_DORM_08 back to road
+BY_BLDG_DORM_09 approach ready ms=10.3 active=2 warm=False
+PASS BY_BLDG_DORM_09 road to door
+PASS BY_BLDG_DORM_09 collision and detail layers
+PASS BY_BLDG_DORM_09 stair clearance
+PASS BY_BLDG_DORM_09 closed (0.01, 0.05, -0.65)
+PASS BY_BLDG_DORM_09 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_09 lobby checkpoint
+PASS BY_BLDG_DORM_09 camera 12 angles
+PASS BY_BLDG_DORM_09 E close
+PASS BY_BLDG_DORM_09 closed inside
+PASS BY_BLDG_DORM_09 door clear view
+PASS BY_BLDG_DORM_09 1F room routes
+PASS BY_BLDG_DORM_09 hall stamp
+PASS BY_BLDG_DORM_09 ascend (-6.99, 4.08, 9.28)
+PASS BY_BLDG_DORM_09 landing (-4.89, 4.08, 4.14)
+PASS BY_BLDG_DORM_09 2F room routes
+PASS BY_BLDG_DORM_09 upstairs stamp
+PASS BY_BLDG_DORM_09 upper camera
+PASS BY_BLDG_DORM_09 upper room (-0.97, 4.08, 6.84)
+PASS BY_BLDG_DORM_09 upper room (5.12, 4.08, 6.84)
+PASS BY_BLDG_DORM_09 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_09 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_09 room (-0.97, 0.03, 6.85)
+PASS BY_BLDG_DORM_09 room (5.12, 0.03, 6.85)
+PASS BY_BLDG_DORM_09 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_09 view restored
+PASS BY_BLDG_DORM_09 back to road
+BY_BLDG_DORM_10 approach ready ms=25.6 active=1 warm=False
+PASS BY_BLDG_DORM_10 road to door
+PASS BY_BLDG_DORM_10 collision and detail layers
+PASS BY_BLDG_DORM_10 stair clearance
+PASS BY_BLDG_DORM_10 closed (0.04, 0.05, -0.65)
+PASS BY_BLDG_DORM_10 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_10 lobby checkpoint
+PASS BY_BLDG_DORM_10 camera 12 angles
+PASS BY_BLDG_DORM_10 E close
+PASS BY_BLDG_DORM_10 closed inside
+PASS BY_BLDG_DORM_10 door clear view
+PASS BY_BLDG_DORM_10 1F room routes
+PASS BY_BLDG_DORM_10 hall stamp
+PASS BY_BLDG_DORM_10 ascend (-7.99, 4.08, 10.45)
+PASS BY_BLDG_DORM_10 landing (-5.89, 4.08, 4.29)
+PASS BY_BLDG_DORM_10 2F room routes
+PASS BY_BLDG_DORM_10 upstairs stamp
+PASS BY_BLDG_DORM_10 upper camera
+PASS BY_BLDG_DORM_10 upper room (-1.47, 4.08, 6.99)
+PASS BY_BLDG_DORM_10 upper room (5.62, 4.08, 6.99)
+PASS BY_BLDG_DORM_10 descend (-7.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_10 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_10 room (-1.47, 0.03, 7.00)
+PASS BY_BLDG_DORM_10 room (5.62, 0.03, 7.00)
+PASS BY_BLDG_DORM_10 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_10 view restored
+PASS BY_BLDG_DORM_10 back to road
+BY_BLDG_DORM_11 approach ready ms=5.5 active=2 warm=True
+PASS BY_BLDG_DORM_11 road to door
+PASS BY_BLDG_DORM_11 collision and detail layers
+PASS BY_BLDG_DORM_11 stair clearance
+PASS BY_BLDG_DORM_11 closed (0.02, 0.05, -0.65)
+PASS BY_BLDG_DORM_11 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_11 lobby checkpoint
+PASS BY_BLDG_DORM_11 camera 12 angles
+PASS BY_BLDG_DORM_11 E close
+PASS BY_BLDG_DORM_11 closed inside
+PASS BY_BLDG_DORM_11 door clear view
+PASS BY_BLDG_DORM_11 1F room routes
+PASS BY_BLDG_DORM_11 hall stamp
+PASS BY_BLDG_DORM_11 ascend (-6.99, 4.08, 10.45)
+PASS BY_BLDG_DORM_11 landing (-4.89, 4.08, 4.29)
+PASS BY_BLDG_DORM_11 2F room routes
+PASS BY_BLDG_DORM_11 upstairs stamp
+PASS BY_BLDG_DORM_11 upper camera
+PASS BY_BLDG_DORM_11 upper room (-0.97, 4.08, 6.99)
+PASS BY_BLDG_DORM_11 upper room (5.12, 4.08, 6.99)
+PASS BY_BLDG_DORM_11 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_11 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_11 room (-0.97, 0.03, 7.00)
+PASS BY_BLDG_DORM_11 room (5.12, 0.03, 7.00)
+PASS BY_BLDG_DORM_11 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_11 view restored
+PASS BY_BLDG_DORM_11 back to road
+BY_BLDG_DORM_12 approach ready ms=12.1 active=3 warm=False
+PASS BY_BLDG_DORM_12 road to door
+PASS BY_BLDG_DORM_12 collision and detail layers
+PASS BY_BLDG_DORM_12 stair clearance
+PASS BY_BLDG_DORM_12 closed (0.00, 0.06, -0.65)
+PASS BY_BLDG_DORM_12 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_12 lobby checkpoint
+PASS BY_BLDG_DORM_12 camera 12 angles
+PASS BY_BLDG_DORM_12 E close
+PASS BY_BLDG_DORM_12 closed inside
+PASS BY_BLDG_DORM_12 door clear view
+PASS BY_BLDG_DORM_12 1F room routes
+PASS BY_BLDG_DORM_12 hall stamp
+PASS BY_BLDG_DORM_12 ascend (-6.49, 4.08, 10.45)
+PASS BY_BLDG_DORM_12 landing (-4.39, 4.08, 4.29)
+PASS BY_BLDG_DORM_12 2F room routes
+PASS BY_BLDG_DORM_12 upstairs stamp
+PASS BY_BLDG_DORM_12 upper camera
+PASS BY_BLDG_DORM_12 upper room (-0.72, 4.08, 6.99)
+PASS BY_BLDG_DORM_12 upper room (4.87, 4.08, 6.99)
+PASS BY_BLDG_DORM_12 descend (-6.49, 0.03, 2.36)
+PASS BY_BLDG_DORM_12 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_12 room (-0.72, 0.03, 7.00)
+PASS BY_BLDG_DORM_12 room (4.87, 0.03, 7.00)
+PASS BY_BLDG_DORM_12 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_12 view restored
+PASS BY_BLDG_DORM_12 back to road
+BY_BLDG_DORM_14 approach ready ms=12.0 active=1 warm=False
+PASS BY_BLDG_DORM_14 road to door
+PASS BY_BLDG_DORM_14 collision and detail layers
+PASS BY_BLDG_DORM_14 stair clearance
+PASS BY_BLDG_DORM_14 closed (0.03, 0.06, -0.65)
+PASS BY_BLDG_DORM_14 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_14 lobby checkpoint
+PASS BY_BLDG_DORM_14 camera 12 angles
+PASS BY_BLDG_DORM_14 E close
+PASS BY_BLDG_DORM_14 closed inside
+PASS BY_BLDG_DORM_14 door clear view
+PASS BY_BLDG_DORM_14 1F room routes
+PASS BY_BLDG_DORM_14 hall stamp
+PASS BY_BLDG_DORM_14 ascend (-6.99, 4.08, 10.45)
+PASS BY_BLDG_DORM_14 landing (-4.89, 4.08, 4.29)
+PASS BY_BLDG_DORM_14 2F room routes
+PASS BY_BLDG_DORM_14 upstairs stamp
+PASS BY_BLDG_DORM_14 upper camera
+PASS BY_BLDG_DORM_14 upper room (-0.97, 4.08, 6.99)
+PASS BY_BLDG_DORM_14 upper room (5.12, 4.08, 6.99)
+PASS BY_BLDG_DORM_14 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_14 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_14 room (-0.97, 0.03, 7.00)
+PASS BY_BLDG_DORM_14 room (5.12, 0.03, 7.00)
+PASS BY_BLDG_DORM_14 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_14 view restored
+PASS BY_BLDG_DORM_14 back to road
+BY_BLDG_DORM_15 approach ready ms=5.0 active=2 warm=True
+PASS BY_BLDG_DORM_15 road to door
+PASS BY_BLDG_DORM_15 collision and detail layers
+PASS BY_BLDG_DORM_15 stair clearance
+PASS BY_BLDG_DORM_15 closed (0.04, 0.05, -0.65)
+PASS BY_BLDG_DORM_15 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_15 lobby checkpoint
+PASS BY_BLDG_DORM_15 camera 12 angles
+PASS BY_BLDG_DORM_15 E close
+PASS BY_BLDG_DORM_15 closed inside
+PASS BY_BLDG_DORM_15 door clear view
+PASS BY_BLDG_DORM_15 1F room routes
+PASS BY_BLDG_DORM_15 hall stamp
+PASS BY_BLDG_DORM_15 ascend (-6.99, 4.08, 10.45)
+PASS BY_BLDG_DORM_15 landing (-4.89, 4.08, 4.29)
+PASS BY_BLDG_DORM_15 2F room routes
+PASS BY_BLDG_DORM_15 upstairs stamp
+PASS BY_BLDG_DORM_15 upper camera
+PASS BY_BLDG_DORM_15 upper room (-0.97, 4.08, 6.99)
+PASS BY_BLDG_DORM_15 upper room (5.12, 4.08, 6.99)
+PASS BY_BLDG_DORM_15 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_15 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_15 room (-0.97, 0.03, 7.00)
+PASS BY_BLDG_DORM_15 room (5.12, 0.03, 7.00)
+PASS BY_BLDG_DORM_15 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_15 view restored
+PASS BY_BLDG_DORM_15 back to road
+BY_BLDG_DORM_16 approach ready ms=12.1 active=1 warm=False
+PASS BY_BLDG_DORM_16 road to door
+PASS BY_BLDG_DORM_16 collision and detail layers
+PASS BY_BLDG_DORM_16 stair clearance
+PASS BY_BLDG_DORM_16 closed (0.04, 0.06, -0.65)
+PASS BY_BLDG_DORM_16 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_16 lobby checkpoint
+PASS BY_BLDG_DORM_16 camera 12 angles
+PASS BY_BLDG_DORM_16 E close
+PASS BY_BLDG_DORM_16 closed inside
+PASS BY_BLDG_DORM_16 door clear view
+PASS BY_BLDG_DORM_16 1F room routes
+PASS BY_BLDG_DORM_16 hall stamp
+PASS BY_BLDG_DORM_16 ascend (-9.49, 4.08, 9.33)
+PASS BY_BLDG_DORM_16 landing (-7.39, 4.08, 4.19)
+PASS BY_BLDG_DORM_16 2F room routes
+PASS BY_BLDG_DORM_16 upstairs stamp
+PASS BY_BLDG_DORM_16 upper camera
+PASS BY_BLDG_DORM_16 upper room (-2.22, 4.08, 6.89)
+PASS BY_BLDG_DORM_16 upper room (6.37, 4.08, 6.89)
+PASS BY_BLDG_DORM_16 descend (-9.49, 0.03, 2.36)
+PASS BY_BLDG_DORM_16 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_16 room (-2.22, 0.03, 6.90)
+PASS BY_BLDG_DORM_16 room (6.37, 0.03, 6.90)
+PASS BY_BLDG_DORM_16 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_16 view restored
+PASS BY_BLDG_DORM_16 back to road
+BY_BLDG_DORM_17 approach ready ms=17.1 active=2 warm=False
+PASS BY_BLDG_DORM_17 road to door
+PASS BY_BLDG_DORM_17 collision and detail layers
+PASS BY_BLDG_DORM_17 stair clearance
+PASS BY_BLDG_DORM_17 closed (-0.03, 0.06, -0.65)
+PASS BY_BLDG_DORM_17 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_17 lobby checkpoint
+PASS BY_BLDG_DORM_17 camera 12 angles
+PASS BY_BLDG_DORM_17 E close
+PASS BY_BLDG_DORM_17 closed inside
+PASS BY_BLDG_DORM_17 door clear view
+PASS BY_BLDG_DORM_17 1F room routes
+PASS BY_BLDG_DORM_17 hall stamp
+PASS BY_BLDG_DORM_17 ascend (-9.49, 4.08, 9.33)
+PASS BY_BLDG_DORM_17 landing (-7.39, 4.08, 4.19)
+PASS BY_BLDG_DORM_17 2F room routes
+PASS BY_BLDG_DORM_17 upstairs stamp
+PASS BY_BLDG_DORM_17 upper camera
+PASS BY_BLDG_DORM_17 upper room (-2.22, 4.08, 6.89)
+PASS BY_BLDG_DORM_17 upper room (6.37, 4.08, 6.89)
+PASS BY_BLDG_DORM_17 descend (-9.49, 0.03, 2.36)
+PASS BY_BLDG_DORM_17 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_17 room (-2.22, 0.03, 6.90)
+PASS BY_BLDG_DORM_17 room (6.37, 0.03, 6.90)
+PASS BY_BLDG_DORM_17 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_17 view restored
+PASS BY_BLDG_DORM_17 back to road
+BY_BLDG_DORM_18 approach ready ms=11.4 active=2 warm=False
+PASS BY_BLDG_DORM_18 road to door
+PASS BY_BLDG_DORM_18 collision and detail layers
+PASS BY_BLDG_DORM_18 stair clearance
+PASS BY_BLDG_DORM_18 closed (-0.02, 0.05, -0.65)
+PASS BY_BLDG_DORM_18 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_18 lobby checkpoint
+PASS BY_BLDG_DORM_18 camera 12 angles
+PASS BY_BLDG_DORM_18 E close
+PASS BY_BLDG_DORM_18 closed inside
+PASS BY_BLDG_DORM_18 door clear view
+PASS BY_BLDG_DORM_18 1F room routes
+PASS BY_BLDG_DORM_18 hall stamp
+PASS BY_BLDG_DORM_18 ascend (-9.49, 4.08, 9.33)
+PASS BY_BLDG_DORM_18 landing (-7.39, 4.08, 4.19)
+PASS BY_BLDG_DORM_18 2F room routes
+PASS BY_BLDG_DORM_18 upstairs stamp
+PASS BY_BLDG_DORM_18 upper camera
+PASS BY_BLDG_DORM_18 upper room (-2.22, 4.08, 6.89)
+PASS BY_BLDG_DORM_18 upper room (6.37, 4.08, 6.89)
+PASS BY_BLDG_DORM_18 descend (-9.49, 0.03, 2.36)
+PASS BY_BLDG_DORM_18 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_18 room (-2.22, 0.03, 6.90)
+PASS BY_BLDG_DORM_18 room (6.37, 0.03, 6.90)
+PASS BY_BLDG_DORM_18 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_18 view restored
+PASS BY_BLDG_DORM_18 back to road
+BY_BLDG_DORM_19 approach ready ms=12.4 active=1 warm=False
+PASS BY_BLDG_DORM_19 road to door
+PASS BY_BLDG_DORM_19 collision and detail layers
+PASS BY_BLDG_DORM_19 stair clearance
+PASS BY_BLDG_DORM_19 closed (-0.03, 0.05, -0.65)
+PASS BY_BLDG_DORM_19 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_19 lobby checkpoint
+PASS BY_BLDG_DORM_19 camera 12 angles
+PASS BY_BLDG_DORM_19 E close
+PASS BY_BLDG_DORM_19 closed inside
+PASS BY_BLDG_DORM_19 door clear view
+PASS BY_BLDG_DORM_19 1F room routes
+PASS BY_BLDG_DORM_19 hall stamp
+PASS BY_BLDG_DORM_19 ascend (-6.99, 4.08, 10.45)
+PASS BY_BLDG_DORM_19 landing (-4.89, 4.08, 4.29)
+PASS BY_BLDG_DORM_19 2F room routes
+PASS BY_BLDG_DORM_19 upstairs stamp
+PASS BY_BLDG_DORM_19 upper camera
+PASS BY_BLDG_DORM_19 upper room (-0.97, 4.08, 6.99)
+PASS BY_BLDG_DORM_19 upper room (5.12, 4.08, 6.99)
+PASS BY_BLDG_DORM_19 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_19 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_19 room (-0.97, 0.03, 7.00)
+PASS BY_BLDG_DORM_19 room (5.12, 0.03, 7.00)
+PASS BY_BLDG_DORM_19 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_19 view restored
+PASS BY_BLDG_DORM_19 back to road
+BY_BLDG_DORM_20 approach ready ms=10.0 active=3 warm=False
+PASS BY_BLDG_DORM_20 road to door
+PASS BY_BLDG_DORM_20 collision and detail layers
+PASS BY_BLDG_DORM_20 stair clearance
+PASS BY_BLDG_DORM_20 closed (-0.04, 0.05, -0.65)
+PASS BY_BLDG_DORM_20 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_20 lobby checkpoint
+PASS BY_BLDG_DORM_20 camera 12 angles
+PASS BY_BLDG_DORM_20 E close
+PASS BY_BLDG_DORM_20 closed inside
+PASS BY_BLDG_DORM_20 door clear view
+PASS BY_BLDG_DORM_20 1F room routes
+PASS BY_BLDG_DORM_20 hall stamp
+PASS BY_BLDG_DORM_20 ascend (-6.99, 4.08, 10.45)
+PASS BY_BLDG_DORM_20 landing (-4.89, 4.08, 4.29)
+PASS BY_BLDG_DORM_20 2F room routes
+PASS BY_BLDG_DORM_20 upstairs stamp
+PASS BY_BLDG_DORM_20 upper camera
+PASS BY_BLDG_DORM_20 upper room (-0.97, 4.08, 6.99)
+PASS BY_BLDG_DORM_20 upper room (5.12, 4.08, 6.99)
+PASS BY_BLDG_DORM_20 descend (-6.99, 0.03, 2.36)
+PASS BY_BLDG_DORM_20 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_20 room (-0.97, 0.03, 7.00)
+PASS BY_BLDG_DORM_20 room (5.12, 0.03, 7.00)
+PASS BY_BLDG_DORM_20 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_20 view restored
+PASS BY_BLDG_DORM_20 back to road
+BY_BLDG_DORM_21 approach ready ms=14.2 active=1 warm=False
+PASS BY_BLDG_DORM_21 road to door
+PASS BY_BLDG_DORM_21 collision and detail layers
+PASS BY_BLDG_DORM_21 stair clearance
+PASS BY_BLDG_DORM_21 closed (0.04, 0.05, -0.65)
+PASS BY_BLDG_DORM_21 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_21 lobby checkpoint
+PASS BY_BLDG_DORM_21 camera 12 angles
+PASS BY_BLDG_DORM_21 E close
+PASS BY_BLDG_DORM_21 closed inside
+PASS BY_BLDG_DORM_21 door clear view
+PASS BY_BLDG_DORM_21 1F room routes
+PASS BY_BLDG_DORM_21 hall stamp
+PASS BY_BLDG_DORM_21 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_DORM_21 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_DORM_21 2F room routes
+PASS BY_BLDG_DORM_21 upstairs stamp
+PASS BY_BLDG_DORM_21 upper camera
+PASS BY_BLDG_DORM_21 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_DORM_21 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_DORM_21 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_DORM_21 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_21 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_DORM_21 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_DORM_21 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_21 view restored
+PASS BY_BLDG_DORM_21 back to road
+BY_BLDG_DORM_22 approach ready ms=14.6 active=1 warm=False
+PASS BY_BLDG_DORM_22 road to door
+PASS BY_BLDG_DORM_22 collision and detail layers
+PASS BY_BLDG_DORM_22 stair clearance
+PASS BY_BLDG_DORM_22 closed (0.01, 0.05, -0.65)
+PASS BY_BLDG_DORM_22 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_DORM_22 lobby checkpoint
+PASS BY_BLDG_DORM_22 camera 12 angles
+PASS BY_BLDG_DORM_22 E close
+PASS BY_BLDG_DORM_22 closed inside
+PASS BY_BLDG_DORM_22 door clear view
+PASS BY_BLDG_DORM_22 1F room routes
+PASS BY_BLDG_DORM_22 hall stamp
+PASS BY_BLDG_DORM_22 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_DORM_22 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_DORM_22 2F room routes
+PASS BY_BLDG_DORM_22 upstairs stamp
+PASS BY_BLDG_DORM_22 upper camera
+PASS BY_BLDG_DORM_22 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_DORM_22 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_DORM_22 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_DORM_22 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_DORM_22 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_DORM_22 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_DORM_22 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_DORM_22 view restored
+PASS BY_BLDG_DORM_22 back to road
+BY_BLDG_TBD_26 approach ready ms=28.3 active=1 warm=False
+PASS BY_BLDG_TBD_26 road to door
+PASS BY_BLDG_TBD_26 collision and detail layers
+PASS BY_BLDG_TBD_26 stair clearance
+PASS BY_BLDG_TBD_26 closed (0.01, 0.06, -0.65)
+PASS BY_BLDG_TBD_26 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_26 lobby checkpoint
+PASS BY_BLDG_TBD_26 camera 12 angles
+PASS BY_BLDG_TBD_26 E close
+PASS BY_BLDG_TBD_26 closed inside
+PASS BY_BLDG_TBD_26 door clear view
+PASS BY_BLDG_TBD_26 1F room routes
+PASS BY_BLDG_TBD_26 hall stamp
+PASS BY_BLDG_TBD_26 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_TBD_26 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_TBD_26 2F room routes
+PASS BY_BLDG_TBD_26 upstairs stamp
+PASS BY_BLDG_TBD_26 upper camera
+PASS BY_BLDG_TBD_26 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_TBD_26 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_TBD_26 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_26 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_26 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_TBD_26 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_TBD_26 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_26 view restored
+PASS BY_BLDG_TBD_26 back to road
+BY_BLDG_TBD_28 approach ready ms=21.4 active=1 warm=False
+PASS BY_BLDG_TBD_28 road to door
+PASS BY_BLDG_TBD_28 collision and detail layers
+PASS BY_BLDG_TBD_28 stair clearance
+PASS BY_BLDG_TBD_28 closed (0.04, 0.05, -0.65)
+PASS BY_BLDG_TBD_28 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_28 lobby checkpoint
+PASS BY_BLDG_TBD_28 camera 12 angles
+PASS BY_BLDG_TBD_28 E close
+PASS BY_BLDG_TBD_28 closed inside
+PASS BY_BLDG_TBD_28 door clear view
+PASS BY_BLDG_TBD_28 1F room routes
+PASS BY_BLDG_TBD_28 hall stamp
+PASS BY_BLDG_TBD_28 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_TBD_28 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_TBD_28 2F room routes
+PASS BY_BLDG_TBD_28 upstairs stamp
+PASS BY_BLDG_TBD_28 upper camera
+PASS BY_BLDG_TBD_28 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_TBD_28 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_TBD_28 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_28 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_28 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_TBD_28 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_TBD_28 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_28 view restored
+PASS BY_BLDG_TBD_28 back to road
+BY_BLDG_TBD_30 approach ready ms=20.2 active=1 warm=False
+PASS BY_BLDG_TBD_30 road to door
+PASS BY_BLDG_TBD_30 collision and detail layers
+PASS BY_BLDG_TBD_30 stair clearance
+PASS BY_BLDG_TBD_30 closed (0.02, 0.05, -0.65)
+PASS BY_BLDG_TBD_30 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_30 lobby checkpoint
+PASS BY_BLDG_TBD_30 camera 12 angles
+PASS BY_BLDG_TBD_30 E close
+PASS BY_BLDG_TBD_30 closed inside
+PASS BY_BLDG_TBD_30 door clear view
+PASS BY_BLDG_TBD_30 1F room routes
+PASS BY_BLDG_TBD_30 hall stamp
+PASS BY_BLDG_TBD_30 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_TBD_30 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_TBD_30 2F room routes
+PASS BY_BLDG_TBD_30 upstairs stamp
+PASS BY_BLDG_TBD_30 upper camera
+PASS BY_BLDG_TBD_30 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_TBD_30 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_TBD_30 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_30 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_30 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_TBD_30 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_TBD_30 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_30 view restored
+PASS BY_BLDG_TBD_30 back to road
+BY_BLDG_TBD_33 approach ready ms=18.8 active=2 warm=False
+PASS BY_BLDG_TBD_33 road to door
+PASS BY_BLDG_TBD_33 collision and detail layers
+PASS BY_BLDG_TBD_33 stair clearance
+PASS BY_BLDG_TBD_33 closed (-0.03, 0.06, -0.65)
+PASS BY_BLDG_TBD_33 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_33 lobby checkpoint
+PASS BY_BLDG_TBD_33 camera 12 angles
+PASS BY_BLDG_TBD_33 E close
+PASS BY_BLDG_TBD_33 closed inside
+PASS BY_BLDG_TBD_33 door clear view
+PASS BY_BLDG_TBD_33 1F room routes
+PASS BY_BLDG_TBD_33 hall stamp
+PASS BY_BLDG_TBD_33 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_TBD_33 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_TBD_33 2F room routes
+PASS BY_BLDG_TBD_33 upstairs stamp
+PASS BY_BLDG_TBD_33 upper camera
+PASS BY_BLDG_TBD_33 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_TBD_33 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_TBD_33 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_33 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_33 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_TBD_33 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_TBD_33 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_33 view restored
+PASS BY_BLDG_TBD_33 back to road
+BY_BLDG_TBD_35 approach ready ms=23.3 active=2 warm=False
+PASS BY_BLDG_TBD_35 road to door
+PASS BY_BLDG_TBD_35 collision and detail layers
+PASS BY_BLDG_TBD_35 stair clearance
+PASS BY_BLDG_TBD_35 closed (-0.02, 0.05, -0.65)
+PASS BY_BLDG_TBD_35 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_35 lobby checkpoint
+PASS BY_BLDG_TBD_35 camera 12 angles
+PASS BY_BLDG_TBD_35 E close
+PASS BY_BLDG_TBD_35 closed inside
+PASS BY_BLDG_TBD_35 door clear view
+PASS BY_BLDG_TBD_35 1F room routes
+PASS BY_BLDG_TBD_35 hall stamp
+PASS BY_BLDG_TBD_35 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_TBD_35 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_TBD_35 2F room routes
+PASS BY_BLDG_TBD_35 upstairs stamp
+PASS BY_BLDG_TBD_35 upper camera
+PASS BY_BLDG_TBD_35 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_TBD_35 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_TBD_35 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_35 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_35 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_TBD_35 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_TBD_35 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_35 view restored
+PASS BY_BLDG_TBD_35 back to road
+BY_BLDG_TBD_36 approach ready ms=18.5 active=2 warm=False
+PASS BY_BLDG_TBD_36 road to door
+PASS BY_BLDG_TBD_36 collision and detail layers
+PASS BY_BLDG_TBD_36 stair clearance
+PASS BY_BLDG_TBD_36 closed (-0.04, 0.05, -0.65)
+PASS BY_BLDG_TBD_36 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_36 lobby checkpoint
+PASS BY_BLDG_TBD_36 camera 12 angles
+PASS BY_BLDG_TBD_36 E close
+PASS BY_BLDG_TBD_36 closed inside
+PASS BY_BLDG_TBD_36 door clear view
+PASS BY_BLDG_TBD_36 1F room routes
+PASS BY_BLDG_TBD_36 hall stamp
+PASS BY_BLDG_TBD_36 ascend (-11.49, 4.08, 10.45)
+PASS BY_BLDG_TBD_36 landing (-9.39, 4.08, 4.29)
+PASS BY_BLDG_TBD_36 2F room routes
+PASS BY_BLDG_TBD_36 upstairs stamp
+PASS BY_BLDG_TBD_36 upper camera
+PASS BY_BLDG_TBD_36 upper room (-3.22, 4.08, 6.99)
+PASS BY_BLDG_TBD_36 upper room (7.37, 4.08, 6.99)
+PASS BY_BLDG_TBD_36 descend (-11.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_36 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_36 room (-3.22, 0.03, 7.00)
+PASS BY_BLDG_TBD_36 room (7.37, 0.03, 7.00)
+PASS BY_BLDG_TBD_36 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_36 view restored
+PASS BY_BLDG_TBD_36 back to road
+BY_BLDG_TBD_01 approach ready ms=30.3 active=1 warm=False
+PASS BY_BLDG_TBD_01 road to door
+PASS BY_BLDG_TBD_01 collision and detail layers
+PASS BY_BLDG_TBD_01 stair clearance
+PASS BY_BLDG_TBD_01 closed (-0.03, 0.06, -0.65)
+PASS BY_BLDG_TBD_01 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_01 lobby checkpoint
+PASS BY_BLDG_TBD_01 camera 12 angles
+PASS BY_BLDG_TBD_01 E close
+PASS BY_BLDG_TBD_01 closed inside
+PASS BY_BLDG_TBD_01 door clear view
+PASS BY_BLDG_TBD_01 1F room routes
+PASS BY_BLDG_TBD_01 hall stamp
+PASS BY_BLDG_TBD_01 ascend (-9.49, 4.08, 8.57)
+PASS BY_BLDG_TBD_01 landing (-7.39, 4.08, 3.43)
+PASS BY_BLDG_TBD_01 2F room routes
+PASS BY_BLDG_TBD_01 upstairs stamp
+PASS BY_BLDG_TBD_01 upper camera
+PASS BY_BLDG_TBD_01 upper room (-2.22, 4.08, 6.13)
+PASS BY_BLDG_TBD_01 upper room (6.37, 4.08, 6.13)
+PASS BY_BLDG_TBD_01 descend (-9.49, 0.03, 1.79)
+PASS BY_BLDG_TBD_01 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_01 room (-2.22, 0.03, 6.14)
+PASS BY_BLDG_TBD_01 room (6.37, 0.03, 6.14)
+PASS BY_BLDG_TBD_01 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_01 view restored
+PASS BY_BLDG_TBD_01 back to road
+BY_BLDG_TBD_02 approach ready ms=20.0 active=1 warm=False
+PASS BY_BLDG_TBD_02 road to door
+PASS BY_BLDG_TBD_02 collision and detail layers
+PASS BY_BLDG_TBD_02 stair clearance
+PASS BY_BLDG_TBD_02 closed (0.02, 0.05, -0.65)
+PASS BY_BLDG_TBD_02 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_02 lobby checkpoint
+PASS BY_BLDG_TBD_02 camera 12 angles
+PASS BY_BLDG_TBD_02 E close
+PASS BY_BLDG_TBD_02 closed inside
+PASS BY_BLDG_TBD_02 door clear view
+PASS BY_BLDG_TBD_02 1F room routes
+PASS BY_BLDG_TBD_02 hall stamp
+PASS BY_BLDG_TBD_02 ascend (-6.49, 4.08, 10.45)
+PASS BY_BLDG_TBD_02 landing (-4.39, 4.08, 4.29)
+PASS BY_BLDG_TBD_02 2F room routes
+PASS BY_BLDG_TBD_02 upstairs stamp
+PASS BY_BLDG_TBD_02 upper camera
+PASS BY_BLDG_TBD_02 upper room (-0.72, 4.08, 6.99)
+PASS BY_BLDG_TBD_02 upper room (4.87, 4.08, 6.99)
+PASS BY_BLDG_TBD_02 descend (-6.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_02 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_02 room (-0.72, 0.03, 7.00)
+PASS BY_BLDG_TBD_02 room (4.87, 0.03, 7.00)
+PASS BY_BLDG_TBD_02 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_02 view restored
+PASS BY_BLDG_TBD_02 back to road
+BY_BLDG_TBD_11 approach ready ms=17.2 active=1 warm=False
+PASS BY_BLDG_TBD_11 road to door
+PASS BY_BLDG_TBD_11 collision and detail layers
+PASS BY_BLDG_TBD_11 stair clearance
+PASS BY_BLDG_TBD_11 closed (0.01, 0.05, -0.65)
+PASS BY_BLDG_TBD_11 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_11 lobby checkpoint
+PASS BY_BLDG_TBD_11 camera 12 angles
+PASS BY_BLDG_TBD_11 E close
+PASS BY_BLDG_TBD_11 closed inside
+PASS BY_BLDG_TBD_11 door clear view
+PASS BY_BLDG_TBD_11 1F room routes
+PASS BY_BLDG_TBD_11 hall stamp
+PASS BY_BLDG_TBD_11 ascend (-7.99, 4.08, 7.98)
+PASS BY_BLDG_TBD_11 landing (-5.89, 4.08, 2.84)
+PASS BY_BLDG_TBD_11 2F room routes
+PASS BY_BLDG_TBD_11 upstairs stamp
+PASS BY_BLDG_TBD_11 upper camera
+PASS BY_BLDG_TBD_11 upper room (-1.47, 4.08, 5.54)
+PASS BY_BLDG_TBD_11 upper room (5.62, 4.08, 5.54)
+PASS BY_BLDG_TBD_11 descend (-7.99, 0.03, 1.20)
+PASS BY_BLDG_TBD_11 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_11 room (-1.47, 0.03, 5.55)
+PASS BY_BLDG_TBD_11 room (5.62, 0.03, 5.55)
+PASS BY_BLDG_TBD_11 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_11 view restored
+PASS BY_BLDG_TBD_11 back to road
+BY_BLDG_TBD_12 approach ready ms=14.5 active=2 warm=False
+PASS BY_BLDG_TBD_12 road to door
+PASS BY_BLDG_TBD_12 collision and detail layers
+PASS BY_BLDG_TBD_12 stair clearance
+PASS BY_BLDG_TBD_12 closed (0.04, 0.06, -0.65)
+PASS BY_BLDG_TBD_12 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_12 lobby checkpoint
+PASS BY_BLDG_TBD_12 camera 12 angles
+PASS BY_BLDG_TBD_12 E close
+PASS BY_BLDG_TBD_12 closed inside
+PASS BY_BLDG_TBD_12 door clear view
+PASS BY_BLDG_TBD_12 1F room routes
+PASS BY_BLDG_TBD_12 hall stamp
+PASS BY_BLDG_TBD_12 ascend (-9.49, 4.08, 8.57)
+PASS BY_BLDG_TBD_12 landing (-7.39, 4.08, 3.43)
+PASS BY_BLDG_TBD_12 2F room routes
+PASS BY_BLDG_TBD_12 upstairs stamp
+PASS BY_BLDG_TBD_12 upper camera
+PASS BY_BLDG_TBD_12 upper room (-2.22, 4.08, 6.13)
+PASS BY_BLDG_TBD_12 upper room (6.37, 4.08, 6.13)
+PASS BY_BLDG_TBD_12 descend (-9.49, 0.03, 1.79)
+PASS BY_BLDG_TBD_12 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_12 room (-2.22, 0.03, 6.14)
+PASS BY_BLDG_TBD_12 room (6.37, 0.03, 6.14)
+PASS BY_BLDG_TBD_12 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_12 view restored
+PASS BY_BLDG_TBD_12 back to road
+BY_BLDG_TBD_16 approach ready ms=18.6 active=1 warm=False
+PASS BY_BLDG_TBD_16 road to door
+PASS BY_BLDG_TBD_16 collision and detail layers
+PASS BY_BLDG_TBD_16 stair clearance
+PASS BY_BLDG_TBD_16 closed (0.04, 0.05, -0.65)
+PASS BY_BLDG_TBD_16 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_16 lobby checkpoint
+PASS BY_BLDG_TBD_16 camera 12 angles
+PASS BY_BLDG_TBD_16 E close
+PASS BY_BLDG_TBD_16 closed inside
+PASS BY_BLDG_TBD_16 door clear view
+PASS BY_BLDG_TBD_16 1F room routes
+PASS BY_BLDG_TBD_16 hall stamp
+PASS BY_BLDG_TBD_16 ascend (-9.49, 4.08, 9.33)
+PASS BY_BLDG_TBD_16 landing (-7.39, 4.08, 4.19)
+PASS BY_BLDG_TBD_16 2F room routes
+PASS BY_BLDG_TBD_16 upstairs stamp
+PASS BY_BLDG_TBD_16 upper camera
+PASS BY_BLDG_TBD_16 upper room (-2.22, 4.08, 6.89)
+PASS BY_BLDG_TBD_16 upper room (6.37, 4.08, 6.89)
+PASS BY_BLDG_TBD_16 descend (-9.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_16 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_16 room (-2.22, 0.03, 6.90)
+PASS BY_BLDG_TBD_16 room (6.37, 0.03, 6.90)
+PASS BY_BLDG_TBD_16 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_16 view restored
+PASS BY_BLDG_TBD_16 back to road
+BY_BLDG_TBD_18 approach ready ms=28.1 active=1 warm=False
+PASS BY_BLDG_TBD_18 road to door
+PASS BY_BLDG_TBD_18 collision and detail layers
+PASS BY_BLDG_TBD_18 stair clearance
+PASS BY_BLDG_TBD_18 closed (-0.03, 0.06, -0.65)
+PASS BY_BLDG_TBD_18 enter (0.00, 0.03, 2.30)
+PASS BY_BLDG_TBD_18 lobby checkpoint
+PASS BY_BLDG_TBD_18 camera 12 angles
+PASS BY_BLDG_TBD_18 E close
+PASS BY_BLDG_TBD_18 closed inside
+PASS BY_BLDG_TBD_18 door clear view
+PASS BY_BLDG_TBD_18 1F room routes
+PASS BY_BLDG_TBD_18 hall stamp
+PASS BY_BLDG_TBD_18 ascend (-9.49, 4.08, 9.33)
+PASS BY_BLDG_TBD_18 landing (-7.39, 4.08, 4.19)
+PASS BY_BLDG_TBD_18 2F room routes
+PASS BY_BLDG_TBD_18 upstairs stamp
+PASS BY_BLDG_TBD_18 upper camera
+PASS BY_BLDG_TBD_18 upper room (-2.22, 4.08, 6.89)
+PASS BY_BLDG_TBD_18 upper room (6.37, 4.08, 6.89)
+PASS BY_BLDG_TBD_18 descend (-9.49, 0.03, 2.36)
+PASS BY_BLDG_TBD_18 bottom turn (-0.04, 0.03, 2.32)
+PASS BY_BLDG_TBD_18 room (-2.22, 0.03, 6.90)
+PASS BY_BLDG_TBD_18 room (6.37, 0.03, 6.90)
+PASS BY_BLDG_TBD_18 exit (0.00, -0.08, -4.83)
+PASS BY_BLDG_TBD_18 view restored
+PASS BY_BLDG_TBD_18 back to road
+ZhongkaiBaiyunCampus_entry n=220 avgFPS=249.5 p95ms=5.07 maxms=27.56 loaded=1
+PASS ZhongkaiBaiyunCampus continuous entry (0.00, 0.03, 2.31)
+ZhongkaiBaiyunCampus_indoor n=240 avgFPS=270.7 p95ms=5.25 maxms=6.50 loaded=1
+PASS ZhongkaiBaiyunCampus F check-in
+PASS ZhongkaiBaiyunCampus fantasy arena
+PASS ZhongkaiBaiyunCampus arena return and saved stamp
+PASS ZhongkaiBaiyunCampus F sports modal
+PASS ZhongkaiBaiyunCampus badminton
+PASS ZhongkaiBaiyunCampus match return
+PASS ZhongkaiBaiyunCampus pilot outdoor interaction
+PASS ZhongkaiBaiyunCampus pilot career scene
+PASS ZhongkaiBaiyunCampus pilot return with stamp
+PASS ZhongkaiBaiyunCampus police outdoor interaction
+PASS ZhongkaiBaiyunCampus police career scene
+PASS ZhongkaiBaiyunCampus police return with stamp
+PASS ZHKU_HAIZHU walk
+PASS ZHKU_HAIZHU menu and game totals 48/48
+PASS ZHKU_HAIZHU public scope and stamps
+ZHKU_HAIZHU_outdoor n=160 avgFPS=203.0 p95ms=7.40 maxms=7.99 loaded=0
+PASS ZHKU_HAIZHU last map page
+PASS ZHKU_HAIZHU indoor map link
+PASS ZHKU_HAIZHU map to indoor court
+PASS ZHKU_HAIZHU switch guide to pilot
+PASS ZHKU_HAIZHU switch guide to police
+PASS ZHKU_HAIZHU return to indoor guide
+PASS ZHKU_HAIZHU movement after map
+HZ_BUILDING_LIBRARY approach ready ms=26.5 active=1 warm=False
+PASS HZ_BUILDING_LIBRARY road to door
+PASS HZ_BUILDING_LIBRARY collision and detail layers
+PASS HZ_BUILDING_LIBRARY stair clearance
+PASS HZ_BUILDING_LIBRARY closed (0.04, 0.05, -0.65)
+PASS HZ_BUILDING_LIBRARY enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_LIBRARY lobby checkpoint
+PASS HZ_BUILDING_LIBRARY camera 12 angles
+PASS HZ_BUILDING_LIBRARY E close
+PASS HZ_BUILDING_LIBRARY closed inside
+PASS HZ_BUILDING_LIBRARY door clear view
+PASS HZ_BUILDING_LIBRARY 1F room routes
+PASS ZHKU_HAIZHU directory pages
+PASS ZHKU_HAIZHU room guide
+PASS ZHKU_HAIZHU stop guide
+PASS HZ_BUILDING_LIBRARY ascend (-6.99, 4.08, 10.45)
+PASS HZ_BUILDING_LIBRARY landing (-4.89, 4.08, 4.29)
+PASS HZ_BUILDING_LIBRARY 2F room routes
+PASS ZHKU_HAIZHU indoor M map
+PASS ZHKU_HAIZHU indoor P photo
+PASS HZ_BUILDING_LIBRARY upstairs stamp
+PASS HZ_BUILDING_LIBRARY upper camera
+PASS HZ_BUILDING_LIBRARY upper room (-0.97, 4.08, 6.99)
+PASS HZ_BUILDING_LIBRARY upper room (5.12, 4.08, 6.99)
+PASS HZ_BUILDING_LIBRARY descend (-6.99, 0.03, 2.36)
+PASS HZ_BUILDING_LIBRARY bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_LIBRARY room (-0.97, 0.03, 7.00)
+PASS HZ_BUILDING_LIBRARY room (5.12, 0.03, 7.00)
+PASS HZ_BUILDING_LIBRARY exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_LIBRARY view restored
+PASS HZ_BUILDING_LIBRARY back to road
+HZ_BUILDING_TEACHING_01 approach ready ms=2.5 active=3 warm=True
+PASS HZ_BUILDING_TEACHING_01 road to door
+PASS HZ_BUILDING_TEACHING_01 collision and detail layers
+PASS HZ_BUILDING_TEACHING_01 stair clearance
+PASS HZ_BUILDING_TEACHING_01 closed (0.02, 0.05, -0.65)
+PASS HZ_BUILDING_TEACHING_01 enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_TEACHING_01 lobby checkpoint
+PASS HZ_BUILDING_TEACHING_01 camera 12 angles
+PASS HZ_BUILDING_TEACHING_01 E close
+PASS HZ_BUILDING_TEACHING_01 closed inside
+PASS HZ_BUILDING_TEACHING_01 door clear view
+PASS HZ_BUILDING_TEACHING_01 1F room routes
+PASS HZ_BUILDING_TEACHING_01 hall stamp
+PASS HZ_BUILDING_TEACHING_01 ascend (-9.49, 4.08, 9.33)
+PASS HZ_BUILDING_TEACHING_01 landing (-7.39, 4.08, 4.19)
+PASS HZ_BUILDING_TEACHING_01 2F room routes
+PASS HZ_BUILDING_TEACHING_01 upstairs stamp
+PASS HZ_BUILDING_TEACHING_01 upper camera
+PASS HZ_BUILDING_TEACHING_01 upper room (-1.93, 4.08, 6.89)
+PASS HZ_BUILDING_TEACHING_01 upper room (6.66, 4.08, 6.89)
+PASS HZ_BUILDING_TEACHING_01 descend (-9.49, 0.03, 2.36)
+PASS HZ_BUILDING_TEACHING_01 bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_TEACHING_01 room (-1.93, 0.03, 6.90)
+PASS HZ_BUILDING_TEACHING_01 room (6.66, 0.03, 6.90)
+PASS HZ_BUILDING_TEACHING_01 exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_TEACHING_01 view restored
+PASS HZ_BUILDING_TEACHING_01 back to road
+HZ_BUILDING_GYM approach ready ms=9.1 active=1 warm=False
+PASS HZ_BUILDING_GYM road to door
+PASS HZ_BUILDING_GYM collision and detail layers
+PASS HZ_BUILDING_GYM closed (0.03, 0.06, -0.65)
+PASS HZ_BUILDING_GYM enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_GYM lobby checkpoint
+PASS HZ_BUILDING_GYM camera 12 angles
+PASS HZ_BUILDING_GYM E close
+PASS HZ_BUILDING_GYM closed inside
+PASS HZ_BUILDING_GYM door clear view
+PASS HZ_BUILDING_GYM hall stamp
+PASS HZ_BUILDING_GYM activity
+PASS HZ_BUILDING_GYM exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_GYM view restored
+PASS HZ_BUILDING_GYM back to road
+HZ_BUILDING_YINGDONG approach ready ms=7.5 active=2 warm=False
+PASS HZ_BUILDING_YINGDONG road to door
+PASS HZ_BUILDING_YINGDONG collision and detail layers
+PASS HZ_BUILDING_YINGDONG stair clearance
+PASS HZ_BUILDING_YINGDONG closed (-0.01, 0.05, -0.65)
+PASS HZ_BUILDING_YINGDONG enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_YINGDONG lobby checkpoint
+PASS HZ_BUILDING_YINGDONG camera 12 angles
+PASS HZ_BUILDING_YINGDONG E close
+PASS HZ_BUILDING_YINGDONG closed inside
+PASS HZ_BUILDING_YINGDONG door clear view
+PASS HZ_BUILDING_YINGDONG 1F room routes
+PASS HZ_BUILDING_YINGDONG hall stamp
+PASS HZ_BUILDING_YINGDONG ascend (-11.49, 4.08, 10.45)
+PASS HZ_BUILDING_YINGDONG landing (-9.39, 4.08, 4.29)
+PASS HZ_BUILDING_YINGDONG 2F room routes
+PASS HZ_BUILDING_YINGDONG upstairs stamp
+PASS HZ_BUILDING_YINGDONG upper camera
+PASS HZ_BUILDING_YINGDONG upper room (-2.93, 4.08, 6.99)
+PASS HZ_BUILDING_YINGDONG upper room (7.66, 4.08, 6.99)
+PASS HZ_BUILDING_YINGDONG descend (-11.49, 0.03, 2.36)
+PASS HZ_BUILDING_YINGDONG bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_YINGDONG room (-2.93, 0.03, 7.00)
+PASS HZ_BUILDING_YINGDONG room (7.66, 0.03, 7.00)
+PASS HZ_BUILDING_YINGDONG exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_YINGDONG view restored
+PASS HZ_BUILDING_YINGDONG back to road
+HZ_BUILDING_CANTEEN_N approach ready ms=13.7 active=1 warm=False
+PASS HZ_BUILDING_CANTEEN_N road to door
+PASS HZ_BUILDING_CANTEEN_N collision and detail layers
+PASS HZ_BUILDING_CANTEEN_N stair clearance
+PASS HZ_BUILDING_CANTEEN_N closed (-0.04, 0.05, -0.65)
+PASS HZ_BUILDING_CANTEEN_N enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_CANTEEN_N lobby checkpoint
+PASS HZ_BUILDING_CANTEEN_N camera 12 angles
+PASS HZ_BUILDING_CANTEEN_N E close
+PASS HZ_BUILDING_CANTEEN_N closed inside
+PASS HZ_BUILDING_CANTEEN_N door clear view
+PASS HZ_BUILDING_CANTEEN_N 1F room routes
+PASS HZ_BUILDING_CANTEEN_N hall stamp
+PASS HZ_BUILDING_CANTEEN_N ascend (-14.49, 4.08, 10.45)
+PASS HZ_BUILDING_CANTEEN_N landing (-12.39, 4.08, 4.29)
+PASS HZ_BUILDING_CANTEEN_N 2F room routes
+PASS HZ_BUILDING_CANTEEN_N upstairs stamp
+PASS HZ_BUILDING_CANTEEN_N upper camera
+PASS HZ_BUILDING_CANTEEN_N upper room (-4.43, 4.08, 6.99)
+PASS HZ_BUILDING_CANTEEN_N upper room (9.16, 4.08, 6.99)
+PASS HZ_BUILDING_CANTEEN_N descend (-14.49, 0.03, 2.36)
+PASS HZ_BUILDING_CANTEEN_N bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_CANTEEN_N room (-4.43, 0.03, 7.00)
+PASS HZ_BUILDING_CANTEEN_N room (9.16, 0.03, 7.00)
+PASS HZ_BUILDING_CANTEEN_N exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_CANTEEN_N view restored
+PASS HZ_BUILDING_CANTEEN_N back to road
+HZ_BUILDING_DORM_07 approach ready ms=8.6 active=1 warm=False
+PASS HZ_BUILDING_DORM_07 road to door
+PASS HZ_BUILDING_DORM_07 collision and detail layers
+PASS HZ_BUILDING_DORM_07 stair clearance
+PASS HZ_BUILDING_DORM_07 closed (0.03, 0.05, -0.65)
+PASS HZ_BUILDING_DORM_07 enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_DORM_07 lobby checkpoint
+PASS HZ_BUILDING_DORM_07 camera 12 angles
+PASS HZ_BUILDING_DORM_07 E close
+PASS HZ_BUILDING_DORM_07 closed inside
+PASS HZ_BUILDING_DORM_07 door clear view
+PASS HZ_BUILDING_DORM_07 1F room routes
+PASS HZ_BUILDING_DORM_07 hall stamp
+PASS HZ_BUILDING_DORM_07 ascend (-9.49, 4.08, 8.57)
+PASS HZ_BUILDING_DORM_07 landing (-7.39, 4.08, 3.43)
+PASS HZ_BUILDING_DORM_07 2F room routes
+PASS HZ_BUILDING_DORM_07 upstairs stamp
+PASS HZ_BUILDING_DORM_07 upper camera
+PASS HZ_BUILDING_DORM_07 upper room (-1.93, 4.08, 6.13)
+PASS HZ_BUILDING_DORM_07 upper room (6.66, 4.08, 6.13)
+PASS HZ_BUILDING_DORM_07 descend (-9.49, 0.03, 1.79)
+PASS HZ_BUILDING_DORM_07 bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_DORM_07 room (-1.93, 0.03, 6.14)
+PASS HZ_BUILDING_DORM_07 room (6.66, 0.03, 6.14)
+PASS HZ_BUILDING_DORM_07 exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_DORM_07 view restored
+PASS HZ_BUILDING_DORM_07 back to road
+HZ_BUILDING_DORM_08 approach ready ms=18.4 active=2 warm=False
+PASS HZ_BUILDING_DORM_08 road to door
+PASS HZ_BUILDING_DORM_08 collision and detail layers
+PASS HZ_BUILDING_DORM_08 stair clearance
+PASS HZ_BUILDING_DORM_08 closed (-0.01, 0.05, -0.65)
+PASS HZ_BUILDING_DORM_08 enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_DORM_08 lobby checkpoint
+PASS HZ_BUILDING_DORM_08 camera 12 angles
+PASS HZ_BUILDING_DORM_08 E close
+PASS HZ_BUILDING_DORM_08 closed inside
+PASS HZ_BUILDING_DORM_08 door clear view
+PASS HZ_BUILDING_DORM_08 1F room routes
+PASS HZ_BUILDING_DORM_08 hall stamp
+PASS HZ_BUILDING_DORM_08 ascend (-9.49, 4.08, 9.33)
+PASS HZ_BUILDING_DORM_08 landing (-7.39, 4.08, 4.19)
+PASS HZ_BUILDING_DORM_08 2F room routes
+PASS HZ_BUILDING_DORM_08 upstairs stamp
+PASS HZ_BUILDING_DORM_08 upper camera
+PASS HZ_BUILDING_DORM_08 upper room (-1.93, 4.08, 6.89)
+PASS HZ_BUILDING_DORM_08 upper room (6.66, 4.08, 6.89)
+PASS HZ_BUILDING_DORM_08 descend (-9.49, 0.03, 2.36)
+PASS HZ_BUILDING_DORM_08 bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_DORM_08 room (-1.93, 0.03, 6.90)
+PASS HZ_BUILDING_DORM_08 room (6.66, 0.03, 6.90)
+PASS HZ_BUILDING_DORM_08 exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_DORM_08 view restored
+PASS HZ_BUILDING_DORM_08 back to road
+HZ_BUILDING_ART_COLLEGE approach ready ms=14.6 active=2 warm=False
+PASS HZ_BUILDING_ART_COLLEGE road to door
+PASS HZ_BUILDING_ART_COLLEGE collision and detail layers
+PASS HZ_BUILDING_ART_COLLEGE stair clearance
+PASS HZ_BUILDING_ART_COLLEGE closed (-0.01, 0.05, -0.65)
+PASS HZ_BUILDING_ART_COLLEGE enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_ART_COLLEGE lobby checkpoint
+PASS HZ_BUILDING_ART_COLLEGE camera 12 angles
+PASS HZ_BUILDING_ART_COLLEGE E close
+PASS HZ_BUILDING_ART_COLLEGE closed inside
+PASS HZ_BUILDING_ART_COLLEGE door clear view
+PASS HZ_BUILDING_ART_COLLEGE 1F room routes
+PASS HZ_BUILDING_ART_COLLEGE hall stamp
+PASS HZ_BUILDING_ART_COLLEGE ascend (-9.49, 4.08, 9.33)
+PASS HZ_BUILDING_ART_COLLEGE landing (-7.39, 4.08, 4.19)
+PASS HZ_BUILDING_ART_COLLEGE 2F room routes
+PASS HZ_BUILDING_ART_COLLEGE upstairs stamp
+PASS HZ_BUILDING_ART_COLLEGE upper camera
+PASS HZ_BUILDING_ART_COLLEGE upper room (-1.93, 4.08, 6.89)
+PASS HZ_BUILDING_ART_COLLEGE upper room (6.66, 4.08, 6.89)
+PASS HZ_BUILDING_ART_COLLEGE descend (-9.49, 0.03, 2.36)
+PASS HZ_BUILDING_ART_COLLEGE bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_ART_COLLEGE room (-1.93, 0.03, 6.90)
+PASS HZ_BUILDING_ART_COLLEGE room (6.66, 0.03, 6.90)
+PASS HZ_BUILDING_ART_COLLEGE exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_ART_COLLEGE view restored
+PASS HZ_BUILDING_ART_COLLEGE back to road
+HZ_BUILDING_MEMORIAL_HALL approach ready ms=7.0 active=2 warm=False
+PASS HZ_BUILDING_MEMORIAL_HALL road to door
+PASS HZ_BUILDING_MEMORIAL_HALL collision and detail layers
+PASS HZ_BUILDING_MEMORIAL_HALL stair clearance
+PASS HZ_BUILDING_MEMORIAL_HALL closed (-0.03, 0.05, -0.65)
+PASS HZ_BUILDING_MEMORIAL_HALL enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_MEMORIAL_HALL lobby checkpoint
+PASS HZ_BUILDING_MEMORIAL_HALL camera 12 angles
+PASS HZ_BUILDING_MEMORIAL_HALL E close
+PASS HZ_BUILDING_MEMORIAL_HALL closed inside
+PASS HZ_BUILDING_MEMORIAL_HALL door clear view
+PASS HZ_BUILDING_MEMORIAL_HALL 1F room routes
+PASS HZ_BUILDING_MEMORIAL_HALL hall stamp
+PASS HZ_BUILDING_MEMORIAL_HALL ascend (-7.99, 4.08, 10.45)
+PASS HZ_BUILDING_MEMORIAL_HALL landing (-5.89, 4.08, 4.29)
+PASS HZ_BUILDING_MEMORIAL_HALL 2F room routes
+PASS HZ_BUILDING_MEMORIAL_HALL upstairs stamp
+PASS HZ_BUILDING_MEMORIAL_HALL upper camera
+PASS HZ_BUILDING_MEMORIAL_HALL upper room (-1.47, 4.08, 6.99)
+PASS HZ_BUILDING_MEMORIAL_HALL upper room (5.62, 4.08, 6.99)
+PASS HZ_BUILDING_MEMORIAL_HALL descend (-7.99, 0.03, 2.36)
+PASS HZ_BUILDING_MEMORIAL_HALL bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_MEMORIAL_HALL room (-1.47, 0.03, 7.00)
+PASS HZ_BUILDING_MEMORIAL_HALL room (5.62, 0.03, 7.00)
+PASS HZ_BUILDING_MEMORIAL_HALL exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_MEMORIAL_HALL view restored
+PASS HZ_BUILDING_MEMORIAL_HALL back to road
+HZ_BUILDING_SCIENCE approach ready ms=9.6 active=1 warm=False
+PASS HZ_BUILDING_SCIENCE road to door
+PASS HZ_BUILDING_SCIENCE collision and detail layers
+PASS HZ_BUILDING_SCIENCE stair clearance
+PASS HZ_BUILDING_SCIENCE closed (0.02, 0.05, -0.65)
+PASS HZ_BUILDING_SCIENCE enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_SCIENCE lobby checkpoint
+PASS HZ_BUILDING_SCIENCE camera 12 angles
+PASS HZ_BUILDING_SCIENCE E close
+PASS HZ_BUILDING_SCIENCE closed inside
+PASS HZ_BUILDING_SCIENCE door clear view
+PASS HZ_BUILDING_SCIENCE 1F room routes
+PASS HZ_BUILDING_SCIENCE hall stamp
+PASS HZ_BUILDING_SCIENCE ascend (-6.99, 4.08, 10.45)
+PASS HZ_BUILDING_SCIENCE landing (-4.89, 4.08, 4.29)
+PASS HZ_BUILDING_SCIENCE 2F room routes
+PASS HZ_BUILDING_SCIENCE upstairs stamp
+PASS HZ_BUILDING_SCIENCE upper camera
+PASS HZ_BUILDING_SCIENCE upper room (-0.97, 4.08, 6.99)
+PASS HZ_BUILDING_SCIENCE upper room (5.12, 4.08, 6.99)
+PASS HZ_BUILDING_SCIENCE descend (-6.99, 0.03, 2.36)
+PASS HZ_BUILDING_SCIENCE bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_SCIENCE room (-0.97, 0.03, 7.00)
+PASS HZ_BUILDING_SCIENCE room (5.12, 0.03, 7.00)
+PASS HZ_BUILDING_SCIENCE exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_SCIENCE view restored
+PASS HZ_BUILDING_SCIENCE back to road
+HZ_BUILDING_ADMIN approach ready ms=18.6 active=3 warm=False
+PASS HZ_BUILDING_ADMIN road to door
+PASS HZ_BUILDING_ADMIN collision and detail layers
+PASS HZ_BUILDING_ADMIN stair clearance
+PASS HZ_BUILDING_ADMIN closed (0.02, 0.06, -0.65)
+PASS HZ_BUILDING_ADMIN enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_ADMIN lobby checkpoint
+PASS HZ_BUILDING_ADMIN camera 12 angles
+PASS HZ_BUILDING_ADMIN E close
+PASS HZ_BUILDING_ADMIN closed inside
+PASS HZ_BUILDING_ADMIN door clear view
+PASS HZ_BUILDING_ADMIN 1F room routes
+PASS HZ_BUILDING_ADMIN hall stamp
+PASS HZ_BUILDING_ADMIN ascend (-9.49, 4.08, 9.33)
+PASS HZ_BUILDING_ADMIN landing (-7.39, 4.08, 4.19)
+PASS HZ_BUILDING_ADMIN 2F room routes
+PASS HZ_BUILDING_ADMIN upstairs stamp
+PASS HZ_BUILDING_ADMIN upper camera
+PASS HZ_BUILDING_ADMIN upper room (-1.93, 4.08, 6.89)
+PASS HZ_BUILDING_ADMIN upper room (6.66, 4.08, 6.89)
+PASS HZ_BUILDING_ADMIN descend (-9.49, 0.03, 2.36)
+PASS HZ_BUILDING_ADMIN bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_ADMIN room (-1.93, 0.03, 6.90)
+PASS HZ_BUILDING_ADMIN room (6.66, 0.03, 6.90)
+PASS HZ_BUILDING_ADMIN exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_ADMIN view restored
+PASS HZ_BUILDING_ADMIN back to road
+HZ_BUILDING_BLDG_32 approach ready ms=8.7 active=1 warm=False
+PASS HZ_BUILDING_BLDG_32 road to door
+PASS HZ_BUILDING_BLDG_32 collision and detail layers
+PASS HZ_BUILDING_BLDG_32 stair clearance
+PASS HZ_BUILDING_BLDG_32 closed (0.01, 0.06, -0.65)
+PASS HZ_BUILDING_BLDG_32 enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_BLDG_32 lobby checkpoint
+PASS HZ_BUILDING_BLDG_32 camera 12 angles
+PASS HZ_BUILDING_BLDG_32 E close
+PASS HZ_BUILDING_BLDG_32 closed inside
+PASS HZ_BUILDING_BLDG_32 door clear view
+PASS HZ_BUILDING_BLDG_32 1F room routes
+PASS HZ_BUILDING_BLDG_32 hall stamp
+PASS HZ_BUILDING_BLDG_32 ascend (-7.99, 4.08, 7.98)
+PASS HZ_BUILDING_BLDG_32 landing (-5.89, 4.08, 2.84)
+PASS HZ_BUILDING_BLDG_32 2F room routes
+PASS HZ_BUILDING_BLDG_32 upstairs stamp
+PASS HZ_BUILDING_BLDG_32 upper camera
+PASS HZ_BUILDING_BLDG_32 upper room (-1.47, 4.08, 5.54)
+PASS HZ_BUILDING_BLDG_32 upper room (5.62, 4.08, 5.54)
+PASS HZ_BUILDING_BLDG_32 descend (-7.99, 0.03, 1.20)
+PASS HZ_BUILDING_BLDG_32 bottom turn (-0.04, 0.03, 2.31)
+PASS HZ_BUILDING_BLDG_32 room (-1.47, 0.03, 5.55)
+PASS HZ_BUILDING_BLDG_32 room (5.62, 0.03, 5.55)
+PASS HZ_BUILDING_BLDG_32 exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_BLDG_32 view restored
+PASS HZ_BUILDING_BLDG_32 back to road
+HZ_BUILDING_SIHEYUAN approach ready ms=23.6 active=2 warm=False
+PASS HZ_BUILDING_SIHEYUAN road to door
+PASS HZ_BUILDING_SIHEYUAN collision and detail layers
+PASS HZ_BUILDING_SIHEYUAN stair clearance
+PASS HZ_BUILDING_SIHEYUAN closed (-0.02, 0.05, -0.65)
+PASS HZ_BUILDING_SIHEYUAN enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_SIHEYUAN lobby checkpoint
+PASS HZ_BUILDING_SIHEYUAN camera 12 angles
+PASS HZ_BUILDING_SIHEYUAN E close
+PASS HZ_BUILDING_SIHEYUAN closed inside
+PASS HZ_BUILDING_SIHEYUAN door clear view
+PASS HZ_BUILDING_SIHEYUAN 1F room routes
+PASS HZ_BUILDING_SIHEYUAN hall stamp
+PASS HZ_BUILDING_SIHEYUAN ascend (-12.49, 4.08, 10.45)
+PASS HZ_BUILDING_SIHEYUAN landing (-10.39, 4.08, 4.29)
+PASS HZ_BUILDING_SIHEYUAN 2F room routes
+PASS HZ_BUILDING_SIHEYUAN upstairs stamp
+PASS HZ_BUILDING_SIHEYUAN upper camera
+PASS HZ_BUILDING_SIHEYUAN upper room (-3.43, 4.08, 6.99)
+PASS HZ_BUILDING_SIHEYUAN upper room (8.16, 4.08, 6.99)
+PASS HZ_BUILDING_SIHEYUAN descend (-12.49, 0.03, 2.36)
+PASS HZ_BUILDING_SIHEYUAN bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_SIHEYUAN room (-3.43, 0.03, 7.00)
+PASS HZ_BUILDING_SIHEYUAN room (8.16, 0.03, 7.00)
+PASS HZ_BUILDING_SIHEYUAN exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_SIHEYUAN view restored
+PASS HZ_BUILDING_SIHEYUAN back to road
+HZ_BUILDING_TEACHING_02 approach ready ms=16.2 active=4 warm=False
+PASS HZ_BUILDING_TEACHING_02 road to door
+PASS HZ_BUILDING_TEACHING_02 collision and detail layers
+PASS HZ_BUILDING_TEACHING_02 stair clearance
+PASS HZ_BUILDING_TEACHING_02 closed (0.00, 0.06, -0.65)
+PASS HZ_BUILDING_TEACHING_02 enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_TEACHING_02 lobby checkpoint
+PASS HZ_BUILDING_TEACHING_02 camera 12 angles
+PASS HZ_BUILDING_TEACHING_02 E close
+PASS HZ_BUILDING_TEACHING_02 closed inside
+PASS HZ_BUILDING_TEACHING_02 door clear view
+PASS HZ_BUILDING_TEACHING_02 1F room routes
+PASS HZ_BUILDING_TEACHING_02 hall stamp
+PASS HZ_BUILDING_TEACHING_02 ascend (-4.99, 4.08, 10.45)
+PASS HZ_BUILDING_TEACHING_02 landing (-2.89, 4.08, 4.29)
+PASS HZ_BUILDING_TEACHING_02 2F room routes
+PASS HZ_BUILDING_TEACHING_02 upstairs stamp
+PASS HZ_BUILDING_TEACHING_02 upper camera
+PASS HZ_BUILDING_TEACHING_02 upper room (0.03, 4.08, 6.99)
+PASS HZ_BUILDING_TEACHING_02 upper room (4.12, 4.08, 6.99)
+PASS HZ_BUILDING_TEACHING_02 descend (-4.99, 0.03, 2.36)
+PASS HZ_BUILDING_TEACHING_02 bottom turn (-0.04, 0.03, 2.32)
+PASS HZ_BUILDING_TEACHING_02 room (0.03, 0.03, 7.00)
+PASS HZ_BUILDING_TEACHING_02 room (4.12, 0.03, 7.00)
+PASS HZ_BUILDING_TEACHING_02 exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_TEACHING_02 view restored
+PASS HZ_BUILDING_TEACHING_02 back to road
+HZ_BUILDING_CERAMICS approach ready ms=17.6 active=1 warm=False
+PASS HZ_BUILDING_CERAMICS road to door
+PASS HZ_BUILDING_CERAMICS collision and detail layers
+PASS HZ_BUILDING_CERAMICS closed (0.02, 0.05, -0.65)
+PASS HZ_BUILDING_CERAMICS enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_CERAMICS lobby checkpoint
+PASS HZ_BUILDING_CERAMICS camera 12 angles
+PASS HZ_BUILDING_CERAMICS E close
+PASS HZ_BUILDING_CERAMICS closed inside
+PASS HZ_BUILDING_CERAMICS door clear view
+PASS HZ_BUILDING_CERAMICS 1F room routes
+PASS HZ_BUILDING_CERAMICS hall stamp
+PASS HZ_BUILDING_CERAMICS gallery guide
+PASS HZ_BUILDING_CERAMICS zone 青瓷展区
+PASS HZ_BUILDING_CERAMICS zone 陶器展区
+PASS HZ_BUILDING_CERAMICS exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_CERAMICS view restored
+PASS HZ_BUILDING_CERAMICS back to road
+HZ_BUILDING_GUESTHOUSE approach ready ms=9.8 active=1 warm=False
+PASS HZ_BUILDING_GUESTHOUSE road to door
+PASS HZ_BUILDING_GUESTHOUSE collision and detail layers
+PASS HZ_BUILDING_GUESTHOUSE closed (-0.04, 0.05, -0.65)
+PASS HZ_BUILDING_GUESTHOUSE enter (0.00, 0.03, 2.30)
+PASS HZ_BUILDING_GUESTHOUSE lobby checkpoint
+PASS HZ_BUILDING_GUESTHOUSE camera 12 angles
+PASS HZ_BUILDING_GUESTHOUSE E close
+PASS HZ_BUILDING_GUESTHOUSE closed inside
+PASS HZ_BUILDING_GUESTHOUSE door clear view
+PASS HZ_BUILDING_GUESTHOUSE 1F room routes
+PASS HZ_BUILDING_GUESTHOUSE hall stamp
+PASS HZ_BUILDING_GUESTHOUSE gallery guide
+PASS HZ_BUILDING_GUESTHOUSE zone 会客前厅
+PASS HZ_BUILDING_GUESTHOUSE zone 品茶休息区
+PASS HZ_BUILDING_GUESTHOUSE exit (0.00, -0.08, -4.83)
+PASS HZ_BUILDING_GUESTHOUSE view restored
+PASS HZ_BUILDING_GUESTHOUSE back to road
+ZHKU_HAIZHU_entry n=220 avgFPS=399.0 p95ms=3.02 maxms=6.97 loaded=3
+PASS ZHKU_HAIZHU continuous entry (0.00, 0.03, 2.31)
+ZHKU_HAIZHU_indoor n=240 avgFPS=479.3 p95ms=2.50 maxms=3.15 loaded=3
+PASS ZHKU_HAIZHU F check-in
+PASS ZHKU_HAIZHU fantasy arena
+PASS ZHKU_HAIZHU arena return and saved stamp
+PASS ZHKU_HAIZHU F sports modal
+PASS ZHKU_HAIZHU badminton
+PASS ZHKU_HAIZHU match return
+PASS ZHKU_HAIZHU pilot outdoor interaction
+PASS ZHKU_HAIZHU pilot career scene
+PASS ZHKU_HAIZHU pilot return with stamp
+PASS ZHKU_HAIZHU police outdoor interaction
+PASS ZHKU_HAIZHU police career scene
+PASS ZHKU_HAIZHU police return with stamp
+PASS JiedongNo1HighSchool walk
+PASS JiedongNo1HighSchool menu and game totals 37/37
+PASS JiedongNo1HighSchool public scope and stamps
+JiedongNo1HighSchool_outdoor n=160 avgFPS=398.4 p95ms=3.16 maxms=3.80 loaded=1
+PASS JiedongNo1HighSchool last map page
+PASS JiedongNo1HighSchool indoor map link
+PASS JiedongNo1HighSchool map to indoor court
+PASS JiedongNo1HighSchool switch guide to pilot
+PASS JiedongNo1HighSchool switch guide to police
+PASS JiedongNo1HighSchool return to indoor guide
+PASS JiedongNo1HighSchool movement after map
+JD1_BUILDING_HONGDAO approach ready ms=10.9 active=1 warm=False
+PASS JD1_BUILDING_HONGDAO road to door
+PASS JD1_BUILDING_HONGDAO collision and detail layers
+PASS JD1_BUILDING_HONGDAO stair clearance
+PASS JD1_BUILDING_HONGDAO closed (0.01, 0.05, -0.65)
+PASS JD1_BUILDING_HONGDAO enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_HONGDAO lobby checkpoint
+PASS JD1_BUILDING_HONGDAO camera 12 angles
+PASS JD1_BUILDING_HONGDAO E close
+PASS JD1_BUILDING_HONGDAO closed inside
+PASS JD1_BUILDING_HONGDAO door clear view
+PASS JD1_BUILDING_HONGDAO 1F room routes
+PASS JiedongNo1HighSchool directory pages
+PASS JiedongNo1HighSchool room guide
+PASS JiedongNo1HighSchool stop guide
+PASS JD1_BUILDING_HONGDAO ascend (-9.49, 4.08, 9.33)
+PASS JD1_BUILDING_HONGDAO landing (-7.39, 4.08, 4.19)
+PASS JD1_BUILDING_HONGDAO 2F room routes
+PASS JiedongNo1HighSchool indoor M map
+PASS JiedongNo1HighSchool indoor P photo
+PASS JD1_BUILDING_HONGDAO upstairs stamp
+PASS JD1_BUILDING_HONGDAO upper camera
+PASS JD1_BUILDING_HONGDAO upper room (-2.55, 4.08, 6.89)
+PASS JD1_BUILDING_HONGDAO upper room (6.04, 4.08, 6.89)
+PASS JD1_BUILDING_HONGDAO descend (-9.49, 0.03, 2.36)
+PASS JD1_BUILDING_HONGDAO bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_HONGDAO room (-2.55, 0.03, 6.90)
+PASS JD1_BUILDING_HONGDAO room (6.04, 0.03, 6.90)
+PASS JD1_BUILDING_HONGDAO exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_HONGDAO view restored
+PASS JD1_BUILDING_HONGDAO back to road
+JD1_BUILDING_HONGWEN approach ready ms=10.6 active=1 warm=False
+PASS JD1_BUILDING_HONGWEN road to door
+PASS JD1_BUILDING_HONGWEN collision and detail layers
+PASS JD1_BUILDING_HONGWEN stair clearance
+PASS JD1_BUILDING_HONGWEN closed (-0.03, 0.06, -0.65)
+PASS JD1_BUILDING_HONGWEN enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_HONGWEN lobby checkpoint
+PASS JD1_BUILDING_HONGWEN camera 12 angles
+PASS JD1_BUILDING_HONGWEN E close
+PASS JD1_BUILDING_HONGWEN closed inside
+PASS JD1_BUILDING_HONGWEN door clear view
+PASS JD1_BUILDING_HONGWEN 1F room routes
+PASS JD1_BUILDING_HONGWEN hall stamp
+PASS JD1_BUILDING_HONGWEN ascend (-9.49, 4.08, 9.33)
+PASS JD1_BUILDING_HONGWEN landing (-7.39, 4.08, 4.19)
+PASS JD1_BUILDING_HONGWEN 2F room routes
+PASS JD1_BUILDING_HONGWEN upstairs stamp
+PASS JD1_BUILDING_HONGWEN upper camera
+PASS JD1_BUILDING_HONGWEN upper room (-2.55, 4.08, 6.89)
+PASS JD1_BUILDING_HONGWEN upper room (6.04, 4.08, 6.89)
+PASS JD1_BUILDING_HONGWEN descend (-9.49, 0.03, 2.36)
+PASS JD1_BUILDING_HONGWEN bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_HONGWEN room (-2.55, 0.03, 6.90)
+PASS JD1_BUILDING_HONGWEN room (6.04, 0.03, 6.90)
+PASS JD1_BUILDING_HONGWEN exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_HONGWEN view restored
+PASS JD1_BUILDING_HONGWEN back to road
+JD1_MATCH_PAVILION approach ready ms=7.1 active=1 warm=False
+PASS JD1_MATCH_PAVILION road to door
+PASS JD1_MATCH_PAVILION collision and detail layers
+PASS JD1_MATCH_PAVILION closed (-0.02, 0.05, -0.65)
+PASS JD1_MATCH_PAVILION enter (0.00, 0.03, 2.30)
+PASS JD1_MATCH_PAVILION lobby checkpoint
+PASS JD1_MATCH_PAVILION camera 12 angles
+PASS JD1_MATCH_PAVILION E close
+PASS JD1_MATCH_PAVILION closed inside
+PASS JD1_MATCH_PAVILION door clear view
+PASS JD1_MATCH_PAVILION hall stamp
+PASS JD1_MATCH_PAVILION activity
+PASS JD1_MATCH_PAVILION exit (0.00, -0.08, -4.83)
+PASS JD1_MATCH_PAVILION view restored
+PASS JD1_MATCH_PAVILION back to road
+JD1_BUILDING_SIYUAN approach ready ms=17.7 active=1 warm=False
+PASS JD1_BUILDING_SIYUAN road to door
+PASS JD1_BUILDING_SIYUAN collision and detail layers
+PASS JD1_BUILDING_SIYUAN stair clearance
+PASS JD1_BUILDING_SIYUAN closed (-0.03, 0.05, -0.65)
+PASS JD1_BUILDING_SIYUAN enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_SIYUAN lobby checkpoint
+PASS JD1_BUILDING_SIYUAN camera 12 angles
+PASS JD1_BUILDING_SIYUAN E close
+PASS JD1_BUILDING_SIYUAN closed inside
+PASS JD1_BUILDING_SIYUAN door clear view
+PASS JD1_BUILDING_SIYUAN 1F room routes
+PASS JD1_BUILDING_SIYUAN hall stamp
+PASS JD1_BUILDING_SIYUAN ascend (-14.49, 4.08, 10.45)
+PASS JD1_BUILDING_SIYUAN landing (-12.39, 4.08, 4.29)
+PASS JD1_BUILDING_SIYUAN 2F room routes
+PASS JD1_BUILDING_SIYUAN upstairs stamp
+PASS JD1_BUILDING_SIYUAN upper camera
+PASS JD1_BUILDING_SIYUAN upper room (-5.05, 4.08, 6.99)
+PASS JD1_BUILDING_SIYUAN upper room (8.54, 4.08, 6.99)
+PASS JD1_BUILDING_SIYUAN descend (-14.49, 0.03, 2.36)
+PASS JD1_BUILDING_SIYUAN bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_SIYUAN room (-5.05, 0.03, 7.00)
+PASS JD1_BUILDING_SIYUAN room (8.54, 0.03, 7.00)
+PASS JD1_BUILDING_SIYUAN exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_SIYUAN view restored
+PASS JD1_BUILDING_SIYUAN back to road
+JD1_BUILDING_KEJI approach ready ms=12.6 active=1 warm=False
+PASS JD1_BUILDING_KEJI road to door
+PASS JD1_BUILDING_KEJI collision and detail layers
+PASS JD1_BUILDING_KEJI stair clearance
+PASS JD1_BUILDING_KEJI closed (0.01, 0.06, -0.65)
+PASS JD1_BUILDING_KEJI enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_KEJI lobby checkpoint
+PASS JD1_BUILDING_KEJI camera 12 angles
+PASS JD1_BUILDING_KEJI E close
+PASS JD1_BUILDING_KEJI closed inside
+PASS JD1_BUILDING_KEJI door clear view
+PASS JD1_BUILDING_KEJI 1F room routes
+PASS JD1_BUILDING_KEJI hall stamp
+PASS JD1_BUILDING_KEJI ascend (-6.49, 4.08, 10.45)
+PASS JD1_BUILDING_KEJI landing (-4.39, 4.08, 4.29)
+PASS JD1_BUILDING_KEJI 2F room routes
+PASS JD1_BUILDING_KEJI upstairs stamp
+PASS JD1_BUILDING_KEJI upper camera
+PASS JD1_BUILDING_KEJI upper room (-0.72, 4.08, 6.99)
+PASS JD1_BUILDING_KEJI upper room (4.87, 4.08, 6.99)
+PASS JD1_BUILDING_KEJI descend (-6.49, 0.03, 2.36)
+PASS JD1_BUILDING_KEJI bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_KEJI room (-0.72, 0.03, 7.00)
+PASS JD1_BUILDING_KEJI room (4.87, 0.03, 7.00)
+PASS JD1_BUILDING_KEJI exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_KEJI view restored
+PASS JD1_BUILDING_KEJI back to road
+JD1_BUILDING_DORM_ABC approach ready ms=5.1 active=1 warm=False
+PASS JD1_BUILDING_DORM_ABC road to door
+PASS JD1_BUILDING_DORM_ABC collision and detail layers
+PASS JD1_BUILDING_DORM_ABC stair clearance
+PASS JD1_BUILDING_DORM_ABC closed (-0.04, 0.05, -0.65)
+PASS JD1_BUILDING_DORM_ABC enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_DORM_ABC lobby checkpoint
+PASS JD1_BUILDING_DORM_ABC camera 12 angles
+PASS JD1_BUILDING_DORM_ABC E close
+PASS JD1_BUILDING_DORM_ABC closed inside
+PASS JD1_BUILDING_DORM_ABC door clear view
+PASS JD1_BUILDING_DORM_ABC 1F room routes
+PASS JD1_BUILDING_DORM_ABC hall stamp
+PASS JD1_BUILDING_DORM_ABC ascend (-7.99, 4.08, 7.98)
+PASS JD1_BUILDING_DORM_ABC landing (-5.89, 4.08, 2.84)
+PASS JD1_BUILDING_DORM_ABC 2F room routes
+PASS JD1_BUILDING_DORM_ABC upstairs stamp
+PASS JD1_BUILDING_DORM_ABC upper camera
+PASS JD1_BUILDING_DORM_ABC upper room (-1.47, 4.08, 5.54)
+PASS JD1_BUILDING_DORM_ABC upper room (5.62, 4.08, 5.54)
+PASS JD1_BUILDING_DORM_ABC descend (-7.99, 0.03, 1.20)
+PASS JD1_BUILDING_DORM_ABC bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_DORM_ABC room (-1.47, 0.03, 5.55)
+PASS JD1_BUILDING_DORM_ABC room (5.62, 0.03, 5.55)
+PASS JD1_BUILDING_DORM_ABC exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_DORM_ABC view restored
+PASS JD1_BUILDING_DORM_ABC back to road
+JD1_BUILDING_AUDITORIUM approach ready ms=13.7 active=1 warm=False
+PASS JD1_BUILDING_AUDITORIUM road to door
+PASS JD1_BUILDING_AUDITORIUM collision and detail layers
+PASS JD1_BUILDING_AUDITORIUM closed (-0.01, 0.05, -0.65)
+PASS JD1_BUILDING_AUDITORIUM enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_AUDITORIUM lobby checkpoint
+PASS JD1_BUILDING_AUDITORIUM camera 12 angles
+PASS JD1_BUILDING_AUDITORIUM E close
+PASS JD1_BUILDING_AUDITORIUM closed inside
+PASS JD1_BUILDING_AUDITORIUM door clear view
+PASS JD1_BUILDING_AUDITORIUM hall stamp
+PASS JD1_BUILDING_AUDITORIUM stage
+PASS JD1_BUILDING_AUDITORIUM exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_AUDITORIUM view restored
+PASS JD1_BUILDING_AUDITORIUM back to road
+JD1_BUILDING_TBD_02 approach ready ms=23.8 active=2 warm=False
+PASS JD1_BUILDING_TBD_02 road to door
+PASS JD1_BUILDING_TBD_02 collision and detail layers
+PASS JD1_BUILDING_TBD_02 stair clearance
+PASS JD1_BUILDING_TBD_02 closed (0.02, 0.06, -0.65)
+PASS JD1_BUILDING_TBD_02 enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_TBD_02 lobby checkpoint
+PASS JD1_BUILDING_TBD_02 camera 12 angles
+PASS JD1_BUILDING_TBD_02 E close
+PASS JD1_BUILDING_TBD_02 closed inside
+PASS JD1_BUILDING_TBD_02 door clear view
+PASS JD1_BUILDING_TBD_02 1F room routes
+PASS JD1_BUILDING_TBD_02 hall stamp
+PASS JD1_BUILDING_TBD_02 ascend (-6.49, 4.08, 10.45)
+PASS JD1_BUILDING_TBD_02 landing (-4.39, 4.08, 4.29)
+PASS JD1_BUILDING_TBD_02 2F room routes
+PASS JD1_BUILDING_TBD_02 upstairs stamp
+PASS JD1_BUILDING_TBD_02 upper camera
+PASS JD1_BUILDING_TBD_02 upper room (-0.72, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_02 upper room (4.87, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_02 descend (-6.49, 0.03, 2.36)
+PASS JD1_BUILDING_TBD_02 bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_TBD_02 room (-0.72, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_02 room (4.87, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_02 exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_TBD_02 view restored
+PASS JD1_BUILDING_TBD_02 back to road
+JD1_BUILDING_TBD_03 approach ready ms=13.0 active=1 warm=False
+PASS JD1_BUILDING_TBD_03 road to door
+PASS JD1_BUILDING_TBD_03 collision and detail layers
+PASS JD1_BUILDING_TBD_03 stair clearance
+PASS JD1_BUILDING_TBD_03 closed (0.03, 0.06, -0.65)
+PASS JD1_BUILDING_TBD_03 enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_TBD_03 lobby checkpoint
+PASS JD1_BUILDING_TBD_03 camera 12 angles
+PASS JD1_BUILDING_TBD_03 E close
+PASS JD1_BUILDING_TBD_03 closed inside
+PASS JD1_BUILDING_TBD_03 door clear view
+PASS JD1_BUILDING_TBD_03 1F room routes
+PASS JD1_BUILDING_TBD_03 hall stamp
+PASS JD1_BUILDING_TBD_03 ascend (-6.49, 4.08, 10.45)
+PASS JD1_BUILDING_TBD_03 landing (-4.39, 4.08, 4.29)
+PASS JD1_BUILDING_TBD_03 2F room routes
+PASS JD1_BUILDING_TBD_03 upstairs stamp
+PASS JD1_BUILDING_TBD_03 upper camera
+PASS JD1_BUILDING_TBD_03 upper room (-0.72, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_03 upper room (4.87, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_03 descend (-6.49, 0.03, 2.36)
+PASS JD1_BUILDING_TBD_03 bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_TBD_03 room (-0.72, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_03 room (4.87, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_03 exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_TBD_03 view restored
+PASS JD1_BUILDING_TBD_03 back to road
+JD1_BUILDING_TBD_04 approach ready ms=9.5 active=1 warm=False
+PASS JD1_BUILDING_TBD_04 road to door
+PASS JD1_BUILDING_TBD_04 collision and detail layers
+PASS JD1_BUILDING_TBD_04 stair clearance
+PASS JD1_BUILDING_TBD_04 closed (-0.03, 0.05, -0.65)
+PASS JD1_BUILDING_TBD_04 enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_TBD_04 lobby checkpoint
+PASS JD1_BUILDING_TBD_04 camera 12 angles
+PASS JD1_BUILDING_TBD_04 E close
+PASS JD1_BUILDING_TBD_04 closed inside
+PASS JD1_BUILDING_TBD_04 door clear view
+PASS JD1_BUILDING_TBD_04 1F room routes
+PASS JD1_BUILDING_TBD_04 hall stamp
+PASS JD1_BUILDING_TBD_04 ascend (-12.49, 4.08, 10.45)
+PASS JD1_BUILDING_TBD_04 landing (-10.39, 4.08, 4.29)
+PASS JD1_BUILDING_TBD_04 2F room routes
+PASS JD1_BUILDING_TBD_04 upstairs stamp
+PASS JD1_BUILDING_TBD_04 upper camera
+PASS JD1_BUILDING_TBD_04 upper room (-4.05, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_04 upper room (7.54, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_04 descend (-12.49, 0.03, 2.36)
+PASS JD1_BUILDING_TBD_04 bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_TBD_04 room (-4.05, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_04 room (7.54, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_04 exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_TBD_04 view restored
+PASS JD1_BUILDING_TBD_04 back to road
+JD1_BUILDING_TBD_05 approach ready ms=5.2 active=3 warm=False
+PASS JD1_BUILDING_TBD_05 road to door
+PASS JD1_BUILDING_TBD_05 collision and detail layers
+PASS JD1_BUILDING_TBD_05 stair clearance
+PASS JD1_BUILDING_TBD_05 closed (-0.04, 0.06, -0.65)
+PASS JD1_BUILDING_TBD_05 enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_TBD_05 lobby checkpoint
+PASS JD1_BUILDING_TBD_05 camera 12 angles
+PASS JD1_BUILDING_TBD_05 E close
+PASS JD1_BUILDING_TBD_05 closed inside
+PASS JD1_BUILDING_TBD_05 door clear view
+PASS JD1_BUILDING_TBD_05 1F room routes
+PASS JD1_BUILDING_TBD_05 hall stamp
+PASS JD1_BUILDING_TBD_05 ascend (-7.99, 4.08, 10.45)
+PASS JD1_BUILDING_TBD_05 landing (-5.89, 4.08, 4.29)
+PASS JD1_BUILDING_TBD_05 2F room routes
+PASS JD1_BUILDING_TBD_05 upstairs stamp
+PASS JD1_BUILDING_TBD_05 upper camera
+PASS JD1_BUILDING_TBD_05 upper room (-1.47, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_05 upper room (5.62, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_05 descend (-7.99, 0.03, 2.36)
+PASS JD1_BUILDING_TBD_05 bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_TBD_05 room (-1.47, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_05 room (5.62, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_05 exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_TBD_05 view restored
+PASS JD1_BUILDING_TBD_05 back to road
+JD1_BUILDING_TBD_06 approach ready ms=5.0 active=5 warm=False
+PASS JD1_BUILDING_TBD_06 road to door
+PASS JD1_BUILDING_TBD_06 collision and detail layers
+PASS JD1_BUILDING_TBD_06 stair clearance
+PASS JD1_BUILDING_TBD_06 closed (0.04, 0.06, -0.65)
+PASS JD1_BUILDING_TBD_06 enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_TBD_06 lobby checkpoint
+PASS JD1_BUILDING_TBD_06 camera 12 angles
+PASS JD1_BUILDING_TBD_06 E close
+PASS JD1_BUILDING_TBD_06 closed inside
+PASS JD1_BUILDING_TBD_06 door clear view
+PASS JD1_BUILDING_TBD_06 1F room routes
+PASS JD1_BUILDING_TBD_06 hall stamp
+PASS JD1_BUILDING_TBD_06 ascend (-6.49, 4.08, 10.45)
+PASS JD1_BUILDING_TBD_06 landing (-4.39, 4.08, 4.29)
+PASS JD1_BUILDING_TBD_06 2F room routes
+PASS JD1_BUILDING_TBD_06 upstairs stamp
+PASS JD1_BUILDING_TBD_06 upper camera
+PASS JD1_BUILDING_TBD_06 upper room (-0.72, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_06 upper room (4.87, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_06 descend (-6.49, 0.03, 2.36)
+PASS JD1_BUILDING_TBD_06 bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_TBD_06 room (-0.72, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_06 room (4.87, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_06 exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_TBD_06 view restored
+PASS JD1_BUILDING_TBD_06 back to road
+JD1_BUILDING_TBD_07 approach ready ms=8.6 active=2 warm=False
+PASS JD1_BUILDING_TBD_07 road to door
+PASS JD1_BUILDING_TBD_07 collision and detail layers
+PASS JD1_BUILDING_TBD_07 stair clearance
+PASS JD1_BUILDING_TBD_07 closed (-0.02, 0.05, -0.65)
+PASS JD1_BUILDING_TBD_07 enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_TBD_07 lobby checkpoint
+PASS JD1_BUILDING_TBD_07 camera 12 angles
+PASS JD1_BUILDING_TBD_07 E close
+PASS JD1_BUILDING_TBD_07 closed inside
+PASS JD1_BUILDING_TBD_07 door clear view
+PASS JD1_BUILDING_TBD_07 1F room routes
+PASS JD1_BUILDING_TBD_07 hall stamp
+PASS JD1_BUILDING_TBD_07 ascend (-6.99, 4.08, 10.45)
+PASS JD1_BUILDING_TBD_07 landing (-4.89, 4.08, 4.29)
+PASS JD1_BUILDING_TBD_07 2F room routes
+PASS JD1_BUILDING_TBD_07 upstairs stamp
+PASS JD1_BUILDING_TBD_07 upper camera
+PASS JD1_BUILDING_TBD_07 upper room (-0.97, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_07 upper room (5.12, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_07 descend (-6.99, 0.03, 2.36)
+PASS JD1_BUILDING_TBD_07 bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_TBD_07 room (-0.97, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_07 room (5.12, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_07 exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_TBD_07 view restored
+PASS JD1_BUILDING_TBD_07 back to road
+JD1_BUILDING_TBD_08 approach ready ms=9.4 active=2 warm=False
+PASS JD1_BUILDING_TBD_08 road to door
+PASS JD1_BUILDING_TBD_08 collision and detail layers
+PASS JD1_BUILDING_TBD_08 stair clearance
+PASS JD1_BUILDING_TBD_08 closed (0.00, 0.05, -0.65)
+PASS JD1_BUILDING_TBD_08 enter (0.00, 0.03, 2.30)
+PASS JD1_BUILDING_TBD_08 lobby checkpoint
+PASS JD1_BUILDING_TBD_08 camera 12 angles
+PASS JD1_BUILDING_TBD_08 E close
+PASS JD1_BUILDING_TBD_08 closed inside
+PASS JD1_BUILDING_TBD_08 door clear view
+PASS JD1_BUILDING_TBD_08 1F room routes
+PASS JD1_BUILDING_TBD_08 hall stamp
+PASS JD1_BUILDING_TBD_08 ascend (-6.49, 4.08, 10.45)
+PASS JD1_BUILDING_TBD_08 landing (-4.39, 4.08, 4.29)
+PASS JD1_BUILDING_TBD_08 2F room routes
+PASS JD1_BUILDING_TBD_08 upstairs stamp
+PASS JD1_BUILDING_TBD_08 upper camera
+PASS JD1_BUILDING_TBD_08 upper room (-0.72, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_08 upper room (4.87, 4.08, 6.99)
+PASS JD1_BUILDING_TBD_08 descend (-6.49, 0.03, 2.36)
+PASS JD1_BUILDING_TBD_08 bottom turn (-0.04, 0.03, 2.32)
+PASS JD1_BUILDING_TBD_08 room (-0.72, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_08 room (4.87, 0.03, 7.00)
+PASS JD1_BUILDING_TBD_08 exit (0.00, -0.08, -4.83)
+PASS JD1_BUILDING_TBD_08 view restored
+PASS JD1_BUILDING_TBD_08 back to road
+JiedongNo1HighSchool_entry n=220 avgFPS=367.1 p95ms=6.09 maxms=10.61 loaded=4
+PASS JiedongNo1HighSchool continuous entry (0.00, 0.03, 2.31)
+JiedongNo1HighSchool_indoor n=240 avgFPS=488.9 p95ms=2.41 maxms=3.20 loaded=4
+PASS JiedongNo1HighSchool F check-in
+PASS JiedongNo1HighSchool fantasy arena
+PASS JiedongNo1HighSchool arena return and saved stamp
+PASS JiedongNo1HighSchool F sports modal
+PASS JiedongNo1HighSchool badminton
+PASS JiedongNo1HighSchool match return
+PASS JiedongNo1HighSchool pilot outdoor interaction
+PASS JiedongNo1HighSchool pilot career scene
+PASS JiedongNo1HighSchool pilot return with stamp
+PASS JiedongNo1HighSchool police outdoor interaction
+PASS JiedongNo1HighSchool police career scene
+PASS JiedongNo1HighSchool police return with stamp
+PASS GuangdongPoliceCollege_Jiahe walk
+PASS GuangdongPoliceCollege_Jiahe menu and game totals 9/9
+PASS GuangdongPoliceCollege_Jiahe public scope and stamps
+GuangdongPoliceCollege_Jiahe_outdoor n=160 avgFPS=403.7 p95ms=4.49 maxms=5.07 loaded=2
+PASS GuangdongPoliceCollege_Jiahe last map page
+PASS GuangdongPoliceCollege_Jiahe indoor map link
+PASS GuangdongPoliceCollege_Jiahe map to indoor court
+PASS GuangdongPoliceCollege_Jiahe switch guide to pilot
+PASS GuangdongPoliceCollege_Jiahe switch guide to police
+PASS GuangdongPoliceCollege_Jiahe return to indoor guide
+PASS GuangdongPoliceCollege_Jiahe movement after map
+JH_OPEN_HOUSE approach ready ms=2.2 active=2 warm=True
+PASS JH_OPEN_HOUSE road to door
+PASS JH_OPEN_HOUSE collision and detail layers
+PASS JH_OPEN_HOUSE stair clearance
+PASS JH_OPEN_HOUSE closed (0.02, 0.05, -0.65)
+PASS JH_OPEN_HOUSE enter (0.00, 0.03, 2.30)
+PASS JH_OPEN_HOUSE lobby checkpoint
+PASS JH_OPEN_HOUSE camera 12 angles
+PASS JH_OPEN_HOUSE E close
+PASS JH_OPEN_HOUSE closed inside
+PASS JH_OPEN_HOUSE door clear view
+PASS JH_OPEN_HOUSE 1F room routes
+PASS GuangdongPoliceCollege_Jiahe directory pages
+PASS GuangdongPoliceCollege_Jiahe room guide
+PASS GuangdongPoliceCollege_Jiahe stop guide
+PASS JH_OPEN_HOUSE ascend (-9.99, 4.08, 10.45)
+PASS JH_OPEN_HOUSE landing (-7.89, 4.08, 4.29)
+PASS JH_OPEN_HOUSE 2F room routes
+PASS GuangdongPoliceCollege_Jiahe indoor M map
+PASS GuangdongPoliceCollege_Jiahe indoor P photo
+PASS JH_OPEN_HOUSE upstairs stamp
+PASS JH_OPEN_HOUSE upper camera
+PASS JH_OPEN_HOUSE upper room (-2.07, 4.08, 6.99)
+PASS JH_OPEN_HOUSE upper room (7.02, 4.08, 6.99)
+PASS JH_OPEN_HOUSE descend (-9.99, 0.03, 2.36)
+PASS JH_OPEN_HOUSE bottom turn (-0.04, 0.03, 2.32)
+PASS JH_OPEN_HOUSE room (-2.06, 0.03, 7.00)
+PASS JH_OPEN_HOUSE room (7.02, 0.03, 7.00)
+PASS JH_OPEN_HOUSE exit (0.00, -0.08, -4.83)
+PASS JH_OPEN_HOUSE view restored
+PASS JH_OPEN_HOUSE back to road
+JH_MATCH_PAVILION approach ready ms=2.3 active=2 warm=True
+PASS JH_MATCH_PAVILION road to door
+PASS JH_MATCH_PAVILION collision and detail layers
+PASS JH_MATCH_PAVILION closed (-0.02, 0.05, -0.65)
+PASS JH_MATCH_PAVILION enter (0.00, 0.03, 2.30)
+PASS JH_MATCH_PAVILION lobby checkpoint
+PASS JH_MATCH_PAVILION camera 12 angles
+PASS JH_MATCH_PAVILION E close
+PASS JH_MATCH_PAVILION closed inside
+PASS JH_MATCH_PAVILION door clear view
+PASS JH_MATCH_PAVILION hall stamp
+PASS JH_MATCH_PAVILION activity
+PASS JH_MATCH_PAVILION exit (0.00, -0.08, -4.83)
+PASS JH_MATCH_PAVILION view restored
+PASS JH_MATCH_PAVILION back to road
+GuangdongPoliceCollege_Jiahe_entry n=220 avgFPS=381.4 p95ms=3.60 maxms=4.64 loaded=2
+PASS GuangdongPoliceCollege_Jiahe continuous entry (0.00, 0.03, 2.31)
+GuangdongPoliceCollege_Jiahe_indoor n=240 avgFPS=436.9 p95ms=2.77 maxms=3.87 loaded=2
+PASS GuangdongPoliceCollege_Jiahe F check-in
+PASS GuangdongPoliceCollege_Jiahe fantasy arena
+PASS GuangdongPoliceCollege_Jiahe arena return and saved stamp
+PASS GuangdongPoliceCollege_Jiahe F sports modal
+PASS GuangdongPoliceCollege_Jiahe badminton
+PASS GuangdongPoliceCollege_Jiahe match return
+PASS GuangdongPoliceCollege_Jiahe pilot outdoor interaction
+PASS GuangdongPoliceCollege_Jiahe pilot career scene
+PASS GuangdongPoliceCollege_Jiahe pilot return with stamp
+PASS GuangdongPoliceCollege_Jiahe police outdoor interaction
+PASS GuangdongPoliceCollege_Jiahe police career scene
+PASS GuangdongPoliceCollege_Jiahe police return with stamp
+PASS GuangdongPoliceCollege_Binjiang walk
+PASS GuangdongPoliceCollege_Binjiang menu and game totals 8/8
+PASS GuangdongPoliceCollege_Binjiang public scope and stamps
+GuangdongPoliceCollege_Binjiang_outdoor n=160 avgFPS=382.9 p95ms=6.03 maxms=6.83 loaded=1
+PASS GuangdongPoliceCollege_Binjiang last map page
+PASS GuangdongPoliceCollege_Binjiang indoor map link
+PASS GuangdongPoliceCollege_Binjiang map to indoor court
+PASS GuangdongPoliceCollege_Binjiang switch guide to pilot
+PASS GuangdongPoliceCollege_Binjiang switch guide to police
+PASS GuangdongPoliceCollege_Binjiang return to indoor guide
+PASS GuangdongPoliceCollege_Binjiang movement after map
+BJ_OPEN_HOUSE approach ready ms=1.9 active=1 warm=True
+PASS BJ_OPEN_HOUSE road to door
+PASS BJ_OPEN_HOUSE collision and detail layers
+PASS BJ_OPEN_HOUSE stair clearance
+PASS BJ_OPEN_HOUSE closed (-0.03, 0.06, -0.65)
+PASS BJ_OPEN_HOUSE enter (0.00, 0.03, 2.30)
+PASS BJ_OPEN_HOUSE lobby checkpoint
+PASS BJ_OPEN_HOUSE camera 12 angles
+PASS BJ_OPEN_HOUSE E close
+PASS BJ_OPEN_HOUSE closed inside
+PASS BJ_OPEN_HOUSE door clear view
+PASS BJ_OPEN_HOUSE 1F room routes
+PASS GuangdongPoliceCollege_Binjiang directory pages
+PASS GuangdongPoliceCollege_Binjiang room guide
+PASS GuangdongPoliceCollege_Binjiang stop guide
+PASS BJ_OPEN_HOUSE ascend (-9.99, 4.08, 10.45)
+PASS BJ_OPEN_HOUSE landing (-7.89, 4.08, 4.29)
+PASS BJ_OPEN_HOUSE 2F room routes
+PASS GuangdongPoliceCollege_Binjiang indoor M map
+PASS GuangdongPoliceCollege_Binjiang indoor P photo
+PASS BJ_OPEN_HOUSE upstairs stamp
+PASS BJ_OPEN_HOUSE upper camera
+PASS BJ_OPEN_HOUSE upper room (-2.85, 4.08, 6.99)
+PASS BJ_OPEN_HOUSE upper room (6.24, 4.08, 6.99)
+PASS BJ_OPEN_HOUSE descend (-9.99, 0.03, 2.36)
+PASS BJ_OPEN_HOUSE bottom turn (-0.04, 0.03, 2.32)
+PASS BJ_OPEN_HOUSE room (-2.85, 0.03, 7.00)
+PASS BJ_OPEN_HOUSE room (6.24, 0.03, 7.00)
+PASS BJ_OPEN_HOUSE exit (0.00, -0.08, -4.83)
+PASS BJ_OPEN_HOUSE view restored
+PASS BJ_OPEN_HOUSE back to road
+BJ_MATCH_PAVILION approach ready ms=7.0 active=2 warm=False
+PASS BJ_MATCH_PAVILION road to door
+PASS BJ_MATCH_PAVILION collision and detail layers
+PASS BJ_MATCH_PAVILION closed (0.00, 0.05, -0.65)
+PASS BJ_MATCH_PAVILION enter (0.00, 0.03, 2.30)
+PASS BJ_MATCH_PAVILION lobby checkpoint
+PASS BJ_MATCH_PAVILION camera 12 angles
+PASS BJ_MATCH_PAVILION E close
+PASS BJ_MATCH_PAVILION closed inside
+PASS BJ_MATCH_PAVILION door clear view
+PASS BJ_MATCH_PAVILION hall stamp
+PASS BJ_MATCH_PAVILION activity
+PASS BJ_MATCH_PAVILION exit (0.00, -0.08, -4.83)
+PASS BJ_MATCH_PAVILION view restored
+PASS BJ_MATCH_PAVILION back to road
+GuangdongPoliceCollege_Binjiang_entry n=220 avgFPS=440.9 p95ms=2.76 maxms=3.49 loaded=2
+PASS GuangdongPoliceCollege_Binjiang continuous entry (0.00, 0.03, 2.31)
+GuangdongPoliceCollege_Binjiang_indoor n=240 avgFPS=489.0 p95ms=2.81 maxms=3.38 loaded=2
+PASS GuangdongPoliceCollege_Binjiang F check-in
+PASS GuangdongPoliceCollege_Binjiang fantasy arena
+PASS GuangdongPoliceCollege_Binjiang arena return and saved stamp
+PASS GuangdongPoliceCollege_Binjiang F sports modal
+PASS GuangdongPoliceCollege_Binjiang badminton
+PASS GuangdongPoliceCollege_Binjiang match return
+PASS GuangdongPoliceCollege_Binjiang pilot outdoor interaction
+PASS GuangdongPoliceCollege_Binjiang pilot career scene
+PASS GuangdongPoliceCollege_Binjiang pilot return with stamp
+PASS GuangdongPoliceCollege_Binjiang police outdoor interaction
+PASS GuangdongPoliceCollege_Binjiang police career scene
+PASS GuangdongPoliceCollege_Binjiang police return with stamp
+PASS JieyangZhenliMiddleSchool walk
+PASS JieyangZhenliMiddleSchool menu and game totals 13/13
+PASS JieyangZhenliMiddleSchool public scope and stamps
+JieyangZhenliMiddleSchool_outdoor n=160 avgFPS=502.6 p95ms=2.61 maxms=3.53 loaded=3
+PASS JieyangZhenliMiddleSchool last map page
+PASS JieyangZhenliMiddleSchool indoor map link
+PASS JieyangZhenliMiddleSchool map to indoor court
+PASS JieyangZhenliMiddleSchool switch guide to pilot
+PASS JieyangZhenliMiddleSchool switch guide to police
+PASS JieyangZhenliMiddleSchool return to indoor guide
+PASS JieyangZhenliMiddleSchool movement after map
+ZL_BUILDING_TBD_01 approach ready ms=1.9 active=3 warm=True
+PASS ZL_BUILDING_TBD_01 road to door
+PASS ZL_BUILDING_TBD_01 collision and detail layers
+PASS ZL_BUILDING_TBD_01 stair clearance
+PASS ZL_BUILDING_TBD_01 closed (0.01, 0.05, -0.65)
+PASS ZL_BUILDING_TBD_01 enter (0.00, 0.03, 2.30)
+PASS ZL_BUILDING_TBD_01 lobby checkpoint
+PASS ZL_BUILDING_TBD_01 camera 12 angles
+PASS ZL_BUILDING_TBD_01 E close
+PASS ZL_BUILDING_TBD_01 closed inside
+PASS ZL_BUILDING_TBD_01 door clear view
+PASS ZL_BUILDING_TBD_01 1F room routes
+PASS JieyangZhenliMiddleSchool directory pages
+PASS JieyangZhenliMiddleSchool room guide
+PASS JieyangZhenliMiddleSchool stop guide
+PASS ZL_BUILDING_TBD_01 ascend (-6.49, 4.08, 10.45)
+PASS ZL_BUILDING_TBD_01 landing (-4.39, 4.08, 4.29)
+PASS ZL_BUILDING_TBD_01 2F room routes
+PASS JieyangZhenliMiddleSchool indoor M map
+PASS JieyangZhenliMiddleSchool indoor P photo
+PASS ZL_BUILDING_TBD_01 upstairs stamp
+PASS ZL_BUILDING_TBD_01 upper camera
+PASS ZL_BUILDING_TBD_01 upper room (-0.72, 4.08, 6.99)
+PASS ZL_BUILDING_TBD_01 upper room (4.87, 4.08, 6.99)
+PASS ZL_BUILDING_TBD_01 descend (-6.49, 0.03, 2.36)
+PASS ZL_BUILDING_TBD_01 bottom turn (-0.04, 0.03, 2.32)
+PASS ZL_BUILDING_TBD_01 room (-0.72, 0.03, 7.00)
+PASS ZL_BUILDING_TBD_01 room (4.87, 0.03, 7.00)
+PASS ZL_BUILDING_TBD_01 exit (0.00, -0.08, -4.83)
+PASS ZL_BUILDING_TBD_01 view restored
+PASS ZL_BUILDING_TBD_01 back to road
+ZL_BUILDING_TBD_02 approach ready ms=5.9 active=2 warm=False
+PASS ZL_BUILDING_TBD_02 road to door
+PASS ZL_BUILDING_TBD_02 collision and detail layers
+PASS ZL_BUILDING_TBD_02 stair clearance
+PASS ZL_BUILDING_TBD_02 closed (0.04, 0.06, -0.65)
+PASS ZL_BUILDING_TBD_02 enter (0.00, 0.03, 2.30)
+PASS ZL_BUILDING_TBD_02 lobby checkpoint
+PASS ZL_BUILDING_TBD_02 camera 12 angles
+PASS ZL_BUILDING_TBD_02 E close
+PASS ZL_BUILDING_TBD_02 closed inside
+PASS ZL_BUILDING_TBD_02 door clear view
+PASS ZL_BUILDING_TBD_02 1F room routes
+PASS ZL_BUILDING_TBD_02 hall stamp
+PASS ZL_BUILDING_TBD_02 ascend (-12.49, 4.08, 10.45)
+PASS ZL_BUILDING_TBD_02 landing (-10.39, 4.08, 4.29)
+PASS ZL_BUILDING_TBD_02 2F room routes
+PASS ZL_BUILDING_TBD_02 upstairs stamp
+PASS ZL_BUILDING_TBD_02 upper camera
+PASS ZL_BUILDING_TBD_02 upper room (-3.58, 4.08, 6.99)
+PASS ZL_BUILDING_TBD_02 upper room (8.01, 4.08, 6.99)
+PASS ZL_BUILDING_TBD_02 descend (-12.49, 0.03, 2.36)
+PASS ZL_BUILDING_TBD_02 bottom turn (-0.04, 0.03, 2.32)
+PASS ZL_BUILDING_TBD_02 room (-3.58, 0.03, 7.00)
+PASS ZL_BUILDING_TBD_02 room (8.01, 0.03, 7.00)
+PASS ZL_BUILDING_TBD_02 exit (0.00, -0.08, -4.83)
+PASS ZL_BUILDING_TBD_02 view restored
+PASS ZL_BUILDING_TBD_02 back to road
+ZL_MATCH_PAVILION approach ready ms=2.3 active=2 warm=True
+PASS ZL_MATCH_PAVILION road to door
+PASS ZL_MATCH_PAVILION collision and detail layers
+PASS ZL_MATCH_PAVILION closed (-0.04, 0.05, -0.65)
+PASS ZL_MATCH_PAVILION enter (0.00, 0.03, 2.30)
+PASS ZL_MATCH_PAVILION lobby checkpoint
+PASS ZL_MATCH_PAVILION camera 12 angles
+PASS ZL_MATCH_PAVILION E close
+PASS ZL_MATCH_PAVILION closed inside
+PASS ZL_MATCH_PAVILION door clear view
+PASS ZL_MATCH_PAVILION hall stamp
+PASS ZL_MATCH_PAVILION activity
+PASS ZL_MATCH_PAVILION exit (0.00, -0.08, -4.83)
+PASS ZL_MATCH_PAVILION view restored
+PASS ZL_MATCH_PAVILION back to road
+ZL_BUILDING_TBD_03 approach ready ms=2.5 active=4 warm=True
+PASS ZL_BUILDING_TBD_03 road to door
+PASS ZL_BUILDING_TBD_03 collision and detail layers
+PASS ZL_BUILDING_TBD_03 stair clearance
+PASS ZL_BUILDING_TBD_03 closed (0.01, 0.06, -0.65)
+PASS ZL_BUILDING_TBD_03 enter (0.00, 0.03, 2.30)
+PASS ZL_BUILDING_TBD_03 lobby checkpoint
+PASS ZL_BUILDING_TBD_03 camera 12 angles
+PASS ZL_BUILDING_TBD_03 E close
+PASS ZL_BUILDING_TBD_03 closed inside
+PASS ZL_BUILDING_TBD_03 door clear view
+PASS ZL_BUILDING_TBD_03 1F room routes
+PASS ZL_BUILDING_TBD_03 hall stamp
+PASS ZL_BUILDING_TBD_03 ascend (-6.99, 4.08, 10.45)
+PASS ZL_BUILDING_TBD_03 landing (-4.89, 4.08, 4.29)
+PASS ZL_BUILDING_TBD_03 2F room routes
+PASS ZL_BUILDING_TBD_03 upstairs stamp
+PASS ZL_BUILDING_TBD_03 upper camera
+PASS ZL_BUILDING_TBD_03 upper room (-0.97, 4.08, 6.99)
+PASS ZL_BUILDING_TBD_03 upper room (5.12, 4.08, 6.99)
+PASS ZL_BUILDING_TBD_03 descend (-6.99, 0.03, 2.36)
+PASS ZL_BUILDING_TBD_03 bottom turn (-0.04, 0.03, 2.32)
+PASS ZL_BUILDING_TBD_03 room (-0.97, 0.03, 7.00)
+PASS ZL_BUILDING_TBD_03 room (5.12, 0.03, 7.00)
+PASS ZL_BUILDING_TBD_03 exit (0.00, -0.08, -4.83)
+PASS ZL_BUILDING_TBD_03 view restored
+PASS ZL_BUILDING_TBD_03 back to road
+ZL_BUILDING_TBD_04 approach ready ms=2.5 active=4 warm=True
+PASS ZL_BUILDING_TBD_04 road to door
+PASS ZL_BUILDING_TBD_04 collision and detail layers
+PASS ZL_BUILDING_TBD_04 closed (-0.04, 0.06, -0.65)
+PASS ZL_BUILDING_TBD_04 enter (0.00, 0.03, 2.30)
+PASS ZL_BUILDING_TBD_04 lobby checkpoint
+PASS ZL_BUILDING_TBD_04 camera 12 angles
+PASS ZL_BUILDING_TBD_04 E close
+PASS ZL_BUILDING_TBD_04 closed inside
+PASS ZL_BUILDING_TBD_04 door clear view
+PASS ZL_BUILDING_TBD_04 1F room routes
+PASS ZL_BUILDING_TBD_04 hall stamp
+PASS ZL_BUILDING_TBD_04 gallery guide
+PASS ZL_BUILDING_TBD_04 zone 就餐区
+PASS ZL_BUILDING_TBD_04 zone 取餐与回收
+PASS ZL_BUILDING_TBD_04 exit (0.00, -0.08, -4.83)
+PASS ZL_BUILDING_TBD_04 view restored
+PASS ZL_BUILDING_TBD_04 back to road
+JieyangZhenliMiddleSchool_entry n=220 avgFPS=485.9 p95ms=2.45 maxms=2.97 loaded=3
+PASS JieyangZhenliMiddleSchool continuous entry (0.00, 0.03, 2.31)
+JieyangZhenliMiddleSchool_indoor n=240 avgFPS=569.7 p95ms=2.07 maxms=2.46 loaded=3
+PASS JieyangZhenliMiddleSchool F check-in
+PASS JieyangZhenliMiddleSchool fantasy arena
+PASS JieyangZhenliMiddleSchool arena return and saved stamp
+PASS JieyangZhenliMiddleSchool F sports modal
+PASS JieyangZhenliMiddleSchool badminton
+PASS JieyangZhenliMiddleSchool match return
+PASS JieyangZhenliMiddleSchool pilot outdoor interaction
+PASS JieyangZhenliMiddleSchool pilot career scene
+PASS JieyangZhenliMiddleSchool pilot return with stamp
+PASS JieyangZhenliMiddleSchool police outdoor interaction
+PASS JieyangZhenliMiddleSchool police career scene
+PASS JieyangZhenliMiddleSchool police return with stamp
+PASS PuningChaosShiHighSchool walk
+PASS PuningChaosShiHighSchool menu and game totals 14/14
+PASS PuningChaosShiHighSchool public scope and stamps
+PuningChaosShiHighSchool_outdoor n=160 avgFPS=540.3 p95ms=2.19 maxms=2.62 loaded=1
+PASS PuningChaosShiHighSchool last map page
+PASS PuningChaosShiHighSchool indoor map link
+PASS PuningChaosShiHighSchool map to indoor court
+PASS PuningChaosShiHighSchool switch guide to pilot
+PASS PuningChaosShiHighSchool switch guide to police
+PASS PuningChaosShiHighSchool return to indoor guide
+PASS PuningChaosShiHighSchool movement after map
+PNCS_BUILDING_TBD_01 approach ready ms=2.1 active=1 warm=True
+PASS PNCS_BUILDING_TBD_01 road to door
+PASS PNCS_BUILDING_TBD_01 collision and detail layers
+PASS PNCS_BUILDING_TBD_01 stair clearance
+PASS PNCS_BUILDING_TBD_01 closed (0.04, 0.05, -0.65)
+PASS PNCS_BUILDING_TBD_01 enter (0.00, 0.03, 2.30)
+PASS PNCS_BUILDING_TBD_01 lobby checkpoint
+PASS PNCS_BUILDING_TBD_01 camera 12 angles
+PASS PNCS_BUILDING_TBD_01 E close
+PASS PNCS_BUILDING_TBD_01 closed inside
+PASS PNCS_BUILDING_TBD_01 door clear view
+PASS PNCS_BUILDING_TBD_01 1F room routes
+PASS PuningChaosShiHighSchool directory pages
+PASS PuningChaosShiHighSchool room guide
+PASS PuningChaosShiHighSchool stop guide
+PASS PNCS_BUILDING_TBD_01 ascend (-9.99, 4.08, 10.45)
+PASS PNCS_BUILDING_TBD_01 landing (-7.89, 4.08, 4.29)
+PASS PNCS_BUILDING_TBD_01 2F room routes
+PASS PuningChaosShiHighSchool indoor M map
+PASS PuningChaosShiHighSchool indoor P photo
+PASS PNCS_BUILDING_TBD_01 upstairs stamp
+PASS PNCS_BUILDING_TBD_01 upper camera
+PASS PNCS_BUILDING_TBD_01 upper room (-2.68, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_01 upper room (6.41, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_01 descend (-9.99, 0.03, 2.36)
+PASS PNCS_BUILDING_TBD_01 bottom turn (-0.04, 0.03, 2.32)
+PASS PNCS_BUILDING_TBD_01 room (-2.67, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_01 room (6.41, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_01 exit (0.00, -0.08, -4.83)
+PASS PNCS_BUILDING_TBD_01 view restored
+PASS PNCS_BUILDING_TBD_01 back to road
+PNCS_BUILDING_TBD_02 approach ready ms=2.3 active=2 warm=True
+PASS PNCS_BUILDING_TBD_02 road to door
+PASS PNCS_BUILDING_TBD_02 collision and detail layers
+PASS PNCS_BUILDING_TBD_02 stair clearance
+PASS PNCS_BUILDING_TBD_02 closed (0.02, 0.05, -0.65)
+PASS PNCS_BUILDING_TBD_02 enter (0.00, 0.03, 2.30)
+PASS PNCS_BUILDING_TBD_02 lobby checkpoint
+PASS PNCS_BUILDING_TBD_02 camera 12 angles
+PASS PNCS_BUILDING_TBD_02 E close
+PASS PNCS_BUILDING_TBD_02 closed inside
+PASS PNCS_BUILDING_TBD_02 door clear view
+PASS PNCS_BUILDING_TBD_02 1F room routes
+PASS PNCS_BUILDING_TBD_02 hall stamp
+PASS PNCS_BUILDING_TBD_02 ascend (-9.99, 4.08, 10.45)
+PASS PNCS_BUILDING_TBD_02 landing (-7.89, 4.08, 4.29)
+PASS PNCS_BUILDING_TBD_02 2F room routes
+PASS PNCS_BUILDING_TBD_02 upstairs stamp
+PASS PNCS_BUILDING_TBD_02 upper camera
+PASS PNCS_BUILDING_TBD_02 upper room (-2.68, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_02 upper room (6.41, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_02 descend (-9.99, 0.03, 2.36)
+PASS PNCS_BUILDING_TBD_02 bottom turn (-0.04, 0.03, 2.32)
+PASS PNCS_BUILDING_TBD_02 room (-2.67, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_02 room (6.41, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_02 exit (0.00, -0.08, -4.83)
+PASS PNCS_BUILDING_TBD_02 view restored
+PASS PNCS_BUILDING_TBD_02 back to road
+PNCS_BUILDING_TBD_03 approach ready ms=11.5 active=2 warm=False
+PASS PNCS_BUILDING_TBD_03 road to door
+PASS PNCS_BUILDING_TBD_03 collision and detail layers
+PASS PNCS_BUILDING_TBD_03 closed (0.02, 0.05, -0.65)
+PASS PNCS_BUILDING_TBD_03 enter (0.00, 0.03, 2.30)
+PASS PNCS_BUILDING_TBD_03 lobby checkpoint
+PASS PNCS_BUILDING_TBD_03 camera 12 angles
+PASS PNCS_BUILDING_TBD_03 E close
+PASS PNCS_BUILDING_TBD_03 closed inside
+PASS PNCS_BUILDING_TBD_03 door clear view
+PASS PNCS_BUILDING_TBD_03 1F room routes
+PASS PNCS_BUILDING_TBD_03 hall stamp
+PASS PNCS_BUILDING_TBD_03 canteen guide
+PASS PNCS_BUILDING_TBD_03 wing in (-16.83, 0.13, 8.17)
+PASS PNCS_BUILDING_TBD_03 counter or stage (-16.83, 0.13, 25.57)
+PASS PNCS_BUILDING_TBD_03 return from wing (-0.04, 0.03, 3.49)
+PASS PNCS_BUILDING_TBD_03 wing in (16.83, 0.13, 8.17)
+PASS PNCS_BUILDING_TBD_03 counter or stage (16.83, 0.80, 25.09)
+PASS PNCS_BUILDING_TBD_03 return from wing (0.04, 0.03, 3.49)
+PASS PNCS_BUILDING_TBD_03 activity
+PASS PNCS_BUILDING_TBD_03 exit (0.00, -0.08, -4.83)
+PASS PNCS_BUILDING_TBD_03 view restored
+PASS PNCS_BUILDING_TBD_03 back to road
+PNCS_BUILDING_TBD_04 approach ready ms=2.3 active=2 warm=True
+PASS PNCS_BUILDING_TBD_04 road to door
+PASS PNCS_BUILDING_TBD_04 collision and detail layers
+PASS PNCS_BUILDING_TBD_04 stair clearance
+PASS PNCS_BUILDING_TBD_04 closed (0.02, 0.05, -0.65)
+PASS PNCS_BUILDING_TBD_04 enter (0.00, 0.03, 2.30)
+PASS PNCS_BUILDING_TBD_04 lobby checkpoint
+PASS PNCS_BUILDING_TBD_04 camera 12 angles
+PASS PNCS_BUILDING_TBD_04 E close
+PASS PNCS_BUILDING_TBD_04 closed inside
+PASS PNCS_BUILDING_TBD_04 door clear view
+PASS PNCS_BUILDING_TBD_04 1F room routes
+PASS PNCS_BUILDING_TBD_04 hall stamp
+PASS PNCS_BUILDING_TBD_04 ascend (-7.99, 4.08, 10.45)
+PASS PNCS_BUILDING_TBD_04 landing (-5.89, 4.08, 4.29)
+PASS PNCS_BUILDING_TBD_04 2F room routes
+PASS PNCS_BUILDING_TBD_04 upstairs stamp
+PASS PNCS_BUILDING_TBD_04 upper camera
+PASS PNCS_BUILDING_TBD_04 upper room (-1.47, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_04 upper room (5.62, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_04 descend (-7.99, 0.03, 2.36)
+PASS PNCS_BUILDING_TBD_04 bottom turn (-0.04, 0.03, 2.32)
+PASS PNCS_BUILDING_TBD_04 room (-1.47, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_04 room (5.62, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_04 exit (0.00, -0.08, -4.83)
+PASS PNCS_BUILDING_TBD_04 view restored
+PASS PNCS_BUILDING_TBD_04 back to road
+PNCS_BUILDING_TBD_05 approach ready ms=5.2 active=3 warm=False
+PASS PNCS_BUILDING_TBD_05 road to door
+PASS PNCS_BUILDING_TBD_05 collision and detail layers
+PASS PNCS_BUILDING_TBD_05 stair clearance
+PASS PNCS_BUILDING_TBD_05 closed (0.04, 0.05, -0.65)
+PASS PNCS_BUILDING_TBD_05 enter (0.00, 0.03, 2.30)
+PASS PNCS_BUILDING_TBD_05 lobby checkpoint
+PASS PNCS_BUILDING_TBD_05 camera 12 angles
+PASS PNCS_BUILDING_TBD_05 E close
+PASS PNCS_BUILDING_TBD_05 closed inside
+PASS PNCS_BUILDING_TBD_05 door clear view
+PASS PNCS_BUILDING_TBD_05 1F room routes
+PASS PNCS_BUILDING_TBD_05 hall stamp
+PASS PNCS_BUILDING_TBD_05 ascend (-7.99, 4.08, 10.45)
+PASS PNCS_BUILDING_TBD_05 landing (-5.89, 4.08, 4.29)
+PASS PNCS_BUILDING_TBD_05 2F room routes
+PASS PNCS_BUILDING_TBD_05 upstairs stamp
+PASS PNCS_BUILDING_TBD_05 upper camera
+PASS PNCS_BUILDING_TBD_05 upper room (-1.47, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_05 upper room (5.62, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_05 descend (-7.99, 0.03, 2.36)
+PASS PNCS_BUILDING_TBD_05 bottom turn (-0.04, 0.03, 2.32)
+PASS PNCS_BUILDING_TBD_05 room (-1.47, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_05 room (5.62, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_05 exit (0.00, -0.08, -4.83)
+PASS PNCS_BUILDING_TBD_05 view restored
+PASS PNCS_BUILDING_TBD_05 back to road
+PNCS_BUILDING_TBD_06 approach ready ms=8.6 active=2 warm=False
+PASS PNCS_BUILDING_TBD_06 road to door
+PASS PNCS_BUILDING_TBD_06 collision and detail layers
+PASS PNCS_BUILDING_TBD_06 stair clearance
+PASS PNCS_BUILDING_TBD_06 closed (-0.01, 0.05, -0.65)
+PASS PNCS_BUILDING_TBD_06 enter (0.00, 0.03, 2.30)
+PASS PNCS_BUILDING_TBD_06 lobby checkpoint
+PASS PNCS_BUILDING_TBD_06 camera 12 angles
+PASS PNCS_BUILDING_TBD_06 E close
+PASS PNCS_BUILDING_TBD_06 closed inside
+PASS PNCS_BUILDING_TBD_06 door clear view
+PASS PNCS_BUILDING_TBD_06 1F room routes
+PASS PNCS_BUILDING_TBD_06 hall stamp
+PASS PNCS_BUILDING_TBD_06 ascend (-7.99, 4.08, 10.45)
+PASS PNCS_BUILDING_TBD_06 landing (-5.89, 4.08, 4.29)
+PASS PNCS_BUILDING_TBD_06 2F room routes
+PASS PNCS_BUILDING_TBD_06 upstairs stamp
+PASS PNCS_BUILDING_TBD_06 upper camera
+PASS PNCS_BUILDING_TBD_06 upper room (-1.47, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_06 upper room (5.62, 4.08, 6.99)
+PASS PNCS_BUILDING_TBD_06 descend (-7.99, 0.03, 2.36)
+PASS PNCS_BUILDING_TBD_06 bottom turn (-0.04, 0.03, 2.32)
+PASS PNCS_BUILDING_TBD_06 room (-1.47, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_06 room (5.62, 0.03, 7.00)
+PASS PNCS_BUILDING_TBD_06 exit (0.00, -0.08, -4.83)
+PASS PNCS_BUILDING_TBD_06 view restored
+PASS PNCS_BUILDING_TBD_06 back to road
+PuningChaosShiHighSchool_entry n=220 avgFPS=444.2 p95ms=2.65 maxms=9.10 loaded=2
+PASS PuningChaosShiHighSchool continuous entry (0.00, 0.03, 2.31)
+PuningChaosShiHighSchool_indoor n=240 avgFPS=537.5 p95ms=2.18 maxms=2.56 loaded=2
+PASS PuningChaosShiHighSchool F check-in
+PASS PuningChaosShiHighSchool fantasy arena
+PASS PuningChaosShiHighSchool arena return and saved stamp
+PASS PuningChaosShiHighSchool F sports modal
+PASS PuningChaosShiHighSchool badminton
+PASS PuningChaosShiHighSchool match return
+PASS PuningChaosShiHighSchool pilot outdoor interaction
+PASS PuningChaosShiHighSchool pilot career scene
+PASS PuningChaosShiHighSchool pilot return with stamp
+PASS PuningChaosShiHighSchool police outdoor interaction
+PASS PuningChaosShiHighSchool police career scene
+PASS PuningChaosShiHighSchool police return with stamp
+DONE checks=2247 failures=0

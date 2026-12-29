@@ -1,0 +1,439 @@
+﻿﻿=== Toto Run (Toto 快跑) Core C# Simulation Test Suite ===
+[PASS] Real Haizhu campus buildings loaded (59 buildings)
+[PASS] Real Haizhu campus roads loaded (15 roads)
+[PASS] SW Gate & North Gate loaded (3 gates)
+[PASS] Campus loop length in 1-3 km range (1534.7 m)
+[PASS] C# RoutePath min building clearance >= 7.0 m (7.32 m (nearest HZ_BUILDING_FACULTY_E05))
+[PASS] C# RoutePath 100% inside campus boundary (0 outside samples)
+[PASS] All 7 campus zones traversed along route (7/7 zones)
+[PASS] Jiedong No.1 CampusId verified (JiedongNo1HighSchool)
+[PASS] Jiedong No.1 campus buildings loaded (20 buildings)
+[PASS] Jiedong No.1 internal roads loaded (8 roads)
+[PASS] Jiedong No.1 South & West gates loaded (2 gates)
+[PASS] Jiedong No.1 loop length valid (991.6 m)
+[PASS] Jiedong No.1 C# RoutePath min building clearance >= 7.0 m (7.80 m (nearest JD1_BUILDING_TBD_11))
+[PASS] Jiedong No.1 RoutePath 100% inside campus boundary (0 outside samples)
+[PASS] All 7 authentic Jiedong No.1 zone labels traversed (7/7 zones)
+[PASS] 10-minute Jiedong No.1 reflex-bot run survived 0 deaths (distance=11651 m (~11.7 laps))
+[PASS] v1 Haizhu save migrates cleanly to v3 6-map schema without data loss
+[PASS] Switching active map to JiedongNo1HighSchool succeeds
+[PASS] Per-map high scores and selected map persist across reload
+[PASS] GuangdongPoliceCollege_Jiahe CampusId verified (广东警官学院嘉禾校区)
+[PASS] GuangdongPoliceCollege_Jiahe buildings loaded (22 buildings)
+[PASS] GuangdongPoliceCollege_Jiahe gate & closed route loaded (2205.4 m)
+[PASS] GuangdongPoliceCollege_Jiahe min building clearance >= 7 m (8.56 m (nearest GPJ_BUILDING_TBD_07))
+[PASS] GuangdongPoliceCollege_Jiahe route 100% inside campus boundary (0 outside)
+[PASS] GuangdongPoliceCollege_Jiahe 5-minute reflex-bot run survived 0 deaths (distance=4962 m, policeTheme=True)
+[PASS] GuangdongPoliceCollege_Binjiang CampusId verified (广东警官学院滨江校区)
+[PASS] GuangdongPoliceCollege_Binjiang buildings loaded (29 buildings)
+[PASS] GuangdongPoliceCollege_Binjiang gate & closed route loaded (797.5 m)
+[PASS] GuangdongPoliceCollege_Binjiang min building clearance >= 5.5 m (5.81 m (nearest GPB_BUILDING_TBD_28))
+[PASS] GuangdongPoliceCollege_Binjiang route 100% inside campus boundary (0 outside)
+[PASS] GuangdongPoliceCollege_Binjiang 5-minute reflex-bot run survived 0 deaths (distance=4962 m, policeTheme=True)
+[PASS] JieyangZhenliMiddleSchool CampusId verified (揭阳市真理中学主校区)
+[PASS] JieyangZhenliMiddleSchool buildings loaded (4 buildings)
+[PASS] JieyangZhenliMiddleSchool gate & closed route loaded (263.0 m)
+[PASS] JieyangZhenliMiddleSchool min building clearance >= 6 m (6.14 m (nearest ZL_BUILDING_TBD_01))
+[PASS] JieyangZhenliMiddleSchool route 100% inside campus boundary (0 outside)
+[PASS] JieyangZhenliMiddleSchool 5-minute reflex-bot run survived 0 deaths (distance=4962 m, policeTheme=False)
+[PASS] PuningChaosShiHighSchool CampusId verified (普宁市潮实高级中学)
+[PASS] PuningChaosShiHighSchool buildings loaded (7 buildings)
+[PASS] PuningChaosShiHighSchool gate & closed route loaded (679.9 m)
+[PASS] PuningChaosShiHighSchool min building clearance >= 7 m (9.99 m (nearest PNCS_BUILDING_TBD_03))
+[PASS] PuningChaosShiHighSchool route 100% inside campus boundary (0 outside)
+[PASS] PuningChaosShiHighSchool 5-minute reflex-bot run survived 0 deaths (distance=4962 m, policeTheme=False)
+[PASS] First Jiahe landmark check-in returns true
+[PASS] Duplicate landmark check-in is idempotent
+[PASS] Zhenli motto wall check-in persisted
+[PASS] Save v3 explored landmarks & 5 walk camera settings survive restart
+[PASS] Badminton aerodynamic terminal velocity ~6.85 m/s (vy=-6.85)
+[PASS] Shuttlecock exhibits authentic high-drag deceleration (v0=32.0 -> vEnd=0.0)
+[PASS] Badminton rejects out-of-range swing
+[PASS] Badminton rewards sweet-spot timing
+[PASS] Badminton serve launches rally
+[PASS] Badminton AI obeys physical speed & court bounds without teleporting
+[PASS] Hong Quan 3-hit combo J->J->K deals damage & tracks combo (bossHp=512, maxCombo=3)
+[PASS] Minotaur attack displays >= 0.55s Warning telegraph (0.62s)
+[PASS] Timed Hong Quan Iron-Bridge Block parries with 0 damage
+[PASS] Automated Hong Quan fighter defeats Minotaur Boss across Phases 1->2->3 (score=10234, rank=S, maxCombo=8)
+[PASS] Save v3 migrates cleanly to current schema preserving Runner & Walk progress
+[PASS] Save v4 Badminton, HongQuan, outfits & custom keys persist without overwriting Runner/Walk
+[PASS] V2.2 Zhongkai Baiyun Campus JSON files exist
+[PASS] Zhongkai Baiyun CampusId exact match (ZhongkaiBaiyunCampus)
+[PASS] Zhongkai Baiyun buildings loaded (65 buildings)
+[PASS] Zhongkai Baiyun gates (Main & East Gate 1) loaded (3 gates)
+[PASS] Zhongkai Baiyun route 100% inside campus boundary
+[PASS] Zhongkai Baiyun route min building clearance >= 6.0m (10.44 m (nearest BY_BLDG_TBD_26))
+[PASS] 5-minute Zhongkai Baiyun reflex-bot survived 0 deaths (distance=4962 m)
+[PASS] All 7 campuses generate tiered Checkpoint Bosses + safe Badminton Activity Zones (61 total checkpoints)
+[PASS] ApplyBossConfig scales Final Boss HP cleanly to 650
+[PASS] Final Boss fastest warning still obeys fair >= 0.55s telegraph floor (0.550s)
+[PASS] Save v4 -> v5 migrates losslessly with Baiyun unlocked & legacy landmarks backfilled
+[PASS] First-clear checkpoint Boss grants full reward, marks defeat & unlocks Boss Codex
+[PASS] Repeat Boss clear grants reduced repeat reward (anti-farming)
+[PASS] Defeating all campus checkpoint Bosses triggers Campus Completion!
+[PASS] Save v5 Checkpoint/Boss/Codex data survives disk reload without touching Runner or Badminton
+[PASS] FlightPhysicsModel achieves aerodynamic liftoff, climb >= 45m & gear retraction (spd=26.2m/s, alt=45.1m)
+[PASS] Advanced flight mode unlocks steep roll beyond Assist cap (roll=85.0)
+[PASS] Flight Mission A (Takeoff Training) completes with high score (score=945, rank=S)
+[PASS] Flight Mission E (Smooth Landing) touches down & brakes cleanly (score=634, landing=38)
+[PASS] Police Mission F initializes on GDPolice Jiahe with patrol route & 3 civilians
+[PASS] Completing Patrol waypoints advances Mission F to Investigating
+[PASS] Collecting clues identifies suspect and advances Mission F to Chasing
+[PASS] Arresting surrendered suspect advances Mission F to ReturnToHQ with 0 false arrests
+[PASS] Returning to Police Training Center completes Mission F with Rank S (score=1000, rank=S, reward=180)
+[PASS] Innocent civilian arrest attempt is tracked & penalized
+[PASS] All 7 campuses place Pilot & Police fictional hubs strictly inside campus boundary
+[PASS] Save v5 -> v6 migrates losslessly without touching Runner, Badminton, or HongQuan
+[PASS] PilotSaveData unlocks skywing_jetliner & ace flight badges
+[PASS] PoliceSaveData records arrests, badges, accessories & titles
+[PASS] Save v6 Pilot & Police progress survives disk reload cleanly
+[PASS] V5 to V6 migration keeps outdoor stamps, race and sport data
+[PASS] GuangdongPoliceCollege_Binjiang BJ_OPEN_HOUSE_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] GuangdongPoliceCollege_Binjiang BJ_OPEN_HOUSE_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] GuangdongPoliceCollege_Binjiang BJ_MATCH_PAVILION_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] GuangdongPoliceCollege_Jiahe JH_OPEN_HOUSE_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] GuangdongPoliceCollege_Jiahe JH_OPEN_HOUSE_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] GuangdongPoliceCollege_Jiahe JH_MATCH_PAVILION_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGDAO_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGDAO_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGWEN_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGWEN_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_MATCH_PAVILION_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_SIYUAN_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_SIYUAN_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_KEJI_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_KEJI_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_DORM_ABC_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_DORM_ABC_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_AUDITORIUM_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_02_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_02_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_03_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_03_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_04_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_04_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_05_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_05_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_06_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_06_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_07_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_07_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_08_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_08_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_01_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_01_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_02_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_02_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_MATCH_PAVILION_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_03_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_03_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_04_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_01_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_01_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_02_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_02_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_03_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_04_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_04_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_05_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_05_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_06_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_06_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_LIBRARY_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_LIBRARY_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_01_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_01_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_GYM_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_YINGDONG_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_YINGDONG_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_CANTEEN_N_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_CANTEEN_N_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_07_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_07_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_08_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_08_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ART_COLLEGE_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ART_COLLEGE_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_MEMORIAL_HALL_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_MEMORIAL_HALL_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SCIENCE_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SCIENCE_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ADMIN_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ADMIN_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_BLDG_32_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_BLDG_32_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SIHEYUAN_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SIHEYUAN_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_02_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_02_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_CERAMICS_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZHKU_HAIZHU HZ_BUILDING_GUESTHOUSE_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIBRARY_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIBRARY_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TEACHING_D_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TEACHING_D_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_NEW_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_NEW_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_GYM_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_A_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_A_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_13_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_13_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_OLD_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_OLD_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIU_HALL_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIU_HALL_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_STUDENT_CENTER_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_STUDENT_CENTER_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_AUDITORIUM_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_B_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_B_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_ADMIN_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_ADMIN_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_07_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_07_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_08_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_08_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_09_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_09_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_10_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_10_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_11_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_11_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_12_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_12_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_14_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_14_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_15_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_15_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_16_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_16_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_17_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_17_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_18_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_18_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_19_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_19_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_20_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_20_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_21_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_21_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_22_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_22_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_26_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_26_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_28_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_28_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_30_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_30_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_33_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_33_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_35_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_35_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_36_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_36_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_01_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_01_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_02_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_02_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_11_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_11_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_12_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_12_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_16_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_16_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_18_PUBLIC_1 first stamp, repeat and boss reward
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_18_PUBLIC_2 first stamp, repeat and boss reward
+[PASS] All 156 floor IDs in seven maps
+[PASS] After floor visits, preserve existing V6 records and outdoor stamp
+[PASS] GuangdongPoliceCollege_Binjiang BJ_OPEN_HOUSE_PUBLIC_1 saved score and stamp
+[PASS] GuangdongPoliceCollege_Binjiang BJ_OPEN_HOUSE_PUBLIC_2 saved score and stamp
+[PASS] GuangdongPoliceCollege_Binjiang BJ_MATCH_PAVILION_PUBLIC_1 saved score and stamp
+[PASS] GuangdongPoliceCollege_Binjiang indoor results do not complete outdoor challenges
+[PASS] GuangdongPoliceCollege_Jiahe JH_OPEN_HOUSE_PUBLIC_1 saved score and stamp
+[PASS] GuangdongPoliceCollege_Jiahe JH_OPEN_HOUSE_PUBLIC_2 saved score and stamp
+[PASS] GuangdongPoliceCollege_Jiahe JH_MATCH_PAVILION_PUBLIC_1 saved score and stamp
+[PASS] GuangdongPoliceCollege_Jiahe indoor results do not complete outdoor challenges
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGDAO_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGDAO_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGWEN_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_HONGWEN_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_MATCH_PAVILION_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_SIYUAN_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_SIYUAN_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_KEJI_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_KEJI_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_DORM_ABC_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_DORM_ABC_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_AUDITORIUM_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_02_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_02_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_03_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_03_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_04_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_04_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_05_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_05_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_06_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_06_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_07_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_07_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_08_PUBLIC_1 saved score and stamp
+[PASS] JiedongNo1HighSchool JD1_BUILDING_TBD_08_PUBLIC_2 saved score and stamp
+[PASS] JiedongNo1HighSchool indoor results do not complete outdoor challenges
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_01_PUBLIC_1 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_01_PUBLIC_2 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_02_PUBLIC_1 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_02_PUBLIC_2 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool ZL_MATCH_PAVILION_PUBLIC_1 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_03_PUBLIC_1 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_03_PUBLIC_2 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool ZL_BUILDING_TBD_04_PUBLIC_1 saved score and stamp
+[PASS] JieyangZhenliMiddleSchool indoor results do not complete outdoor challenges
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_01_PUBLIC_1 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_01_PUBLIC_2 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_02_PUBLIC_1 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_02_PUBLIC_2 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_03_PUBLIC_1 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_04_PUBLIC_1 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_04_PUBLIC_2 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_05_PUBLIC_1 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_05_PUBLIC_2 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_06_PUBLIC_1 saved score and stamp
+[PASS] PuningChaosShiHighSchool PNCS_BUILDING_TBD_06_PUBLIC_2 saved score and stamp
+[PASS] PuningChaosShiHighSchool indoor results do not complete outdoor challenges
+[PASS] ZHKU_HAIZHU HZ_BUILDING_LIBRARY_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_LIBRARY_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_01_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_01_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_GYM_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_YINGDONG_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_YINGDONG_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_CANTEEN_N_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_CANTEEN_N_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_07_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_07_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_08_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_DORM_08_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ART_COLLEGE_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ART_COLLEGE_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_MEMORIAL_HALL_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_MEMORIAL_HALL_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SCIENCE_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SCIENCE_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ADMIN_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_ADMIN_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_BLDG_32_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_BLDG_32_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SIHEYUAN_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_SIHEYUAN_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_02_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_TEACHING_02_PUBLIC_2 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_CERAMICS_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU HZ_BUILDING_GUESTHOUSE_PUBLIC_1 saved score and stamp
+[PASS] ZHKU_HAIZHU indoor results do not complete outdoor challenges
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIBRARY_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIBRARY_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TEACHING_D_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TEACHING_D_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_NEW_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_NEW_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_GYM_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_A_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_A_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_13_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_13_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_OLD_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_CANTEEN_OLD_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIU_HALL_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_LIU_HALL_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_STUDENT_CENTER_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_STUDENT_CENTER_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_AUDITORIUM_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_B_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_HEHONGSHEN_B_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_ADMIN_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_ADMIN_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_07_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_07_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_08_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_08_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_09_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_09_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_10_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_10_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_11_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_11_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_12_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_12_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_14_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_14_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_15_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_15_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_16_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_16_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_17_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_17_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_18_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_18_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_19_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_19_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_20_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_20_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_21_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_21_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_22_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_DORM_22_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_26_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_26_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_28_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_28_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_30_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_30_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_33_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_33_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_35_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_35_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_36_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_36_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_01_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_01_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_02_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_02_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_11_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_11_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_12_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_12_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_16_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_16_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_18_PUBLIC_1 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus BY_BLDG_TBD_18_PUBLIC_2 saved score and stamp
+[PASS] ZhongkaiBaiyunCampus indoor results do not complete outdoor challenges
+[PASS] Left lane strictly clamped at -1 (lane=-1, x=-2.60)
+[PASS] Right lane strictly clamped at +1 (lane=1, x=2.60)
+[PASS] Jump -> Fall -> Land animation states (peak=1.53m)
+[PASS] No mid-air double-jump stacking (maxH=1.53m vs target 1.45m)
+[PASS] No infinite slide stacking
+[PASS] Fast-fall transitions into buffered slide with lowered hitbox (slideTop=0.75m)
+[PASS] Entered Paused state
+[PASS] Pause freezes distance, score, power-ups, and player
+[PASS] Resume unfreezes simulation cleanly
+[PASS] Retry cleanly resets distance, score, cherries, power-ups, and player
+[PASS] Magnet pulls cross-lane cherry & CherryBoost doubles cherry value (cherries=2, badges=1)
+[PASS] Shield absorbs collision and smashes fence
+[PASS] Unshielded collision triggers GameOver + Hit state
+[PASS] Fresh directory creates clean save
+[PASS] RecordRun persists stats & new record
+[PASS] Character unlock deducts cherries and selects skin
+[PASS] Reload primary JSON succeeds
+[PASS] All stats, unlocks, and settings survive restart
+[PASS] Corrupt primary recovers automatically from .bak backup
+[PASS] Dual corruption falls back cleanly without crashing
+[PASS] Legacy v0 save migrates cleanly to current schemaVersion
+[PASS] Fixed random seed reproduces bit-identical 5000m track (172 rows, 647 pickups)
+[PASS] Multi-seed 50 km track audit: 0 overlaps, 0 impossible walls (1780 rows verified)
+[PASS] 30-minute continuous Haizhu Campus reflex-bot run survived 0 deaths (distance=39234 m (~25.6 campus laps), cherries=5343, badges=62, specials=1, eggs=23)
+[PASS] 100 consecutive rapid retries clean & leak-free
+
+Summary: 436 passed, 0 failed

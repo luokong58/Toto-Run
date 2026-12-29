@@ -65,10 +65,26 @@ __pycache__.meta
 /Tools/download*.py
 /Tools/dl_unity6.py
 /Tools/fetch_v2_campuses.py
-/docs/QA/
+/docs/QA/*
+!/docs/QA/Buildings/
+/docs/QA/Buildings/*
+!/docs/QA/Buildings/*.png
 /docs/Maps/
 /docs/V23/QA/*.xml
 /docs/V23/Recheck/
 /.vsconfig
 /Tools/SimHarness/*.exe
 /docs/V23/QA/editor-retry.txt
+
+# Local historical reports containing development-only references
+/docs/README_v1.0.md
+/docs/TEST_PLAN.md
+/docs/KNOWN_ISSUES.md
+/docs/PROJECT_STATUS.md
+/docs/ART_QA.md
+/docs/DECISIONS.md
+/docs/TOTO_CHARACTER_REFERENCE.md
+/docs/JIEDONG_NO1_VERIFICATION.md
+/docs/JIEDONG_NO1_ROUTE_DESIGN.md
+/docs/JIEDONG_NO1_MAP_LOG.md
+/docs/V23/PLAY.txt

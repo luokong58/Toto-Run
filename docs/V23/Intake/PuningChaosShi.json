@@ -1,0 +1,46 @@
+{
+  "campus": "PuningChaosShi",
+  "school": "普宁市潮实高级中学",
+  "media": [
+    {
+      "campusId": "PuningChaosShiHighSchool",
+      "building": "",
+      "localFile": "",
+      "source": "",
+      "date": "",
+      "permissionRecord": "",
+      "allowReference": false,
+      "allowExtraction": false,
+      "reviewed": [
+        {
+          "still": false,
+          "start": null,
+          "end": null,
+          "view": "",
+          "floorLabel": "",
+          "levelEvidence": "",
+          "visible": false,
+          "campusConfirmed": false,
+          "publicOnly": false,
+          "privacyClear": false,
+          "scope": "",
+          "structure": "",
+          "entrance": "",
+          "levels": "",
+          "corridor": "",
+          "stairs": "",
+          "lift": "",
+          "room": "",
+          "openings": "",
+          "ceiling": "",
+          "floor": "",
+          "walls": "",
+          "light": "",
+          "furniture": "",
+          "facilities": "",
+          "connections": ""
+        }
+      ]
+    }
+  ]
+}
